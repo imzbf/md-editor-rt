@@ -13,6 +13,7 @@ import { globalConfig, prefix } from '~/config';
 import { EditorContext } from '~/context';
 import { ERROR_CATCHER, UPLOAD_IMAGE } from '~/static/event-name';
 import { base642File } from '~/utils';
+import { getGlobalExtension } from '~/utils/dom';
 import bus from '~/utils/event-bus';
 interface ClipModalProps {
   visible: boolean;
@@ -45,11 +46,10 @@ const ClipModal = (props: ClipModalProps) => {
   useEffect(() => {
     // 显示时构建实例及监听事件
     if (props.visible && !data.cropperInited) {
-      window.Cropper = Cropper || window.Cropper;
-
       // 直接定义onchange，防止创建新的实例时遗留事件
       (uploadRef.current as HTMLInputElement).onchange = () => {
-        if (!window.Cropper) {
+        const CropperConstructor = Cropper || getGlobalExtension('Cropper');
+        if (typeof CropperConstructor !== 'function') {
           bus.emit(editorId, ERROR_CATCHER, {
             name: 'Cropper',
             message: 'Cropper is undefined'
@@ -84,15 +84,16 @@ const ClipModal = (props: ClipModalProps) => {
     cropper?.destroy();
     (previewTargetRef.current as HTMLImageElement)?.setAttribute('style', '');
 
-    if (uploadImgRef.current && data.imgSrc) {
-      cropper = new window.Cropper(uploadImgRef.current, {
+    const CropperConstructor = Cropper || getGlobalExtension('Cropper');
+    if (uploadImgRef.current && data.imgSrc && typeof CropperConstructor === 'function') {
+      cropper = new CropperConstructor(uploadImgRef.current, {
         viewMode: 2,
         preview: (rootRef!.current?.getRootNode() as Document | ShadowRoot).querySelector(
           `.${prefix}-clip-preview-target`
         )
       });
     }
-  }, [data.imgSrc, data.isFullscreen, rootRef]);
+  }, [Cropper, data.imgSrc, data.isFullscreen, rootRef]);
 
   // 弹出层宽度
   const modalSize = useMemo(() => {
