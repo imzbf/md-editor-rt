@@ -207,15 +207,15 @@ export interface MdPreviewProps {
    */
   onGetCatalog?: GetCatalogEvent;
   /**
-   * 5.x版本开始 editorId 的替换
+   * 编辑器唯一标识。未设置 `id` 和 `editorId` 时自动生成。
    *
-   * @default 'md-editor-rt'
+   * @default undefined
    */
   id?: string;
   /**
-   * 编辑器唯一标识
+   * 未设置 `id` 时使用的编辑器标识。
    *
-   * @default 'md-editor-rt'
+   * @default undefined
    * @deprecated 5.x版本开始使用 id 替换
    */
   editorId?: string;
@@ -383,9 +383,9 @@ export interface EditorProps extends MdPreviewProps {
    */
   toolbarsExclude?: Array<ToolbarNames>;
   /**
-   * 格式化md
+   * 是否禁用 Prettier 格式化 Markdown。
    *
-   * @default true
+   * @default false
    */
   noPrettier?: boolean;
 
@@ -503,7 +503,8 @@ export interface EditorProps extends MdPreviewProps {
   /**
    * 输入框的默认宽度
    *
-   * @example '100px'/'50%'
+   * @example '60%'
+   * @default '50%'
    */
   inputBoxWidth?: string;
   /**
