@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">API - MdEditorRT 使用文档</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown 编辑器, React Markdown, React TSX, Markdown 组件, Markdown preview, React 编辑器" data-next-head=""/><meta name="description" content="md-editor-rt 是一个基于 React 和 TSX 开发的 Markdown 编辑器组件，支持实时预览和丰富的 Markdown 功能。查阅详细的开发文档与使用示例。" data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-ff609c5b4390dd5f.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-c82b865f3424385c.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/zh-CN/api-f2322d076ce15d9c.js" defer=""></script><script src="/md-editor-rt/_next/static/DM0ut1fEdHe72eUHOfR2q/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/DM0ut1fEdHe72eUHOfR2q/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.1.2</sup></h1><p class="project-desc">Markdown编辑器React版本，使用jsx和typescript语法开发，支持切换主题、prettier美化文本等。</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/zh-CN"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>首页</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>示例</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>源码</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>语法</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>对比</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>关于</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/en-US">English</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-en"></use></svg>English</li></ul><p class="header-actions"><button class="btn btn-header">默认模式</button><button class="btn btn-header">暗黑模式</button><button class="btn btn-header">预览主题</button><button class="btn btn-header">代码主题</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-api-zh" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-api-zh-preview" class="md-editor-preview default-theme md-editor-scrn"><blockquote data-line="0">
+<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">API - MdEditorRT 使用文档</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown 编辑器, React Markdown, React TSX, Markdown 组件, Markdown preview, React 编辑器" data-next-head=""/><meta name="description" content="md-editor-rt 是一个基于 React 和 TSX 开发的 Markdown 编辑器组件，支持实时预览和丰富的 Markdown 功能。查阅详细的开发文档与使用示例。" data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-af81c0610f91873c.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-72700127205618c8.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/zh-CN/api-ecfbee99680d8251.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.2.0</sup></h1><p class="project-desc">Markdown编辑器React版本，使用jsx和typescript语法开发，支持切换主题、prettier美化文本等。</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/zh-CN"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>首页</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>示例</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>源码</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>语法</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>对比</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>关于</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/en-US">English</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-en"></use></svg>English</li></ul><p class="header-actions"><button class="btn btn-header">默认模式</button><button class="btn btn-header">暗黑模式</button><button class="btn btn-header">预览主题</button><button class="btn btn-header">代码主题</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-api-zh" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-api-zh-preview" class="md-editor-preview default-theme md-editor-scrn"><blockquote data-line="0">
 <p data-line="0">在线尝试示例：<a href="https://codesandbox.io/s/elated-khorana-65jmr" target="_blank">传送门</a>。</p>
 </blockquote>
 <h2 id="🔖 MdPreview Props" tabindex="-1" data-line="2"><a class="header-anchor" href="#🔖 MdPreview Props">🔖 MdPreview Props</a></h2>
@@ -93,48 +93,47 @@
 <p data-line="63"><strong>类型</strong>：<code>string</code></p>
 </li>
 <li data-line="64">
-<p data-line="64"><strong>默认值</strong>：<code>undefined</code>（未传入时自动生成）</p>
-<p data-line="66">已过时。5.x 版本开始使用 id 替换。</p>
-<p data-line="68">编辑器唯一标识，使用默认前缀和<code>useId</code>拼接。<s>当使用服务端渲染时，请务必设置该属性为固定值，防止产生服务端与客户端渲染内容不一致错误提示。</s>，5.0 开始没有该限制。</p>
+<p data-line="64"><strong>默认值</strong>：<code>undefined</code></p>
+<p data-line="66">自 5.x 起已弃用，请改用 <code>id</code>。仅当 <code>id</code> 未传入或为空字符串时，编辑器才会使用 <code>editorId</code>。</p>
 </li>
 </ul>
-<hr data-line="70">
-<h3 id="🎲 id" tabindex="-1" data-line="72"><a class="header-anchor" href="#🎲 id">🎲 id</a></h3>
-<ul data-line="74">
-<li data-line="74">
-<p data-line="74"><strong>类型</strong>：<code>string</code></p>
+<hr data-line="68">
+<h3 id="🎲 id" tabindex="-1" data-line="70"><a class="header-anchor" href="#🎲 id">🎲 id</a></h3>
+<ul data-line="72">
+<li data-line="72">
+<p data-line="72"><strong>类型</strong>：<code>string</code></p>
 </li>
-<li data-line="75">
-<p data-line="75"><strong>默认值</strong>：<code>undefined</code>（未传入时自动生成）</p>
-<p data-line="77">编辑器唯一标识，使用默认前缀和<code>useId</code>拼接。</p>
-</li>
-</ul>
-<hr data-line="79">
-<h3 id="🔢 showCodeRowNumber" tabindex="-1" data-line="81"><a class="header-anchor" href="#🔢 showCodeRowNumber">🔢 showCodeRowNumber</a></h3>
-<ul data-line="83">
-<li data-line="83">
-<p data-line="83"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="84">
-<p data-line="84"><strong>默认值</strong>：<code>true</code></p>
-<p data-line="86">默认显示代码块行号；初始化组件时设置为 <code>false</code> 可关闭，运行时修改不会生效。从 v7.x 开始支持的代码块行高亮不受该配置影响。</p>
+<li data-line="73">
+<p data-line="73"><strong>默认值</strong>：<code>undefined</code></p>
+<p data-line="75">编辑器的唯一标识。<code>id</code> 优先于 <code>editorId</code>。两者均未设置或为空字符串时，编辑器会调用 <code>useId()</code> 自动生成以 <code>md-editor-</code> 开头的标识。自 5.0 起，服务端渲染也无需指定固定标识。</p>
 </li>
 </ul>
-<hr data-line="88">
-<h3 id="🔦 previewTheme" tabindex="-1" data-line="90"><a class="header-anchor" href="#🔦 previewTheme">🔦 previewTheme</a></h3>
-<ul data-line="92">
-<li data-line="92">
-<p data-line="92"><strong>类型</strong>：<code>string</code></p>
+<hr data-line="77">
+<h3 id="🔢 showCodeRowNumber" tabindex="-1" data-line="79"><a class="header-anchor" href="#🔢 showCodeRowNumber">🔢 showCodeRowNumber</a></h3>
+<ul data-line="81">
+<li data-line="81">
+<p data-line="81"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="93">
-<p data-line="93"><strong>默认值</strong>：<code>'default'</code></p>
-<p data-line="95">预览内容主题。内置主题包括<code>default</code>、<code>github</code>、<code>vuepress</code>、<code>mk-cute</code>、<code>smart-blue</code>和<code>cyanosis</code>，也支持自定义主题名称。</p>
-<p data-line="97">主题自定义方式：</p>
-<ol data-line="98">
-<li data-line="98">编辑 css</li>
+<li data-line="82">
+<p data-line="82"><strong>默认值</strong>：<code>true</code></p>
+<p data-line="84">默认显示代码块行号；初始化组件时设置为 <code>false</code> 可关闭，运行时修改不会生效。从 v7.x 开始支持的代码块行高亮不受该配置影响。</p>
+</li>
+</ul>
+<hr data-line="86">
+<h3 id="🔦 previewTheme" tabindex="-1" data-line="88"><a class="header-anchor" href="#🔦 previewTheme">🔦 previewTheme</a></h3>
+<ul data-line="90">
+<li data-line="90">
+<p data-line="90"><strong>类型</strong>：<code>string</code></p>
+</li>
+<li data-line="91">
+<p data-line="91"><strong>默认值</strong>：<code>'default'</code></p>
+<p data-line="93">预览内容主题。内置主题包括<code>default</code>、<code>github</code>、<code>vuepress</code>、<code>mk-cute</code>、<code>smart-blue</code>和<code>cyanosis</code>，也支持自定义主题名称。</p>
+<p data-line="95">主题自定义方式：</p>
+<ol data-line="96">
+<li data-line="96">编辑 css</li>
 </ol>
 
-        <details  data-line="100" class="md-editor-code" open="">
+        <details  data-line="98" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -149,11 +148,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <ol start="2" data-line="106">
-<li data-line="106">设置<code>previewTheme</code></li>
+      <ol start="2" data-line="104">
+<li data-line="104">设置<code>previewTheme</code></li>
 </ol>
 
-        <details  data-line="108" class="md-editor-code" open="">
+        <details  data-line="106" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -166,33 +165,33 @@
           <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdEditor previewTheme=&quot;xxx&quot; /&gt;</span></span></span></code></pre>
 
         </details>
-      <p data-line="112">参考<a href="https://github.com/imzbf/markdown-theme" target="_blank">markdown-theme</a>项目。</p>
+      <p data-line="110">参考<a href="https://github.com/imzbf/markdown-theme" target="_blank">markdown-theme</a>项目。</p>
 </li>
 </ul>
-<hr data-line="114">
-<h3 id="🎅🏻 style" tabindex="-1" data-line="116"><a class="header-anchor" href="#🎅🏻 style">🎅🏻 style</a></h3>
-<ul data-line="118">
-<li data-line="118">
-<p data-line="118"><strong>类型</strong>：<code>CSSProperties</code></p>
+<hr data-line="112">
+<h3 id="🎅🏻 style" tabindex="-1" data-line="114"><a class="header-anchor" href="#🎅🏻 style">🎅🏻 style</a></h3>
+<ul data-line="116">
+<li data-line="116">
+<p data-line="116"><strong>类型</strong>：<code>CSSProperties</code></p>
 </li>
-<li data-line="119">
-<p data-line="119"><strong>默认值</strong>：<code>{}</code></p>
-<p data-line="121">编辑器内联样式。</p>
+<li data-line="117">
+<p data-line="117"><strong>默认值</strong>：<code>{}</code></p>
+<p data-line="119">编辑器内联样式。</p>
 </li>
 </ul>
-<hr data-line="123">
-<h3 id="☝️ noMermaid" tabindex="-1" data-line="125"><a class="header-anchor" href="#☝️ noMermaid">☝️ noMermaid</a></h3>
-<ul data-line="127">
-<li data-line="127">
-<p data-line="127"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="121">
+<h3 id="☝️ noMermaid" tabindex="-1" data-line="123"><a class="header-anchor" href="#☝️ noMermaid">☝️ noMermaid</a></h3>
+<ul data-line="125">
+<li data-line="125">
+<p data-line="125"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="128">
-<p data-line="128"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="130">如果你不希望使用图表展示内容，可以设置关闭。</p>
+<li data-line="126">
+<p data-line="126"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="128">如果你不希望使用图表展示内容，可以设置关闭。</p>
 </li>
 </ul>
 
-        <details  data-line="132" class="md-editor-code" open="">
+        <details  data-line="130" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -205,19 +204,19 @@
           <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdEditor noMermaid /&gt;</span></span></span></code></pre>
 
         </details>
-      <hr data-line="136">
-<h3 id="❌ noKatex" tabindex="-1" data-line="138"><a class="header-anchor" href="#❌ noKatex">❌ noKatex</a></h3>
-<ul data-line="140">
-<li data-line="140">
-<p data-line="140"><strong>类型</strong>：<code>boolean</code></p>
+      <hr data-line="134">
+<h3 id="❌ noKatex" tabindex="-1" data-line="136"><a class="header-anchor" href="#❌ noKatex">❌ noKatex</a></h3>
+<ul data-line="138">
+<li data-line="138">
+<p data-line="138"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="141">
-<p data-line="141"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="143">如果你不希望使用数学公式展示内容，可以设置关闭。</p>
+<li data-line="139">
+<p data-line="139"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="141">如果你不希望使用数学公式展示内容，可以设置关闭。</p>
 </li>
 </ul>
 
-        <details  data-line="145" class="md-editor-code" open="">
+        <details  data-line="143" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -230,21 +229,21 @@
           <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdEditor noKatex /&gt;</span></span></span></code></pre>
 
         </details>
-      <hr data-line="149">
-<h3 id="🦉 codeTheme" tabindex="-1" data-line="151"><a class="header-anchor" href="#🦉 codeTheme">🦉 codeTheme</a></h3>
-<ul data-line="153">
-<li data-line="153">
-<p data-line="153"><strong>类型</strong>：<code>string</code></p>
+      <hr data-line="147">
+<h3 id="🦉 codeTheme" tabindex="-1" data-line="149"><a class="header-anchor" href="#🦉 codeTheme">🦉 codeTheme</a></h3>
+<ul data-line="151">
+<li data-line="151">
+<p data-line="151"><strong>类型</strong>：<code>string</code></p>
 </li>
-<li data-line="154">
-<p data-line="154"><strong>默认值</strong>：<code>'atom'</code></p>
-<p data-line="156">代码块高亮样式名称。内置值包括<code>atom</code>、<code>a11y</code>、<code>github</code>、<code>gradient</code>、<code>kimbie</code>、<code>paraiso</code>、<code>qtcreator</code>和<code>stackoverflow</code>，也支持自定义名称。</p>
-<p data-line="158">你可以添加自己的样式，把该属性设置为你想要的即可，方式如下：</p>
-<ol data-line="159">
-<li data-line="159">配置样式链接</li>
+<li data-line="152">
+<p data-line="152"><strong>默认值</strong>：<code>'atom'</code></p>
+<p data-line="154">代码块高亮样式名称。内置值包括<code>atom</code>、<code>a11y</code>、<code>github</code>、<code>gradient</code>、<code>kimbie</code>、<code>paraiso</code>、<code>qtcreator</code>和<code>stackoverflow</code>，也支持自定义名称。</p>
+<p data-line="156">你可以添加自己的样式，把该属性设置为你想要的即可，方式如下：</p>
+<ol data-line="157">
+<li data-line="157">配置样式链接</li>
 </ol>
 
-        <details  data-line="161" class="md-editor-code" open="">
+        <details  data-line="159" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -274,11 +273,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <ol start="2" data-line="182">
-<li data-line="182">设置<code>codeTheme</code></li>
+      <ol start="2" data-line="180">
+<li data-line="180">设置<code>codeTheme</code></li>
 </ol>
 
-        <details  data-line="184" class="md-editor-code" open="">
+        <details  data-line="182" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -293,17 +292,17 @@
         </details>
       </li>
 </ul>
-<hr data-line="188">
-<h3 id="🎱 mdHeadingId" tabindex="-1" data-line="190"><a class="header-anchor" href="#🎱 mdHeadingId">🎱 mdHeadingId</a></h3>
-<ul data-line="192">
-<li data-line="192">
-<p data-line="192"><strong>类型</strong>：<code>MdHeadingId</code></p>
+<hr data-line="186">
+<h3 id="🎱 mdHeadingId" tabindex="-1" data-line="188"><a class="header-anchor" href="#🎱 mdHeadingId">🎱 mdHeadingId</a></h3>
+<ul data-line="190">
+<li data-line="190">
+<p data-line="190"><strong>类型</strong>：<code>MdHeadingId</code></p>
 </li>
-<li data-line="193">
-<p data-line="193"><strong>默认值</strong>：<code>({ text }) =&gt; text</code></p>
-<p data-line="195">构造标题<code>ID</code>的生成方式。</p>
+<li data-line="191">
+<p data-line="191"><strong>默认值</strong>：<code>({ text }) =&gt; text</code></p>
+<p data-line="193">构造标题<code>ID</code>的生成方式。</p>
 
-        <details  data-line="197" class="md-editor-code" open="">
+        <details  data-line="195" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -324,7 +323,7 @@
 
         </details>
       
-        <details  data-line="208" class="md-editor-code" open="">
+        <details  data-line="206" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -345,21 +344,21 @@
         </details>
       </li>
 </ul>
-<hr data-line="218">
-<h3 id="🐣 sanitize" tabindex="-1" data-line="220"><a class="header-anchor" href="#🐣 sanitize">🐣 sanitize</a></h3>
-<ul data-line="222">
-<li data-line="222">
-<p data-line="222"><strong>类型</strong>：<code>(html: string) =&gt; string</code></p>
+<hr data-line="216">
+<h3 id="🐣 sanitize" tabindex="-1" data-line="218"><a class="header-anchor" href="#🐣 sanitize">🐣 sanitize</a></h3>
+<ul data-line="220">
+<li data-line="220">
+<p data-line="220"><strong>类型</strong>：<code>(html: string) =&gt; string</code></p>
 </li>
-<li data-line="223">
-<p data-line="223"><strong>默认值</strong>：<code>(html) =&gt; html</code></p>
-<p data-line="225">通过该属性修改编译后的 HTML 内容。更新此函数会重新编译当前 Markdown 并刷新预览。</p>
-<div data-line="227" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="229">默认的 <code>html: false</code> 会将 Markdown 中的原生 HTML 当作普通文本处理，但不会清洗插件生成的 HTML。需要清洗最终输出时，请通过该属性处理。<code>XSSPlugin</code> 从 v5 起单独导出且默认不启用，它处理的是 HTML token，不等同于清洗最终输出。参阅<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%94%8F%20%E4%BF%AE%E6%94%B9%20xss%20%E9%85%8D%E7%BD%AE" target="_blank">修改 xss 配置</a>。</p>
+<li data-line="221">
+<p data-line="221"><strong>默认值</strong>：<code>(html) =&gt; html</code></p>
+<p data-line="223">通过该属性修改编译后的 HTML 内容。更新此函数会重新编译当前 Markdown 并刷新预览。</p>
+<div data-line="225" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="227">默认的 <code>html: false</code> 会将 Markdown 中的原生 HTML 显示为文本，插件生成的 HTML 仍会参与渲染。<code>XSSPlugin</code> 仅过滤原生 HTML token。处理不可信内容时，请通过 <code>sanitize</code> 接入 DOMPurify 等工具，清洗 <code>MdEditor</code> 或 <code>MdPreview</code> 编译出的完整 HTML。参阅<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%94%8F%20%E4%BF%AE%E6%94%B9%20xss%20%E9%85%8D%E7%BD%AE" target="_blank">修改 xss 配置</a>。</p>
 </div>
-<p data-line="233">使用<code>sanitize-html</code>演示</p>
+<p data-line="231">使用<code>sanitize-html</code>演示</p>
 
-        <details  data-line="235" class="md-editor-code" open="">
+        <details  data-line="233" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -382,17 +381,17 @@
         </details>
       </li>
 </ul>
-<hr data-line="247">
-<h3 id="💅 formatCopiedText" tabindex="-1" data-line="249"><a class="header-anchor" href="#💅 formatCopiedText">💅 formatCopiedText</a></h3>
-<ul data-line="251">
-<li data-line="251">
-<p data-line="251"><strong>类型</strong>：<code>(text: string) =&gt; string</code></p>
+<hr data-line="245">
+<h3 id="💅 formatCopiedText" tabindex="-1" data-line="247"><a class="header-anchor" href="#💅 formatCopiedText">💅 formatCopiedText</a></h3>
+<ul data-line="249">
+<li data-line="249">
+<p data-line="249"><strong>类型</strong>：<code>(text: string) =&gt; string</code></p>
 </li>
-<li data-line="252">
-<p data-line="252"><strong>默认值</strong>：<code>(text) =&gt; text</code></p>
-<p data-line="254">格式化复制的代码。更新此函数后，已有普通代码块的复制按钮也会使用新函数。</p>
+<li data-line="250">
+<p data-line="250"><strong>默认值</strong>：<code>(text) =&gt; text</code></p>
+<p data-line="252">格式化复制的代码。更新此函数后，已有普通代码块的复制按钮也会使用新函数。</p>
 
-        <details  data-line="256" class="md-editor-code" open="">
+        <details  data-line="254" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -416,50 +415,50 @@
         </details>
       </li>
 </ul>
-<hr data-line="269">
-<h3 id="🛁 codeStyleReverse" tabindex="-1" data-line="271"><a class="header-anchor" href="#🛁 codeStyleReverse">🛁 codeStyleReverse</a></h3>
-<ul data-line="273">
-<li data-line="273">
-<p data-line="273"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="267">
+<h3 id="🛁 codeStyleReverse" tabindex="-1" data-line="269"><a class="header-anchor" href="#🛁 codeStyleReverse">🛁 codeStyleReverse</a></h3>
+<ul data-line="271">
+<li data-line="271">
+<p data-line="271"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="274">
-<p data-line="274"><strong>默认值</strong>：<code>true</code></p>
-<p data-line="276">某些预览主题的代码模块背景是暗色系，将这个属性设置为 true，会自动在该主题下的 light 模式下使用暗色系的代码风格。</p>
-</li>
-</ul>
-<hr data-line="278">
-<h3 id="🧼 codeStyleReverseList" tabindex="-1" data-line="280"><a class="header-anchor" href="#🧼 codeStyleReverseList">🧼 codeStyleReverseList</a></h3>
-<ul data-line="282">
-<li data-line="282">
-<p data-line="282"><strong>类型</strong>：<code>Array&lt;string&gt;</code></p>
-</li>
-<li data-line="283">
-<p data-line="283"><strong>默认值</strong>：<code>['default', 'mk-cute']</code></p>
-<p data-line="285">需要自动调整的预览主题，已默认包含 default、mk-cute。</p>
+<li data-line="272">
+<p data-line="272"><strong>默认值</strong>：<code>true</code></p>
+<p data-line="274">某些预览主题的代码模块背景是暗色系，将这个属性设置为 true，会自动在该主题下的 light 模式下使用暗色系的代码风格。</p>
 </li>
 </ul>
-<hr data-line="287">
-<h3 id="🕊 noHighlight" tabindex="-1" data-line="289"><a class="header-anchor" href="#🕊 noHighlight">🕊 noHighlight</a></h3>
-<ul data-line="291">
-<li data-line="291">
-<p data-line="291"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="276">
+<h3 id="🧼 codeStyleReverseList" tabindex="-1" data-line="278"><a class="header-anchor" href="#🧼 codeStyleReverseList">🧼 codeStyleReverseList</a></h3>
+<ul data-line="280">
+<li data-line="280">
+<p data-line="280"><strong>类型</strong>：<code>Array&lt;string&gt;</code></p>
 </li>
-<li data-line="292">
-<p data-line="292"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="294">不高亮代码，也不会加载相应的扩展库</p>
+<li data-line="281">
+<p data-line="281"><strong>默认值</strong>：<code>['default', 'mk-cute']</code></p>
+<p data-line="283">需要自动调整的预览主题，已默认包含 default、mk-cute。</p>
 </li>
 </ul>
-<hr data-line="296">
-<h3 id="🕊 noImgZoomIn" tabindex="-1" data-line="298"><a class="header-anchor" href="#🕊 noImgZoomIn">🕊 noImgZoomIn</a></h3>
-<ul data-line="300">
-<li data-line="300">
-<p data-line="300"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="285">
+<h3 id="🕊 noHighlight" tabindex="-1" data-line="287"><a class="header-anchor" href="#🕊 noHighlight">🕊 noHighlight</a></h3>
+<ul data-line="289">
+<li data-line="289">
+<p data-line="289"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="301">
-<p data-line="301"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="303">是否关闭编辑器默认的放大功能。</p>
+<li data-line="290">
+<p data-line="290"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="292">不高亮代码，也不会加载相应的扩展库</p>
+</li>
+</ul>
+<hr data-line="294">
+<h3 id="🕊 noImgZoomIn" tabindex="-1" data-line="296"><a class="header-anchor" href="#🕊 noImgZoomIn">🕊 noImgZoomIn</a></h3>
+<ul data-line="298">
+<li data-line="298">
+<p data-line="298"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="299">
+<p data-line="299"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="301">是否关闭编辑器默认的放大功能。</p>
 
-        <details  data-line="305" class="md-editor-code" open="">
+        <details  data-line="303" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -472,10 +471,10 @@
           <pre><code class="language-html" language="html"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdEditor noImgZoomIn /&gt;</span></span></span></code></pre>
 
         </details>
-      <p data-line="309">在<code>4.15.4</code>以后，也可以设置<code>.not-zoom</code>来禁用它</p>
-<p data-line="311">直接在 Markdown 中使用下面的 <code>&lt;img&gt;</code> 标签，需要先通过 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> 开启 <code>html: true</code>。</p>
+      <p data-line="307">在<code>4.15.4</code>以后，也可以设置<code>.not-zoom</code>来禁用它</p>
+<p data-line="309">直接在 Markdown 中使用下面的 <code>&lt;img&gt;</code> 标签，需要先通过 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> 开启 <code>html: true</code>。</p>
 
-        <details  data-line="313" class="md-editor-code" open="">
+        <details  data-line="311" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -490,21 +489,21 @@
         </details>
       </li>
 </ul>
-<hr data-line="317">
-<h3 id="😬 customIcon" tabindex="-1" data-line="319"><a class="header-anchor" href="#😬 customIcon">😬 customIcon</a></h3>
-<ul data-line="321">
-<li data-line="321">
-<p data-line="321"><strong>类型</strong>：<code>CustomIcon</code></p>
+<hr data-line="315">
+<h3 id="😬 customIcon" tabindex="-1" data-line="317"><a class="header-anchor" href="#😬 customIcon">😬 customIcon</a></h3>
+<ul data-line="319">
+<li data-line="319">
+<p data-line="319"><strong>类型</strong>：<code>CustomIcon</code></p>
 </li>
-<li data-line="322">
-<p data-line="322"><strong>默认值</strong>：<code>{}</code></p>
-<p data-line="324">自定义的图标</p>
-<div data-line="326" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="326" class="md-editor-admonition-title">类型提示</p>
-<p data-line="328"><code>copy</code>、<code>collapse-tips</code>、<code>pin</code>、<code>pin-off</code>和<code>check</code>对应的图标只能是字符串，其他图标可以是组件或者字符串。</p>
+<li data-line="320">
+<p data-line="320"><strong>默认值</strong>：<code>{}</code></p>
+<p data-line="322">自定义的图标</p>
+<div data-line="324" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="324" class="md-editor-admonition-title">类型提示</p>
+<p data-line="326"><code>copy</code>、<code>collapse-tips</code>、<code>pin</code>、<code>pin-off</code>和<code>check</code>对应的图标只能是字符串，其他图标可以是组件或者字符串。</p>
 </div>
 
-        <details  data-line="332" class="md-editor-code" open="">
+        <details  data-line="330" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -545,9 +544,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="29"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="364">类型<code>CustomIcon</code></p>
+      <p data-line="362">类型<code>CustomIcon</code></p>
 
-        <details  data-line="366" class="md-editor-code">
+        <details  data-line="364" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -611,60 +610,60 @@
         </details>
       </li>
 </ul>
-<hr data-line="419">
-<h3 id="🕊 sanitizeMermaid" tabindex="-1" data-line="421"><a class="header-anchor" href="#🕊 sanitizeMermaid">🕊 sanitizeMermaid</a></h3>
-<ul data-line="423">
-<li data-line="423">
-<p data-line="423"><strong>类型</strong>：<code>(h: string) =&gt; Promise&lt;string&gt;</code></p>
+<hr data-line="417">
+<h3 id="🕊 sanitizeMermaid" tabindex="-1" data-line="419"><a class="header-anchor" href="#🕊 sanitizeMermaid">🕊 sanitizeMermaid</a></h3>
+<ul data-line="421">
+<li data-line="421">
+<p data-line="421"><strong>类型</strong>：<code>(h: string) =&gt; Promise&lt;string&gt;</code></p>
 </li>
-<li data-line="424">
-<p data-line="424"><strong>默认值</strong>：<code>(h: string) =&gt; Promise.resolve(h)</code></p>
-<p data-line="426">转换生成的 mermaid 代码</p>
-<p data-line="428">这是默认 strict 渲染之后的异步 SVG 后处理入口。更换此函数会失效当前预览的图表缓存；清洗失败时保留源码，不回退到未经清洗的 SVG。</p>
-</li>
-</ul>
-<hr data-line="430">
-<h3 id="🕹 codeFoldable" tabindex="-1" data-line="432"><a class="header-anchor" href="#🕹 codeFoldable">🕹 codeFoldable</a></h3>
-<ul data-line="434">
-<li data-line="434">
-<p data-line="434"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="435">
-<p data-line="435"><strong>默认值</strong>：<code>true</code></p>
-<p data-line="437">是否开启折叠代码功能</p>
+<li data-line="422">
+<p data-line="422"><strong>默认值</strong>：<code>(h: string) =&gt; Promise.resolve(h)</code></p>
+<p data-line="424">转换生成的 mermaid 代码</p>
+<p data-line="426">这是默认 strict 渲染之后的异步 SVG 后处理入口。更换此函数会失效当前预览的图表缓存；清洗失败时保留源码，不回退到未经清洗的 SVG。</p>
 </li>
 </ul>
-<hr data-line="439">
-<h3 id="⏲ autoFoldThreshold" tabindex="-1" data-line="441"><a class="header-anchor" href="#⏲ autoFoldThreshold">⏲ autoFoldThreshold</a></h3>
-<ul data-line="443">
-<li data-line="443">
-<p data-line="443"><strong>类型</strong>：<code>number</code></p>
+<hr data-line="428">
+<h3 id="🕹 codeFoldable" tabindex="-1" data-line="430"><a class="header-anchor" href="#🕹 codeFoldable">🕹 codeFoldable</a></h3>
+<ul data-line="432">
+<li data-line="432">
+<p data-line="432"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="444">
-<p data-line="444"><strong>默认值</strong>：<code>30</code></p>
-<p data-line="446">触发自动折叠代码的行数阈值</p>
-</li>
-</ul>
-<hr data-line="448">
-<h3 id="🖌 noEcharts" tabindex="-1" data-line="450"><a class="header-anchor" href="#🖌 noEcharts">🖌 noEcharts</a></h3>
-<ul data-line="452">
-<li data-line="452">
-<p data-line="452"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="453">
-<p data-line="453"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="455">&gt;=6.0.0 是否禁用 echarts 模块</p>
+<li data-line="433">
+<p data-line="433"><strong>默认值</strong>：<code>true</code></p>
+<p data-line="435">是否开启折叠代码功能</p>
 </li>
 </ul>
-<hr data-line="457">
-<h3 id="🎨 previewComponent" tabindex="-1" data-line="459"><a class="header-anchor" href="#🎨 previewComponent">🎨 previewComponent</a></h3>
-<ul data-line="461">
-<li data-line="461"><strong>类型</strong>：<code>PreviewRendererComponent</code></li>
-<li data-line="462"><strong>默认值</strong>：<code>undefined</code></li>
+<hr data-line="437">
+<h3 id="⏲ autoFoldThreshold" tabindex="-1" data-line="439"><a class="header-anchor" href="#⏲ autoFoldThreshold">⏲ autoFoldThreshold</a></h3>
+<ul data-line="441">
+<li data-line="441">
+<p data-line="441"><strong>类型</strong>：<code>number</code></p>
+</li>
+<li data-line="442">
+<p data-line="442"><strong>默认值</strong>：<code>30</code></p>
+<p data-line="444">触发自动折叠代码的行数阈值</p>
+</li>
 </ul>
-<p data-line="464">如果需要完全控制预览区域的渲染方式，可以通过<code>previewComponent</code>注入自定义组件。组件会接收到<code>html</code>、<code>id</code>和<code>className</code>三个属性，请将<code>id</code>和<code>className</code>应用到容器元素，以保留内置样式和行为。</p>
+<hr data-line="446">
+<h3 id="🖌 noEcharts" tabindex="-1" data-line="448"><a class="header-anchor" href="#🖌 noEcharts">🖌 noEcharts</a></h3>
+<ul data-line="450">
+<li data-line="450">
+<p data-line="450"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="451">
+<p data-line="451"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="453">&gt;=6.0.0 是否禁用 echarts 模块</p>
+</li>
+</ul>
+<hr data-line="455">
+<h3 id="🎨 previewComponent" tabindex="-1" data-line="457"><a class="header-anchor" href="#🎨 previewComponent">🎨 previewComponent</a></h3>
+<ul data-line="459">
+<li data-line="459"><strong>类型</strong>：<code>PreviewRendererComponent</code></li>
+<li data-line="460"><strong>默认值</strong>：<code>undefined</code></li>
+</ul>
+<p data-line="462">如果需要完全控制预览区域的渲染方式，可以通过<code>previewComponent</code>注入自定义组件。组件会接收到<code>html</code>、<code>id</code>和<code>className</code>三个属性，请将<code>id</code>和<code>className</code>应用到容器元素，以保留内置样式和行为。</p>
 
-        <details  data-line="466" class="md-editor-code" open="">
+        <details  data-line="464" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -683,41 +682,41 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <hr data-line="476">
-<h2 id="🔩 MdEditor Props" tabindex="-1" data-line="478"><a class="header-anchor" href="#🔩 MdEditor Props">🔩 MdEditor Props</a></h2>
-<p data-line="480">除去和<code>MdPreview</code>相同的以外：</p>
-<h3 id="💻 pageFullscreen" tabindex="-1" data-line="482"><a class="header-anchor" href="#💻 pageFullscreen">💻 pageFullscreen</a></h3>
-<ul data-line="484">
-<li data-line="484">
-<p data-line="484"><strong>类型</strong>：<code>boolean</code></p>
+      <hr data-line="474">
+<h2 id="🔩 MdEditor Props" tabindex="-1" data-line="476"><a class="header-anchor" href="#🔩 MdEditor Props">🔩 MdEditor Props</a></h2>
+<p data-line="478">除去和<code>MdPreview</code>相同的以外：</p>
+<h3 id="💻 pageFullscreen" tabindex="-1" data-line="480"><a class="header-anchor" href="#💻 pageFullscreen">💻 pageFullscreen</a></h3>
+<ul data-line="482">
+<li data-line="482">
+<p data-line="482"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="485">
-<p data-line="485"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="487">页面内全屏。</p>
-</li>
-</ul>
-<hr data-line="489">
-<h3 id="📱 preview" tabindex="-1" data-line="491"><a class="header-anchor" href="#📱 preview">📱 preview</a></h3>
-<ul data-line="493">
-<li data-line="493">
-<p data-line="493"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="494">
-<p data-line="494"><strong>默认值</strong>：<code>true</code></p>
-<p data-line="496">是否显示预览。</p>
+<li data-line="483">
+<p data-line="483"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="485">页面内全屏。</p>
 </li>
 </ul>
-<hr data-line="498">
-<h3 id="📀 htmlPreview" tabindex="-1" data-line="500"><a class="header-anchor" href="#📀 htmlPreview">📀 htmlPreview</a></h3>
-<ul data-line="502">
-<li data-line="502">
-<p data-line="502"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="487">
+<h3 id="📱 preview" tabindex="-1" data-line="489"><a class="header-anchor" href="#📱 preview">📱 preview</a></h3>
+<ul data-line="491">
+<li data-line="491">
+<p data-line="491"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="503">
-<p data-line="503"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="505">是否显示 html 预览。当设置为<code>true</code>时，需要将<code>preview</code>设置为<code>false</code></p>
+<li data-line="492">
+<p data-line="492"><strong>默认值</strong>：<code>true</code></p>
+<p data-line="494">是否显示预览。</p>
+</li>
+</ul>
+<hr data-line="496">
+<h3 id="📀 htmlPreview" tabindex="-1" data-line="498"><a class="header-anchor" href="#📀 htmlPreview">📀 htmlPreview</a></h3>
+<ul data-line="500">
+<li data-line="500">
+<p data-line="500"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="501">
+<p data-line="501"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="503">是否显示 html 预览。当设置为<code>true</code>时，需要将<code>preview</code>设置为<code>false</code></p>
 
-        <details  data-line="507" class="md-editor-code" open="">
+        <details  data-line="505" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -732,19 +731,19 @@
         </details>
       </li>
 </ul>
-<hr data-line="511">
-<h3 id="🧱 toolbars" tabindex="-1" data-line="513"><a class="header-anchor" href="#🧱 toolbars">🧱 toolbars</a></h3>
-<ul data-line="515">
-<li data-line="515">
-<p data-line="515"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
+<hr data-line="509">
+<h3 id="🧱 toolbars" tabindex="-1" data-line="511"><a class="header-anchor" href="#🧱 toolbars">🧱 toolbars</a></h3>
+<ul data-line="513">
+<li data-line="513">
+<p data-line="513"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
 </li>
-<li data-line="516">
-<p data-line="516"><strong>默认值</strong>：<code>[all]</code></p>
-<p data-line="518">选择性展示工具栏，可选内容见下方。</p>
-<p data-line="520">你可以随意排序工具栏，通过<code>'-'</code>分割两个工具，通过<code>'='</code>实现左右放置！</p>
-<p data-line="522"><em>[all]</em></p>
+<li data-line="514">
+<p data-line="514"><strong>默认值</strong>：<code>[all]</code></p>
+<p data-line="516">选择性展示工具栏，可选内容见下方。</p>
+<p data-line="518">你可以随意排序工具栏，通过<code>'-'</code>分割两个工具，通过<code>'='</code>实现左右放置！</p>
+<p data-line="520"><em>[all]</em></p>
 
-        <details  data-line="524" class="md-editor-code">
+        <details  data-line="522" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -825,40 +824,40 @@
         </details>
       </li>
 </ul>
-<hr data-line="594">
-<h3 id="🧱 toolbarsExclude" tabindex="-1" data-line="596"><a class="header-anchor" href="#🧱 toolbarsExclude">🧱 toolbarsExclude</a></h3>
-<ul data-line="598">
-<li data-line="598">
-<p data-line="598"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
+<hr data-line="592">
+<h3 id="🧱 toolbarsExclude" tabindex="-1" data-line="594"><a class="header-anchor" href="#🧱 toolbarsExclude">🧱 toolbarsExclude</a></h3>
+<ul data-line="596">
+<li data-line="596">
+<p data-line="596"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
 </li>
-<li data-line="599">
-<p data-line="599"><strong>默认值</strong>：<code>[]</code></p>
-<p data-line="601">选择性不展示工具栏，内容同上。</p>
-</li>
-</ul>
-<hr data-line="603">
-<h3 id="🧱 floatingToolbars" tabindex="-1" data-line="605"><a class="header-anchor" href="#🧱 floatingToolbars">🧱 floatingToolbars</a></h3>
-<ul data-line="607">
-<li data-line="607">
-<p data-line="607"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
-</li>
-<li data-line="608">
-<p data-line="608"><strong>默认值</strong>：<code>[]</code></p>
-<p data-line="610">选择性展示浮动工具栏，可选内容和 <code>toolbars</code> 相同。</p>
-<p data-line="612">你可以随意排序浮动工具栏，通过<code>'-'</code>分割两个工具。</p>
+<li data-line="597">
+<p data-line="597"><strong>默认值</strong>：<code>[]</code></p>
+<p data-line="599">选择性不展示工具栏，内容同上。</p>
 </li>
 </ul>
-<hr data-line="614">
-<h3 id="💪 defToolbars" tabindex="-1" data-line="616"><a class="header-anchor" href="#💪 defToolbars">💪 defToolbars</a></h3>
-<ul data-line="618">
-<li data-line="618">
-<p data-line="618"><strong>类型</strong>：<code>Array&lt;ReactElement&gt;</code></p>
+<hr data-line="601">
+<h3 id="🧱 floatingToolbars" tabindex="-1" data-line="603"><a class="header-anchor" href="#🧱 floatingToolbars">🧱 floatingToolbars</a></h3>
+<ul data-line="605">
+<li data-line="605">
+<p data-line="605"><strong>类型</strong>：<code>Array&lt;ToolbarNames&gt;</code></p>
 </li>
-<li data-line="619">
-<p data-line="619"><strong>默认值</strong>：<code>[]</code></p>
-<p data-line="621">自定义工具栏插槽，通过使用内置的<code>NormalToolbar</code>普通点击触发事件组件，<code>DropdownToolbar</code>下拉点击触发事件组件，和<code>ModalToolbar</code>弹窗组件进行扩展。将<code>defToolbars</code>插槽中的组件下标穿插在<code>toolbars</code>实现展示（这并不规范）</p>
+<li data-line="606">
+<p data-line="606"><strong>默认值</strong>：<code>[]</code></p>
+<p data-line="608">选择性展示浮动工具栏，可选内容和 <code>toolbars</code> 相同。</p>
+<p data-line="610">你可以随意排序浮动工具栏，通过<code>'-'</code>分割两个工具。</p>
+</li>
+</ul>
+<hr data-line="612">
+<h3 id="💪 defToolbars" tabindex="-1" data-line="614"><a class="header-anchor" href="#💪 defToolbars">💪 defToolbars</a></h3>
+<ul data-line="616">
+<li data-line="616">
+<p data-line="616"><strong>类型</strong>：<code>Array&lt;ReactElement&gt;</code></p>
+</li>
+<li data-line="617">
+<p data-line="617"><strong>默认值</strong>：<code>[]</code></p>
+<p data-line="619">自定义工具栏插槽，通过使用内置的<code>NormalToolbar</code>普通点击触发事件组件，<code>DropdownToolbar</code>下拉点击触发事件组件，和<code>ModalToolbar</code>弹窗组件进行扩展。将<code>defToolbars</code>插槽中的组件下标穿插在<code>toolbars</code>实现展示（这并不规范）</p>
 
-        <details  data-line="623" class="md-editor-code" open="">
+        <details  data-line="621" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -895,40 +894,40 @@
         </details>
       </li>
 </ul>
-<p data-line="649">扩展组件属性参考<a href="#%F0%9F%AA%A4%20%E5%86%85%E7%BD%AE%E7%BB%84%E4%BB%B6">内置组件</a>，使用示例参见<a href="https://github.com/imzbf/md-editor-extension/tree/develop/packages/rt/components" target="_blank">md-editor-extension</a>，提供<strong>标记</strong>、<strong>表情</strong>和<strong>弹窗预览</strong>扩展组件。</p>
-<hr data-line="651">
-<h3 id="🪒 noPrettier" tabindex="-1" data-line="653"><a class="header-anchor" href="#🪒 noPrettier">🪒 noPrettier</a></h3>
-<ul data-line="655">
-<li data-line="655">
-<p data-line="655"><strong>类型</strong>：<code>boolean</code></p>
+<p data-line="647">扩展组件属性参考<a href="#%F0%9F%AA%A4%20%E5%86%85%E7%BD%AE%E7%BB%84%E4%BB%B6">内置组件</a>，使用示例参见<a href="https://github.com/imzbf/md-editor-extension/tree/develop/packages/rt/components" target="_blank">md-editor-extension</a>，提供<strong>标记</strong>、<strong>表情</strong>和<strong>弹窗预览</strong>扩展组件。</p>
+<hr data-line="649">
+<h3 id="🪒 noPrettier" tabindex="-1" data-line="651"><a class="header-anchor" href="#🪒 noPrettier">🪒 noPrettier</a></h3>
+<ul data-line="653">
+<li data-line="653">
+<p data-line="653"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="656">
-<p data-line="656"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="658">是否禁用 Prettier 对 Markdown 内容的格式化。设置为<code>true</code>时禁用。</p>
-</li>
-</ul>
-<hr data-line="660">
-<h3 id="🤏 tabWidth" tabindex="-1" data-line="662"><a class="header-anchor" href="#🤏 tabWidth">🤏 tabWidth</a></h3>
-<ul data-line="664">
-<li data-line="664">
-<p data-line="664"><strong>类型</strong>：<code>number</code></p>
-</li>
-<li data-line="665">
-<p data-line="665"><strong>默认值</strong>：<code>2</code></p>
-<p data-line="667">编辑器一个 TAB 键等于空格数。</p>
+<li data-line="654">
+<p data-line="654"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="656">是否禁用 Prettier 对 Markdown 内容的格式化。设置为<code>true</code>时禁用。</p>
 </li>
 </ul>
-<hr data-line="669">
-<h3 id="📅 tableShape" tabindex="-1" data-line="671"><a class="header-anchor" href="#📅 tableShape">📅 tableShape</a></h3>
-<ul data-line="673">
-<li data-line="673">
-<p data-line="673"><strong>类型</strong>：<code>[number, number] \| [number, number, number, number]</code></p>
+<hr data-line="658">
+<h3 id="🤏 tabWidth" tabindex="-1" data-line="660"><a class="header-anchor" href="#🤏 tabWidth">🤏 tabWidth</a></h3>
+<ul data-line="662">
+<li data-line="662">
+<p data-line="662"><strong>类型</strong>：<code>number</code></p>
 </li>
-<li data-line="674">
-<p data-line="674"><strong>默认值</strong>：<code>[6, 4]</code></p>
-<p data-line="676">标题栏添加表格时，预设待选表格大小，第一个代表最大列数，第二个代表最大行数，第三个代表扩展最大列数，第四个代表扩展最大行数。</p>
+<li data-line="663">
+<p data-line="663"><strong>默认值</strong>：<code>2</code></p>
+<p data-line="665">编辑器一个 TAB 键等于空格数。</p>
+</li>
+</ul>
+<hr data-line="667">
+<h3 id="📅 tableShape" tabindex="-1" data-line="669"><a class="header-anchor" href="#📅 tableShape">📅 tableShape</a></h3>
+<ul data-line="671">
+<li data-line="671">
+<p data-line="671"><strong>类型</strong>：<code>[number, number] \| [number, number, number, number]</code></p>
+</li>
+<li data-line="672">
+<p data-line="672"><strong>默认值</strong>：<code>[6, 4]</code></p>
+<p data-line="674">标题栏添加表格时，预设待选表格大小，第一个代表最大列数，第二个代表最大行数，第三个代表扩展最大列数，第四个代表扩展最大行数。</p>
 
-        <details  data-line="678" class="md-editor-code" open="">
+        <details  data-line="676" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -943,65 +942,65 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">() =&gt; &lt;MdEditor tableShape={tableShape}&gt;</span></span></span></code></pre>
 
         </details>
-      <figure data-line="684"><img src="https://imzbf.github.io/md-editor-rt/imgs/20211216165424.png" alt="表格预设大小预览" class="md-zoom"></figure>
+      <figure data-line="682"><img src="https://imzbf.github.io/md-editor-rt/imgs/20211216165424.png" alt="表格预设大小预览" class="md-zoom"></figure>
 </li>
 </ul>
-<hr data-line="686">
-<h3 id="🪧 placeholder" tabindex="-1" data-line="688"><a class="header-anchor" href="#🪧 placeholder">🪧 placeholder</a></h3>
-<ul data-line="690">
-<li data-line="690">
-<p data-line="690"><strong>类型</strong>：<code>string</code></p>
+<hr data-line="684">
+<h3 id="🪧 placeholder" tabindex="-1" data-line="686"><a class="header-anchor" href="#🪧 placeholder">🪧 placeholder</a></h3>
+<ul data-line="688">
+<li data-line="688">
+<p data-line="688"><strong>类型</strong>：<code>string</code></p>
 </li>
-<li data-line="691">
-<p data-line="691"><strong>默认值</strong>：<code>''</code></p>
-<p data-line="693">啊这-_-！</p>
-</li>
-</ul>
-<hr data-line="695">
-<h3 id="🦶 footers" tabindex="-1" data-line="697"><a class="header-anchor" href="#🦶 footers">🦶 footers</a></h3>
-<ul data-line="699">
-<li data-line="699">
-<p data-line="699"><strong>类型</strong>：<code>Array&lt;'markdownTotal' | '=' | 'scrollSwitch' | number&gt;</code></p>
-</li>
-<li data-line="700">
-<p data-line="700"><strong>默认值</strong>：<code>['markdownTotal', '=', 'scrollSwitch']</code></p>
-<p data-line="702">页脚显示内容，<code>'='</code>左右分割，设置为<code>[]</code>不显示页脚。</p>
+<li data-line="689">
+<p data-line="689"><strong>默认值</strong>：<code>''</code></p>
+<p data-line="691">啊这-_-！</p>
 </li>
 </ul>
-<hr data-line="704">
-<h3 id="🦿 defFooters" tabindex="-1" data-line="706"><a class="header-anchor" href="#🦿 defFooters">🦿 defFooters</a></h3>
-<ul data-line="708">
-<li data-line="708">
-<p data-line="708"><strong>类型</strong>：<code>Array&lt;string | ReactElement&gt;</code></p>
+<hr data-line="693">
+<h3 id="🦶 footers" tabindex="-1" data-line="695"><a class="header-anchor" href="#🦶 footers">🦶 footers</a></h3>
+<ul data-line="697">
+<li data-line="697">
+<p data-line="697"><strong>类型</strong>：<code>Array&lt;'markdownTotal' | '=' | 'scrollSwitch' | number&gt;</code></p>
 </li>
-<li data-line="709">
-<p data-line="709"><strong>默认值</strong>：<code>[]</code></p>
-<p data-line="711">自定义扩展页脚。</p>
-<p data-line="713">示例代码见<a href="https://github.com/imzbf/md-editor-rt/blob/docs/src/pages/Preview/index.tsx" target="_blank">文档页源码</a>。</p>
-</li>
-</ul>
-<hr data-line="715">
-<h3 id="⛵️ scrollAuto" tabindex="-1" data-line="717"><a class="header-anchor" href="#⛵️ scrollAuto">⛵️ scrollAuto</a></h3>
-<ul data-line="719">
-<li data-line="719">
-<p data-line="719"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="720">
-<p data-line="720"><strong>默认值</strong>：<code>true</code></p>
-<p data-line="722">默认左右同步滚动状态。</p>
+<li data-line="698">
+<p data-line="698"><strong>默认值</strong>：<code>['markdownTotal', '=', 'scrollSwitch']</code></p>
+<p data-line="700">页脚显示内容，<code>'='</code>左右分割，设置为<code>[]</code>不显示页脚。</p>
 </li>
 </ul>
-<hr data-line="724">
-<h3 id="🥹 noUploadImg" tabindex="-1" data-line="726"><a class="header-anchor" href="#🥹 noUploadImg">🥹 noUploadImg</a></h3>
-<ul data-line="728">
-<li data-line="728">
-<p data-line="728"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="702">
+<h3 id="🦿 defFooters" tabindex="-1" data-line="704"><a class="header-anchor" href="#🦿 defFooters">🦿 defFooters</a></h3>
+<ul data-line="706">
+<li data-line="706">
+<p data-line="706"><strong>类型</strong>：<code>Array&lt;string | ReactElement&gt;</code></p>
 </li>
-<li data-line="729">
-<p data-line="729"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="731">工具栏不显示上传图片入口。</p>
+<li data-line="707">
+<p data-line="707"><strong>默认值</strong>：<code>[]</code></p>
+<p data-line="709">自定义扩展页脚。</p>
+<p data-line="711">示例代码见<a href="https://github.com/imzbf/md-editor-rt/blob/docs/src/pages/Preview/index.tsx" target="_blank">文档页源码</a>。</p>
+</li>
+</ul>
+<hr data-line="713">
+<h3 id="⛵️ scrollAuto" tabindex="-1" data-line="715"><a class="header-anchor" href="#⛵️ scrollAuto">⛵️ scrollAuto</a></h3>
+<ul data-line="717">
+<li data-line="717">
+<p data-line="717"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="718">
+<p data-line="718"><strong>默认值</strong>：<code>true</code></p>
+<p data-line="720">默认左右同步滚动状态。</p>
+</li>
+</ul>
+<hr data-line="722">
+<h3 id="🥹 noUploadImg" tabindex="-1" data-line="724"><a class="header-anchor" href="#🥹 noUploadImg">🥹 noUploadImg</a></h3>
+<ul data-line="726">
+<li data-line="726">
+<p data-line="726"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="727">
+<p data-line="727"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="729">工具栏不显示上传图片入口。</p>
 
-        <details  data-line="733" class="md-editor-code" open="">
+        <details  data-line="731" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1016,72 +1015,72 @@
         </details>
       </li>
 </ul>
-<hr data-line="737">
-<h3 id="🔬 autoFocus" tabindex="-1" data-line="739"><a class="header-anchor" href="#🔬 autoFocus">🔬 autoFocus</a></h3>
-<ul data-line="741">
-<li data-line="741">
-<p data-line="741"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="735">
+<h3 id="🔬 autoFocus" tabindex="-1" data-line="737"><a class="header-anchor" href="#🔬 autoFocus">🔬 autoFocus</a></h3>
+<ul data-line="739">
+<li data-line="739">
+<p data-line="739"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="742">
-<p data-line="742"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="744">原生属性，文本区域自动获得焦点。</p>
-</li>
-</ul>
-<hr data-line="746">
-<h3 id="🔩 disabled" tabindex="-1" data-line="748"><a class="header-anchor" href="#🔩 disabled">🔩 disabled</a></h3>
-<ul data-line="750">
-<li data-line="750">
-<p data-line="750"><strong>类型</strong>：<code>boolean</code></p>
-</li>
-<li data-line="751">
-<p data-line="751"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="753">原生属性，禁用文本区域。</p>
+<li data-line="740">
+<p data-line="740"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="742">原生属性，文本区域自动获得焦点。</p>
 </li>
 </ul>
-<hr data-line="755">
-<h3 id="🔒 readOnly" tabindex="-1" data-line="757"><a class="header-anchor" href="#🔒 readOnly">🔒 readOnly</a></h3>
-<ul data-line="759">
-<li data-line="759">
-<p data-line="759"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="744">
+<h3 id="🔩 disabled" tabindex="-1" data-line="746"><a class="header-anchor" href="#🔩 disabled">🔩 disabled</a></h3>
+<ul data-line="748">
+<li data-line="748">
+<p data-line="748"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="760">
-<p data-line="760"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="762">文本区域为只读，禁止编辑，但仍可选择和复制内容。</p>
-</li>
-</ul>
-<hr data-line="764">
-<h3 id="📏 maxLength" tabindex="-1" data-line="766"><a class="header-anchor" href="#📏 maxLength">📏 maxLength</a></h3>
-<ul data-line="768">
-<li data-line="768">
-<p data-line="768"><strong>类型</strong>：<code>number</code></p>
-</li>
-<li data-line="769">
-<p data-line="769"><strong>默认值</strong>：<code>undefined</code></p>
-<p data-line="771">原生属性，文本区域允许的最大字符数。</p>
+<li data-line="749">
+<p data-line="749"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="751">原生属性，禁用文本区域。</p>
 </li>
 </ul>
-<hr data-line="773">
-<h3 id="📥 autoDetectCode" tabindex="-1" data-line="775"><a class="header-anchor" href="#📥 autoDetectCode">📥 autoDetectCode</a></h3>
-<ul data-line="777">
-<li data-line="777">
-<p data-line="777"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="753">
+<h3 id="🔒 readOnly" tabindex="-1" data-line="755"><a class="header-anchor" href="#🔒 readOnly">🔒 readOnly</a></h3>
+<ul data-line="757">
+<li data-line="757">
+<p data-line="757"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="778">
-<p data-line="778"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="780">是否启用自动识别粘贴代码类别，目前仅支持从<code>vscode</code>复制的内容。</p>
+<li data-line="758">
+<p data-line="758"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="760">文本区域为只读，禁止编辑，但仍可选择和复制内容。</p>
 </li>
 </ul>
-<hr data-line="782">
-<h3 id="📝 completions" tabindex="-1" data-line="784"><a class="header-anchor" href="#📝 completions">📝 completions</a></h3>
-<ul data-line="786">
-<li data-line="786">
-<p data-line="786"><strong>类型</strong>：<code>Array&lt;CompletionSource&gt;</code></p>
+<hr data-line="762">
+<h3 id="📏 maxLength" tabindex="-1" data-line="764"><a class="header-anchor" href="#📏 maxLength">📏 maxLength</a></h3>
+<ul data-line="766">
+<li data-line="766">
+<p data-line="766"><strong>类型</strong>：<code>number</code></p>
 </li>
-<li data-line="787">
-<p data-line="787"><strong>默认值</strong>：<code>undefined</code></p>
-<p data-line="789">添加额外的输入自动完成来源。</p>
+<li data-line="767">
+<p data-line="767"><strong>默认值</strong>：<code>undefined</code></p>
+<p data-line="769">原生属性，文本区域允许的最大字符数。</p>
+</li>
+</ul>
+<hr data-line="771">
+<h3 id="📥 autoDetectCode" tabindex="-1" data-line="773"><a class="header-anchor" href="#📥 autoDetectCode">📥 autoDetectCode</a></h3>
+<ul data-line="775">
+<li data-line="775">
+<p data-line="775"><strong>类型</strong>：<code>boolean</code></p>
+</li>
+<li data-line="776">
+<p data-line="776"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="778">是否启用自动识别粘贴代码类别，目前仅支持从<code>vscode</code>复制的内容。</p>
+</li>
+</ul>
+<hr data-line="780">
+<h3 id="📝 completions" tabindex="-1" data-line="782"><a class="header-anchor" href="#📝 completions">📝 completions</a></h3>
+<ul data-line="784">
+<li data-line="784">
+<p data-line="784"><strong>类型</strong>：<code>Array&lt;CompletionSource&gt;</code></p>
+</li>
+<li data-line="785">
+<p data-line="785"><strong>默认值</strong>：<code>undefined</code></p>
+<p data-line="787">添加额外的输入自动完成来源。</p>
 
-        <details  data-line="791" class="md-editor-code">
+        <details  data-line="789" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1126,106 +1125,106 @@
         </details>
       </li>
 </ul>
-<hr data-line="825">
-<h3 id="📥 showToolbarName" tabindex="-1" data-line="827"><a class="header-anchor" href="#📥 showToolbarName">📥 showToolbarName</a></h3>
-<ul data-line="829">
-<li data-line="829">
-<p data-line="829"><strong>类型</strong>：<code>boolean</code></p>
+<hr data-line="823">
+<h3 id="📥 showToolbarName" tabindex="-1" data-line="825"><a class="header-anchor" href="#📥 showToolbarName">📥 showToolbarName</a></h3>
+<ul data-line="827">
+<li data-line="827">
+<p data-line="827"><strong>类型</strong>：<code>boolean</code></p>
 </li>
-<li data-line="830">
-<p data-line="830"><strong>默认值</strong>：<code>false</code></p>
-<p data-line="832">是否在工具栏下面显示对应的文字名称</p>
-</li>
-</ul>
-<figure data-line="834"><img src="https://imzbf.github.io/md-editor-rt/imgs/showToolbarName.png" alt="" class="md-zoom"></figure>
-<hr data-line="836">
-<h3 id="📥 inputBoxWidth" tabindex="-1" data-line="838"><a class="header-anchor" href="#📥 inputBoxWidth">📥 inputBoxWidth</a></h3>
-<ul data-line="840">
-<li data-line="840">
-<p data-line="840"><strong>类型</strong>：<code>string</code></p>
-</li>
-<li data-line="841">
-<p data-line="841"><strong>默认值</strong>：<code>'50%'</code></p>
-<p data-line="843">输入框默认的宽度</p>
+<li data-line="828">
+<p data-line="828"><strong>默认值</strong>：<code>false</code></p>
+<p data-line="830">是否在工具栏下面显示对应的文字名称</p>
 </li>
 </ul>
-<figure data-line="845"><img src="https://imzbf.github.io/md-editor-rt/imgs/drag-width.gif" alt="" class="md-zoom"></figure>
-<hr data-line="847">
-<h3 id="🪒 transformImgUrl" tabindex="-1" data-line="849"><a class="header-anchor" href="#🪒 transformImgUrl">🪒 transformImgUrl</a></h3>
-<ul data-line="851">
-<li data-line="851">
-<p data-line="851"><strong>类型</strong>：<code>(imgUrl: string) =&gt; string | Promise&lt;string&gt;</code></p>
+<figure data-line="832"><img src="https://imzbf.github.io/md-editor-rt/imgs/showToolbarName.png" alt="" class="md-zoom"></figure>
+<hr data-line="834">
+<h3 id="📥 inputBoxWidth" tabindex="-1" data-line="836"><a class="header-anchor" href="#📥 inputBoxWidth">📥 inputBoxWidth</a></h3>
+<ul data-line="838">
+<li data-line="838">
+<p data-line="838"><strong>类型</strong>：<code>string</code></p>
 </li>
-<li data-line="852">
-<p data-line="852"><strong>默认值</strong>：<code>t =&gt; t</code></p>
-<p data-line="854">转换图片链接</p>
-</li>
-</ul>
-<hr data-line="856">
-<h3 id="🔖 catalogLayout" tabindex="-1" data-line="858"><a class="header-anchor" href="#🔖 catalogLayout">🔖 catalogLayout</a></h3>
-<ul data-line="860">
-<li data-line="860">
-<p data-line="860"><strong>类型</strong>：<code>'fixed' | 'flat'</code></p>
-</li>
-<li data-line="861">
-<p data-line="861"><strong>默认值</strong>：<code>'fixed'</code></p>
-<p data-line="863">&gt;=5.3.0 内置的目录显示的状态，'fixed': 悬浮在内容上方，'flat': 展示在右侧。</p>
+<li data-line="839">
+<p data-line="839"><strong>默认值</strong>：<code>'50%'</code></p>
+<p data-line="841">输入框的默认宽度。建议使用百分比，例如 <code>'60%'</code>。如果传入的值以 <code>px</code> 结尾，编辑器会回退到 <code>'50%'</code>。</p>
 </li>
 </ul>
-<hr data-line="865">
-<h3 id="📇 catalogMaxDepth" tabindex="-1" data-line="867"><a class="header-anchor" href="#📇 catalogMaxDepth">📇 catalogMaxDepth</a></h3>
-<ul data-line="869">
-<li data-line="869">
-<p data-line="869"><strong>类型</strong>：<code>number</code></p>
+<figure data-line="843"><img src="https://imzbf.github.io/md-editor-rt/imgs/drag-width.gif" alt="" class="md-zoom"></figure>
+<hr data-line="845">
+<h3 id="🪒 transformImgUrl" tabindex="-1" data-line="847"><a class="header-anchor" href="#🪒 transformImgUrl">🪒 transformImgUrl</a></h3>
+<ul data-line="849">
+<li data-line="849">
+<p data-line="849"><strong>类型</strong>：<code>(imgUrl: string) =&gt; string | Promise&lt;string&gt;</code></p>
 </li>
-<li data-line="870">
-<p data-line="870"><strong>默认值</strong>：<code>undefined</code></p>
-<p data-line="872">&gt;=5.5.0 控制要显示的目录的最大深度。</p>
-</li>
-</ul>
-<hr data-line="874">
-<h2 id="🧵 MdPreview 绑定事件" tabindex="-1" data-line="876"><a class="header-anchor" href="#🧵 MdPreview 绑定事件">🧵 MdPreview 绑定事件</a></h2>
-<h3 id="📞 onChange" tabindex="-1" data-line="878"><a class="header-anchor" href="#📞 onChange">📞 onChange</a></h3>
-<ul data-line="880">
-<li data-line="880">
-<p data-line="880"><strong>类型</strong>：<code>(v: string) =&gt; void</code></p>
-<p data-line="882">内容变化事件（当前与<code>textare</code>的<code>oninput</code>事件绑定，每输入一个单字即会触发）。</p>
+<li data-line="850">
+<p data-line="850"><strong>默认值</strong>：<code>t =&gt; t</code></p>
+<p data-line="852">转换图片链接</p>
 </li>
 </ul>
-<hr data-line="884">
-<h3 id="🚁 onHtmlChanged" tabindex="-1" data-line="886"><a class="header-anchor" href="#🚁 onHtmlChanged">🚁 onHtmlChanged</a></h3>
-<ul data-line="888">
-<li data-line="888">
-<p data-line="888"><strong>类型</strong>：<code>(h: string) =&gt; void</code></p>
-<p data-line="890">html 变化回调事件，用于获取预览 html 代码。</p>
+<hr data-line="854">
+<h3 id="🔖 catalogLayout" tabindex="-1" data-line="856"><a class="header-anchor" href="#🔖 catalogLayout">🔖 catalogLayout</a></h3>
+<ul data-line="858">
+<li data-line="858">
+<p data-line="858"><strong>类型</strong>：<code>'fixed' | 'flat'</code></p>
+</li>
+<li data-line="859">
+<p data-line="859"><strong>默认值</strong>：<code>'fixed'</code></p>
+<p data-line="861">&gt;=5.3.0 内置的目录显示的状态，'fixed': 悬浮在内容上方，'flat': 展示在右侧。</p>
 </li>
 </ul>
-<hr data-line="892">
-<h3 id="🗒 onGetCatalog" tabindex="-1" data-line="894"><a class="header-anchor" href="#🗒 onGetCatalog">🗒 onGetCatalog</a></h3>
-<ul data-line="896">
-<li data-line="896">
-<p data-line="896"><strong>类型</strong>：<code>(list: HeadList[]) =&gt; void</code></p>
-<p data-line="898">动态获取<code>markdown</code>目录。</p>
+<hr data-line="863">
+<h3 id="📇 catalogMaxDepth" tabindex="-1" data-line="865"><a class="header-anchor" href="#📇 catalogMaxDepth">📇 catalogMaxDepth</a></h3>
+<ul data-line="867">
+<li data-line="867">
+<p data-line="867"><strong>类型</strong>：<code>number</code></p>
+</li>
+<li data-line="868">
+<p data-line="868"><strong>默认值</strong>：<code>undefined</code></p>
+<p data-line="870">&gt;=5.5.0 控制要显示的目录的最大深度。</p>
 </li>
 </ul>
-<hr data-line="900">
-<h3 id="🔃 onRemount" tabindex="-1" data-line="902"><a class="header-anchor" href="#🔃 onRemount">🔃 onRemount</a></h3>
-<ul data-line="904">
-<li data-line="904">
-<p data-line="904"><strong>类型</strong>：<code>() =&gt; void</code></p>
-<p data-line="906">&gt;=5.3.0 内容重新挂载事件，在这个事件中能够正确获取到内容中的节点。</p>
+<hr data-line="872">
+<h2 id="🧵 MdPreview 绑定事件" tabindex="-1" data-line="874"><a class="header-anchor" href="#🧵 MdPreview 绑定事件">🧵 MdPreview 绑定事件</a></h2>
+<h3 id="📞 onChange" tabindex="-1" data-line="876"><a class="header-anchor" href="#📞 onChange">📞 onChange</a></h3>
+<ul data-line="878">
+<li data-line="878">
+<p data-line="878"><strong>类型</strong>：<code>(v: string) =&gt; void</code></p>
+<p data-line="880">内容变化事件（当前与<code>textare</code>的<code>oninput</code>事件绑定，每输入一个单字即会触发）。</p>
 </li>
 </ul>
-<hr data-line="908">
-<h2 id="🪢 MdEditor 绑定事件" tabindex="-1" data-line="910"><a class="header-anchor" href="#🪢 MdEditor 绑定事件">🪢 MdEditor 绑定事件</a></h2>
-<p data-line="912">除去和<code>MdPreview</code>相同的以外：</p>
-<h3 id="💾 onSave" tabindex="-1" data-line="914"><a class="header-anchor" href="#💾 onSave">💾 onSave</a></h3>
-<ul data-line="916">
-<li data-line="916">
-<p data-line="916"><strong>类型</strong>：<code>(v: string, h: Promise&lt;string&gt;) =&gt; void</code></p>
-<p data-line="918">保存事件，快捷键与保存按钮均会触发。</p>
+<hr data-line="882">
+<h3 id="🚁 onHtmlChanged" tabindex="-1" data-line="884"><a class="header-anchor" href="#🚁 onHtmlChanged">🚁 onHtmlChanged</a></h3>
+<ul data-line="886">
+<li data-line="886">
+<p data-line="886"><strong>类型</strong>：<code>(h: string) =&gt; void</code></p>
+<p data-line="888">html 变化回调事件，用于获取预览 html 代码。</p>
+</li>
+</ul>
+<hr data-line="890">
+<h3 id="🗒 onGetCatalog" tabindex="-1" data-line="892"><a class="header-anchor" href="#🗒 onGetCatalog">🗒 onGetCatalog</a></h3>
+<ul data-line="894">
+<li data-line="894">
+<p data-line="894"><strong>类型</strong>：<code>(list: HeadList[]) =&gt; void</code></p>
+<p data-line="896">动态获取<code>markdown</code>目录。</p>
+</li>
+</ul>
+<hr data-line="898">
+<h3 id="🔃 onRemount" tabindex="-1" data-line="900"><a class="header-anchor" href="#🔃 onRemount">🔃 onRemount</a></h3>
+<ul data-line="902">
+<li data-line="902">
+<p data-line="902"><strong>类型</strong>：<code>() =&gt; void</code></p>
+<p data-line="904">&gt;=5.3.0 内容重新挂载事件，在这个事件中能够正确获取到内容中的节点。</p>
+</li>
+</ul>
+<hr data-line="906">
+<h2 id="🪢 MdEditor 绑定事件" tabindex="-1" data-line="908"><a class="header-anchor" href="#🪢 MdEditor 绑定事件">🪢 MdEditor 绑定事件</a></h2>
+<p data-line="910">除去和<code>MdPreview</code>相同的以外：</p>
+<h3 id="💾 onSave" tabindex="-1" data-line="912"><a class="header-anchor" href="#💾 onSave">💾 onSave</a></h3>
+<ul data-line="914">
+<li data-line="914">
+<p data-line="914"><strong>类型</strong>：<code>(v: string, h: Promise&lt;string&gt;) =&gt; void</code></p>
+<p data-line="916">保存事件，快捷键与保存按钮均会触发。</p>
 
-        <details  data-line="920" class="md-editor-code" open="">
+        <details  data-line="918" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1251,14 +1250,14 @@
         </details>
       </li>
 </ul>
-<hr data-line="935">
-<h3 id="📸 onUploadImg" tabindex="-1" data-line="937"><a class="header-anchor" href="#📸 onUploadImg">📸 onUploadImg</a></h3>
-<ul data-line="939">
-<li data-line="939">
-<p data-line="939"><strong>类型</strong>：<code>(files: Array&lt;File&gt;, callback: (urls: string[] | { url: string; alt: string; title: string }[]) =&gt; void) =&gt; void</code></p>
-<p data-line="941">上传图片事件，弹窗会等待上传结果，务必将上传后的 urls 作为 callback 入参回传。</p>
+<hr data-line="933">
+<h3 id="📸 onUploadImg" tabindex="-1" data-line="935"><a class="header-anchor" href="#📸 onUploadImg">📸 onUploadImg</a></h3>
+<ul data-line="937">
+<li data-line="937">
+<p data-line="937"><strong>类型</strong>：<code>(files: Array&lt;File&gt;, callback: (urls: string[] | { url: string; alt: string; title: string }[]) =&gt; void) =&gt; void</code></p>
+<p data-line="939">上传图片事件，弹窗会等待上传结果，务必将上传后的 urls 作为 callback 入参回传。</p>
 
-        <details  data-line="943" class="md-editor-code">
+        <details  data-line="941" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1312,14 +1311,14 @@
         </details>
       </li>
 </ul>
-<hr data-line="986">
-<h3 id="💀 onError" tabindex="-1" data-line="988"><a class="header-anchor" href="#💀 onError">💀 onError</a></h3>
-<ul data-line="990">
-<li data-line="990">
-<p data-line="990"><strong>类型</strong>：<code>(err: InnerError) =&gt; void</code></p>
-<p data-line="992">捕获执行错误事件，包括 <code>Cropper</code>、<code>fullscreen</code>、<code>prettier</code> 实例未加载完成时的操作、输入内容超出限制长度、<code>mermaid</code> 渲染错误，以及 <code>echarts</code> 的解析、清洗或渲染错误。</p>
+<hr data-line="984">
+<h3 id="💀 onError" tabindex="-1" data-line="986"><a class="header-anchor" href="#💀 onError">💀 onError</a></h3>
+<ul data-line="988">
+<li data-line="988">
+<p data-line="988"><strong>类型</strong>：<code>(err: InnerError) =&gt; void</code></p>
+<p data-line="990">捕获执行错误事件，包括 <code>Cropper</code>、<code>fullscreen</code>、<code>prettier</code> 实例未加载完成时的操作、输入内容超出限制长度、<code>mermaid</code> 渲染错误，以及 <code>echarts</code> 的解析、清洗或渲染错误。</p>
 
-        <details  data-line="994" class="md-editor-code" open="">
+        <details  data-line="992" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1338,7 +1337,7 @@
 
         </details>
       
-        <details  data-line="1003" class="md-editor-code" open="">
+        <details  data-line="1001" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1357,14 +1356,14 @@
         </details>
       </li>
 </ul>
-<hr data-line="1011">
-<h3 id="🐾 onBlur" tabindex="-1" data-line="1013"><a class="header-anchor" href="#🐾 onBlur">🐾 onBlur</a></h3>
-<ul data-line="1015">
-<li data-line="1015">
-<p data-line="1015"><strong>类型</strong>：<code>(event: FocusEvent) =&gt; void</code></p>
-<p data-line="1017">输入框失去焦点时触发事件。</p>
+<hr data-line="1009">
+<h3 id="🐾 onBlur" tabindex="-1" data-line="1011"><a class="header-anchor" href="#🐾 onBlur">🐾 onBlur</a></h3>
+<ul data-line="1013">
+<li data-line="1013">
+<p data-line="1013"><strong>类型</strong>：<code>(event: FocusEvent) =&gt; void</code></p>
+<p data-line="1015">输入框失去焦点时触发事件。</p>
 
-        <details  data-line="1019" class="md-editor-code" open="">
+        <details  data-line="1017" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1383,30 +1382,30 @@
         </details>
       </li>
 </ul>
-<hr data-line="1027">
-<h3 id="🔖 onFocus" tabindex="-1" data-line="1029"><a class="header-anchor" href="#🔖 onFocus">🔖 onFocus</a></h3>
-<ul data-line="1031">
-<li data-line="1031">
-<p data-line="1031"><strong>类型</strong>：<code>(event: FocusEvent) =&gt; void</code></p>
-<p data-line="1033">输入框获得焦点时触发事件。</p>
+<hr data-line="1025">
+<h3 id="🔖 onFocus" tabindex="-1" data-line="1027"><a class="header-anchor" href="#🔖 onFocus">🔖 onFocus</a></h3>
+<ul data-line="1029">
+<li data-line="1029">
+<p data-line="1029"><strong>类型</strong>：<code>(event: FocusEvent) =&gt; void</code></p>
+<p data-line="1031">输入框获得焦点时触发事件。</p>
 </li>
 </ul>
-<hr data-line="1035">
-<h3 id="🔖 onInput" tabindex="-1" data-line="1037"><a class="header-anchor" href="#🔖 onInput">🔖 onInput</a></h3>
-<ul data-line="1039">
-<li data-line="1039">
-<p data-line="1039"><strong>类型</strong>：<code>(event: Event) =&gt; void</code></p>
-<p data-line="1041">输入框键入内容事件。</p>
+<hr data-line="1033">
+<h3 id="🔖 onInput" tabindex="-1" data-line="1035"><a class="header-anchor" href="#🔖 onInput">🔖 onInput</a></h3>
+<ul data-line="1037">
+<li data-line="1037">
+<p data-line="1037"><strong>类型</strong>：<code>(event: Event) =&gt; void</code></p>
+<p data-line="1039">输入框键入内容事件。</p>
 </li>
 </ul>
-<hr data-line="1043">
-<h3 id="🔖 onDrop" tabindex="-1" data-line="1045"><a class="header-anchor" href="#🔖 onDrop">🔖 onDrop</a></h3>
-<ul data-line="1047">
-<li data-line="1047">
-<p data-line="1047"><strong>类型</strong>：<code>(event: DragEvent) =&gt; void</code></p>
-<p data-line="1049">拖放内容事件。</p>
+<hr data-line="1041">
+<h3 id="🔖 onDrop" tabindex="-1" data-line="1043"><a class="header-anchor" href="#🔖 onDrop">🔖 onDrop</a></h3>
+<ul data-line="1045">
+<li data-line="1045">
+<p data-line="1045"><strong>类型</strong>：<code>(event: DragEvent) =&gt; void</code></p>
+<p data-line="1047">拖放内容事件。</p>
 
-        <details  data-line="1051" class="md-editor-code" open="">
+        <details  data-line="1049" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1433,19 +1432,19 @@
         </details>
       </li>
 </ul>
-<hr data-line="1067">
-<h3 id="🔖 onInputBoxWidthChange" tabindex="-1" data-line="1069"><a class="header-anchor" href="#🔖 onInputBoxWidthChange">🔖 onInputBoxWidthChange</a></h3>
-<ul data-line="1071">
-<li data-line="1071">
-<p data-line="1071"><strong>类型</strong>：<code>(width: string) =&gt; void</code></p>
-<p data-line="1073">调整输入框宽度事件</p>
+<hr data-line="1065">
+<h3 id="🔖 onInputBoxWidthChange" tabindex="-1" data-line="1067"><a class="header-anchor" href="#🔖 onInputBoxWidthChange">🔖 onInputBoxWidthChange</a></h3>
+<ul data-line="1069">
+<li data-line="1069">
+<p data-line="1069"><strong>类型</strong>：<code>(width: string) =&gt; void</code></p>
+<p data-line="1071">调整输入框宽度事件</p>
 </li>
 </ul>
-<hr data-line="1075">
-<h2 id="🤱🏼 实例暴露" tabindex="-1" data-line="1077"><a class="header-anchor" href="#🤱🏼 实例暴露">🤱🏼 实例暴露</a></h2>
-<p data-line="1079">2.5.0 版本之后，编辑器暴露了若干方法在组件实例上，用来快捷监听编辑器内部状态或对调整内部状态。</p>
+<hr data-line="1073">
+<h2 id="🤱🏼 实例暴露" tabindex="-1" data-line="1075"><a class="header-anchor" href="#🤱🏼 实例暴露">🤱🏼 实例暴露</a></h2>
+<p data-line="1077">2.5.0 版本之后，编辑器暴露了若干方法在组件实例上，用来快捷监听编辑器内部状态或对调整内部状态。</p>
 
-        <details  data-line="1081" class="md-editor-code" open="">
+        <details  data-line="1079" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1472,104 +1471,104 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <table data-line="1099">
-<thead data-line="1099">
-<tr data-line="1099">
+      <table data-line="1097">
+<thead data-line="1097">
+<tr data-line="1097">
 <th>Name</th>
 <th>MdEditor</th>
 <th>MdPreview</th>
 </tr>
 </thead>
-<tbody data-line="1101">
-<tr data-line="1101">
+<tbody data-line="1099">
+<tr data-line="1099">
 <td>on</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1102">
+<tr data-line="1100">
 <td>togglePageFullscreen</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1103">
+<tr data-line="1101">
 <td>toggleFullscreen</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1104">
+<tr data-line="1102">
 <td>togglePreview</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1105">
+<tr data-line="1103">
 <td>togglePreviewOnly</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1106">
+<tr data-line="1104">
 <td>toggleHtmlPreview</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1107">
+<tr data-line="1105">
 <td>toggleCatalog</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1108">
+<tr data-line="1106">
 <td>triggerSave</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1109">
+<tr data-line="1107">
 <td>insert</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1110">
+<tr data-line="1108">
 <td>focus</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1111">
+<tr data-line="1109">
 <td>rerender</td>
 <td>√</td>
 <td>√</td>
 </tr>
-<tr data-line="1112">
+<tr data-line="1110">
 <td>getSelectedText</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1113">
+<tr data-line="1111">
 <td>resetHistory</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1114">
+<tr data-line="1112">
 <td>domEventHandlers</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1115">
+<tr data-line="1113">
 <td>execCommand</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1116">
+<tr data-line="1114">
 <td>getEditorView</td>
 <td>√</td>
 <td>×</td>
 </tr>
 </tbody>
 </table>
-<h3 id="👂🏼 on" tabindex="-1" data-line="1118"><a class="header-anchor" href="#👂🏼 on">👂🏼 on</a></h3>
-<p data-line="1120">监听编辑器内部状态，包括：屏幕全屏、浏览器全屏、预览文本、预览 html、目录等。</p>
-<ul data-line="1122">
-<li data-line="1122">
-<p data-line="1122">pageFullscreen</p>
+<h3 id="👂🏼 on" tabindex="-1" data-line="1116"><a class="header-anchor" href="#👂🏼 on">👂🏼 on</a></h3>
+<p data-line="1118">监听编辑器内部状态，包括：屏幕全屏、浏览器全屏、预览文本、预览 html、目录等。</p>
+<ul data-line="1120">
+<li data-line="1120">
+<p data-line="1120">pageFullscreen</p>
 
-        <details  data-line="1124" class="md-editor-code" open="">
+        <details  data-line="1122" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1583,10 +1582,10 @@
 
         </details>
       </li>
-<li data-line="1128">
-<p data-line="1128">fullscreen</p>
+<li data-line="1126">
+<p data-line="1126">fullscreen</p>
 
-        <details  data-line="1130" class="md-editor-code" open="">
+        <details  data-line="1128" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1600,10 +1599,10 @@
 
         </details>
       </li>
-<li data-line="1134">
-<p data-line="1134">preview</p>
+<li data-line="1132">
+<p data-line="1132">preview</p>
 
-        <details  data-line="1136" class="md-editor-code" open="">
+        <details  data-line="1134" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1617,10 +1616,10 @@
 
         </details>
       </li>
-<li data-line="1140">
-<p data-line="1140">previewOnly</p>
+<li data-line="1138">
+<p data-line="1138">previewOnly</p>
 
-        <details  data-line="1142" class="md-editor-code" open="">
+        <details  data-line="1140" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1634,10 +1633,10 @@
 
         </details>
       </li>
-<li data-line="1146">
-<p data-line="1146">htmlPreview</p>
+<li data-line="1144">
+<p data-line="1144">htmlPreview</p>
 
-        <details  data-line="1148" class="md-editor-code" open="">
+        <details  data-line="1146" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1651,10 +1650,10 @@
 
         </details>
       </li>
-<li data-line="1152">
-<p data-line="1152">catalog</p>
+<li data-line="1150">
+<p data-line="1150">catalog</p>
 
-        <details  data-line="1154" class="md-editor-code" open="">
+        <details  data-line="1152" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1669,11 +1668,11 @@
         </details>
       </li>
 </ul>
-<hr data-line="1158">
-<h3 id="💻 togglePageFullscreen" tabindex="-1" data-line="1160"><a class="header-anchor" href="#💻 togglePageFullscreen">💻 togglePageFullscreen</a></h3>
-<p data-line="1162">切换页面内全屏。</p>
+<hr data-line="1156">
+<h3 id="💻 togglePageFullscreen" tabindex="-1" data-line="1158"><a class="header-anchor" href="#💻 togglePageFullscreen">💻 togglePageFullscreen</a></h3>
+<p data-line="1160">切换页面内全屏。</p>
 
-        <details  data-line="1164" class="md-editor-code" open="">
+        <details  data-line="1162" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1686,14 +1685,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.togglePageFullscreen(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1168">
-<p data-line="1168">不设置入参切换为相反状态</p>
+      <blockquote data-line="1166">
+<p data-line="1166">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1170">
-<h3 id="🖥 toggleFullscreen" tabindex="-1" data-line="1172"><a class="header-anchor" href="#🖥 toggleFullscreen">🖥 toggleFullscreen</a></h3>
-<p data-line="1174">切换屏幕全屏。</p>
+<hr data-line="1168">
+<h3 id="🖥 toggleFullscreen" tabindex="-1" data-line="1170"><a class="header-anchor" href="#🖥 toggleFullscreen">🖥 toggleFullscreen</a></h3>
+<p data-line="1172">切换屏幕全屏。</p>
 
-        <details  data-line="1176" class="md-editor-code" open="">
+        <details  data-line="1174" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1706,14 +1705,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.toggleFullscreen(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1180">
-<p data-line="1180">不设置入参切换为相反状态</p>
+      <blockquote data-line="1178">
+<p data-line="1178">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1182">
-<h3 id="📖 togglePreview" tabindex="-1" data-line="1184"><a class="header-anchor" href="#📖 togglePreview">📖 togglePreview</a></h3>
-<p data-line="1186">切换是否显示预览。</p>
+<hr data-line="1180">
+<h3 id="📖 togglePreview" tabindex="-1" data-line="1182"><a class="header-anchor" href="#📖 togglePreview">📖 togglePreview</a></h3>
+<p data-line="1184">切换是否显示预览。</p>
 
-        <details  data-line="1188" class="md-editor-code" open="">
+        <details  data-line="1186" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1726,14 +1725,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.togglePreview(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1192">
-<p data-line="1192">不设置入参切换为相反状态</p>
+      <blockquote data-line="1190">
+<p data-line="1190">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1194">
-<h3 id="📖 togglePreviewOnly" tabindex="-1" data-line="1196"><a class="header-anchor" href="#📖 togglePreviewOnly">📖 togglePreviewOnly</a></h3>
-<p data-line="1198">切换仅预览状态。</p>
+<hr data-line="1192">
+<h3 id="📖 togglePreviewOnly" tabindex="-1" data-line="1194"><a class="header-anchor" href="#📖 togglePreviewOnly">📖 togglePreviewOnly</a></h3>
+<p data-line="1196">切换仅预览状态。</p>
 
-        <details  data-line="1200" class="md-editor-code" open="">
+        <details  data-line="1198" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1746,14 +1745,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.togglePreviewOnly(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1204">
-<p data-line="1204">不设置入参切换为相反状态</p>
+      <blockquote data-line="1202">
+<p data-line="1202">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1206">
-<h3 id="📼 toggleHtmlPreview" tabindex="-1" data-line="1208"><a class="header-anchor" href="#📼 toggleHtmlPreview">📼 toggleHtmlPreview</a></h3>
-<p data-line="1210">切换是否显示 html 预览。</p>
+<hr data-line="1204">
+<h3 id="📼 toggleHtmlPreview" tabindex="-1" data-line="1206"><a class="header-anchor" href="#📼 toggleHtmlPreview">📼 toggleHtmlPreview</a></h3>
+<p data-line="1208">切换是否显示 html 预览。</p>
 
-        <details  data-line="1212" class="md-editor-code" open="">
+        <details  data-line="1210" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1766,14 +1765,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.toggleHtmlPreview(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1216">
-<p data-line="1216">不设置入参切换为相反状态</p>
+      <blockquote data-line="1214">
+<p data-line="1214">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1218">
-<h3 id="🧬 toggleCatalog" tabindex="-1" data-line="1220"><a class="header-anchor" href="#🧬 toggleCatalog">🧬 toggleCatalog</a></h3>
-<p data-line="1222">切换是否显示目录。</p>
+<hr data-line="1216">
+<h3 id="🧬 toggleCatalog" tabindex="-1" data-line="1218"><a class="header-anchor" href="#🧬 toggleCatalog">🧬 toggleCatalog</a></h3>
+<p data-line="1220">切换是否显示目录。</p>
 
-        <details  data-line="1224" class="md-editor-code" open="">
+        <details  data-line="1222" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1786,14 +1785,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.toggleCatalog(true);</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="1228">
-<p data-line="1228">不设置入参切换为相反状态</p>
+      <blockquote data-line="1226">
+<p data-line="1226">不设置入参切换为相反状态</p>
 </blockquote>
-<hr data-line="1230">
-<h3 id="💾 triggerSave" tabindex="-1" data-line="1232"><a class="header-anchor" href="#💾 triggerSave">💾 triggerSave</a></h3>
-<p data-line="1234">触发保存。</p>
+<hr data-line="1228">
+<h3 id="💾 triggerSave" tabindex="-1" data-line="1230"><a class="header-anchor" href="#💾 triggerSave">💾 triggerSave</a></h3>
+<p data-line="1232">触发保存。</p>
 
-        <details  data-line="1236" class="md-editor-code" open="">
+        <details  data-line="1234" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1806,11 +1805,11 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.triggerSave();</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1240">
-<h3 id="💉 insert" tabindex="-1" data-line="1242"><a class="header-anchor" href="#💉 insert">💉 insert</a></h3>
-<p data-line="1244">手动向文本框插入内容。</p>
+      <hr data-line="1238">
+<h3 id="💉 insert" tabindex="-1" data-line="1240"><a class="header-anchor" href="#💉 insert">💉 insert</a></h3>
+<p data-line="1242">手动向文本框插入内容。</p>
 
-        <details  data-line="1246" class="md-editor-code" open="">
+        <details  data-line="1244" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1839,11 +1838,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1266">
-<h3 id="🎯 focus" tabindex="-1" data-line="1268"><a class="header-anchor" href="#🎯 focus">🎯 focus</a></h3>
-<p data-line="1270">手动聚焦输入框。</p>
+      <hr data-line="1264">
+<h3 id="🎯 focus" tabindex="-1" data-line="1266"><a class="header-anchor" href="#🎯 focus">🎯 focus</a></h3>
+<p data-line="1268">手动聚焦输入框。</p>
 
-        <details  data-line="1272" class="md-editor-code" open="">
+        <details  data-line="1270" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1862,7 +1861,7 @@
 
         </details>
       
-        <details  data-line="1281" class="md-editor-code" open="">
+        <details  data-line="1279" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1885,11 +1884,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">    };</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1295">
-<h3 id="✒️ rerender" tabindex="-1" data-line="1297"><a class="header-anchor" href="#✒️ rerender">✒️ rerender</a></h3>
-<p data-line="1299">手动重新渲染内容。</p>
+      <hr data-line="1293">
+<h3 id="✒️ rerender" tabindex="-1" data-line="1295"><a class="header-anchor" href="#✒️ rerender">✒️ rerender</a></h3>
+<p data-line="1297">手动重新渲染内容。</p>
 
-        <details  data-line="1301" class="md-editor-code" open="">
+        <details  data-line="1299" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1902,11 +1901,11 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.rerender();</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1305">
-<h3 id="🔍 getSelectedText" tabindex="-1" data-line="1307"><a class="header-anchor" href="#🔍 getSelectedText">🔍 getSelectedText</a></h3>
-<p data-line="1309">获取当前选中的文字。</p>
+      <hr data-line="1303">
+<h3 id="🔍 getSelectedText" tabindex="-1" data-line="1305"><a class="header-anchor" href="#🔍 getSelectedText">🔍 getSelectedText</a></h3>
+<p data-line="1307">获取当前选中的文字。</p>
 
-        <details  data-line="1311" class="md-editor-code" open="">
+        <details  data-line="1309" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1919,14 +1918,14 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">console.log(editorRef.current?.getSelectedText());</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1315">
-<h3 id="🗑 resetHistory" tabindex="-1" data-line="1317"><a class="header-anchor" href="#🗑 resetHistory">🗑 resetHistory</a></h3>
-<p data-line="1319">清除当前的历史记录。</p>
-<hr data-line="1321">
-<h3 id="🎛 domEventHandlers" tabindex="-1" data-line="1323"><a class="header-anchor" href="#🎛 domEventHandlers">🎛 domEventHandlers</a></h3>
-<p data-line="1325">支持监听全部的 dom 事件。</p>
+      <hr data-line="1313">
+<h3 id="🗑 resetHistory" tabindex="-1" data-line="1315"><a class="header-anchor" href="#🗑 resetHistory">🗑 resetHistory</a></h3>
+<p data-line="1317">清除当前的历史记录。</p>
+<hr data-line="1319">
+<h3 id="🎛 domEventHandlers" tabindex="-1" data-line="1321"><a class="header-anchor" href="#🎛 domEventHandlers">🎛 domEventHandlers</a></h3>
+<p data-line="1323">支持监听全部的 dom 事件。</p>
 
-        <details  data-line="1327" class="md-editor-code" open="">
+        <details  data-line="1325" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1943,11 +1942,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1335">
-<h3 id="🎛 execCommand" tabindex="-1" data-line="1337"><a class="header-anchor" href="#🎛 execCommand">🎛 execCommand</a></h3>
-<p data-line="1339">通过触发器向编辑器插入内容。</p>
+      <hr data-line="1333">
+<h3 id="🎛 execCommand" tabindex="-1" data-line="1335"><a class="header-anchor" href="#🎛 execCommand">🎛 execCommand</a></h3>
+<p data-line="1337">通过触发器向编辑器插入内容。</p>
 
-        <details  data-line="1341" class="md-editor-code" open="">
+        <details  data-line="1339" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1960,19 +1959,19 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">editorRef.current?.execCommand('bold');</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1345">
-<h3 id="🔖 getEditorView" tabindex="-1" data-line="1347"><a class="header-anchor" href="#🔖 getEditorView">🔖 getEditorView</a></h3>
-<p data-line="1349">获取 codemirror 实例。</p>
-<hr data-line="1351">
-<h2 id="💴 配置编辑器" tabindex="-1" data-line="1353"><a class="header-anchor" href="#💴 配置编辑器">💴 配置编辑器</a></h2>
-<p data-line="1355">使用<code>config(option: GlobalConfig)</code>方法，可以对构建实例进行定制。</p>
-<div data-line="1357" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="1359">我们建议你在项目入口配置，例如 vite 创建的项目中的 main.js。不要在组件中去调用 <code>config</code> ！</p>
+      <hr data-line="1343">
+<h3 id="🔖 getEditorView" tabindex="-1" data-line="1345"><a class="header-anchor" href="#🔖 getEditorView">🔖 getEditorView</a></h3>
+<p data-line="1347">获取 codemirror 实例。</p>
+<hr data-line="1349">
+<h2 id="💴 配置编辑器" tabindex="-1" data-line="1351"><a class="header-anchor" href="#💴 配置编辑器">💴 配置编辑器</a></h2>
+<p data-line="1353">使用<code>config(option: GlobalConfig)</code>方法，可以对构建实例进行定制。</p>
+<div data-line="1355" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="1357">我们建议你在项目入口配置，例如 vite 创建的项目中的 main.js。不要在组件中去调用 <code>config</code> ！</p>
 </div>
-<h3 id="🦪 codeMirrorExtensions" tabindex="-1" data-line="1363"><a class="header-anchor" href="#🦪 codeMirrorExtensions">🦪 codeMirrorExtensions</a></h3>
-<p data-line="1365">根据主题和内部默认的 codeMirror 扩展自定义新的扩展。</p>
+<h3 id="🦪 codeMirrorExtensions" tabindex="-1" data-line="1361"><a class="header-anchor" href="#🦪 codeMirrorExtensions">🦪 codeMirrorExtensions</a></h3>
+<p data-line="1363">根据主题和内部默认的 codeMirror 扩展自定义新的扩展。</p>
 
-        <details  data-line="1367" class="md-editor-code" open="">
+        <details  data-line="1365" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1993,7 +1992,7 @@
 
         </details>
       
-        <details  data-line="1378" class="md-editor-code" open="">
+        <details  data-line="1376" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2020,9 +2019,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <p data-line="1396">使用示例：编辑器默认不显示输入框的行号，需要手动添加扩展</p>
+      <p data-line="1394">使用示例：编辑器默认不显示输入框的行号，需要手动添加扩展</p>
 
-        <details  data-line="1398" class="md-editor-code" open="">
+        <details  data-line="1396" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2048,10 +2047,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1415">以下是内置的扩展列表：</p>
-<table data-line="1417">
-<thead data-line="1417">
-<tr data-line="1417">
+      <p data-line="1413">以下是内置的扩展列表：</p>
+<table data-line="1415">
+<thead data-line="1415">
+<tr data-line="1415">
 <th>名称</th>
 <th>type</th>
 <th>描述</th>
@@ -2060,8 +2059,8 @@
 <th>默认 options</th>
 </tr>
 </thead>
-<tbody data-line="1419">
-<tr data-line="1419">
+<tbody data-line="1417">
+<tr data-line="1417">
 <td>lineWrapping</td>
 <td><code>lineWrapping</code></td>
 <td>启用编辑器的横向换行模式（当行太长时自动换行显示）。</td>
@@ -2069,7 +2068,7 @@
 <td>无</td>
 <td>无</td>
 </tr>
-<tr data-line="1420">
+<tr data-line="1418">
 <td>keymap</td>
 <td><code>keymap</code></td>
 <td>注册默认快捷键集合（包括编辑器命令、历史撤销/重做、缩进 Tab 等）。</td>
@@ -2077,7 +2076,7 @@
 <td>无</td>
 <td>无</td>
 </tr>
-<tr data-line="1421">
+<tr data-line="1419">
 <td>drawSelection</td>
 <td><code>drawSelection</code></td>
 <td>解决多行 placeholder 时光标渲染或选择绘制的问题，使用 CodeMirror 的 <code>drawSelection()</code> 插件来绘制选择区域和光标。</td>
@@ -2085,7 +2084,7 @@
 <td>无</td>
 <td>无</td>
 </tr>
-<tr data-line="1422">
+<tr data-line="1420">
 <td>markdown</td>
 <td><code>markdown</code></td>
 <td>启用 Markdown 语言支持，使用 <code>@codemirror/lang-markdown</code> 并传入可识别的代码语言列表（<code>languages</code>）。</td>
@@ -2093,7 +2092,7 @@
 <td>无</td>
 <td>无</td>
 </tr>
-<tr data-line="1423">
+<tr data-line="1421">
 <td>linkShortener</td>
 <td><code>linkShortener</code></td>
 <td>链接缩短器，用于在编辑器中对长链接进行短化显示，基于 <code>createTextShortener</code> 工厂函数创建扩展。</td>
@@ -2101,7 +2100,7 @@
 <td><code>TextShortenerOptions</code>，参见下方接口</td>
 <td><code>maxLength: 30</code></td>
 </tr>
-<tr data-line="1424">
+<tr data-line="1422">
 <td>floatingToolbar</td>
 <td><code>floatingToolbar</code></td>
 <td>浮动工具栏扩展，基于 <code>createFloatingToolbar</code> 创建。该扩展在 <code>floatingToolbars.length &gt; 0</code> 时启用，否则为空数组。</td>
@@ -2112,7 +2111,7 @@
 </tbody>
 </table>
 
-        <details  data-line="1426" class="md-editor-code" open="">
+        <details  data-line="1424" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2137,11 +2136,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1442">
-<h3 id="🍤 markdownItConfig" tabindex="-1" data-line="1444"><a class="header-anchor" href="#🍤 markdownItConfig">🍤 markdownItConfig</a></h3>
-<p data-line="1446">自定义 markdown-it 核心库扩展、属性等。</p>
+      <hr data-line="1440">
+<h3 id="🍤 markdownItConfig" tabindex="-1" data-line="1442"><a class="header-anchor" href="#🍤 markdownItConfig">🍤 markdownItConfig</a></h3>
+<p data-line="1444">自定义 markdown-it 核心库扩展、属性等。</p>
 
-        <details  data-line="1448" class="md-editor-code" open="">
+        <details  data-line="1446" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2159,11 +2158,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">) =&gt; void;</span></span></span></code></pre>
 
         </details>
-      <p data-line="1457"><code>MdEditor</code> 和 <code>MdPreview</code> 默认使用 <code>{ html: false, breaks: true, linkify: true }</code> 初始化 markdown-it。Markdown 中直接输入的原生 HTML（如 <code>&lt;u&gt;</code>、<code>&lt;img&gt;</code>、<code>&lt;br&gt;</code>、<code>&lt;iframe&gt;</code>）会作为普通文本显示，图片说明中的 HTML 也不再按标签渲染。</p>
-<p data-line="1459">下划线工具栏和快捷键仍插入 <code>&lt;u&gt;文字&lt;/u&gt;</code>，默认不会显示下划线。上标 <code>^文字^</code>、下标 <code>~文字~</code>、任务列表、Markdown 图片、代码块、公式、Mermaid、ECharts 和提示块由 Markdown 或插件生成 HTML，不受此选项影响。</p>
-<p data-line="1461">如需恢复原生 HTML 渲染，请在创建编辑器或预览组件前配置：</p>
+      <p data-line="1455"><code>MdEditor</code> 和 <code>MdPreview</code> 默认使用 <code>{ html: false, breaks: true, linkify: true }</code> 初始化 markdown-it。Markdown 中直接输入的原生 HTML（如 <code>&lt;u&gt;</code>、<code>&lt;img&gt;</code>、<code>&lt;br&gt;</code>、<code>&lt;iframe&gt;</code>）会作为普通文本显示，图片说明中的 HTML 也不再按标签渲染。</p>
+<p data-line="1457">下划线工具栏和快捷键仍插入 <code>&lt;u&gt;文字&lt;/u&gt;</code>，默认不会显示下划线。上标 <code>^文字^</code>、下标 <code>~文字~</code>、任务列表、Markdown 图片、代码块、公式、Mermaid、ECharts 和提示块由 Markdown 或插件生成 HTML，不受此选项影响。</p>
+<p data-line="1459">如需恢复原生 HTML 渲染，请在创建编辑器或预览组件前配置：</p>
 
-        <details  data-line="1463" class="md-editor-code" open="">
+        <details  data-line="1461" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2182,10 +2181,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1473"><code>html</code> 控制原生 HTML 的解析，<code>sanitize</code> 用于清洗最终生成的 HTML，二者独立。</p>
-<p data-line="1475">使用示例：配置使用<code>markdown-it-anchor</code>并在标题右侧显示一个超链接符号</p>
+      <p data-line="1471"><code>html</code> 控制原生 HTML 的解析，<code>sanitize</code> 用于清洗最终生成的 HTML，二者独立。</p>
+<p data-line="1473">使用示例：配置使用<code>markdown-it-anchor</code>并在标题右侧显示一个超链接符号</p>
 
-        <details  data-line="1477" class="md-editor-code" open="">
+        <details  data-line="1475" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2207,11 +2206,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1490">
-<h3 id="🍤 markdownItPlugins" tabindex="-1" data-line="1492"><a class="header-anchor" href="#🍤 markdownItPlugins">🍤 markdownItPlugins</a></h3>
-<p data-line="1494">挑选、新增 markdown-it 核心库已预设的扩展。</p>
+      <hr data-line="1488">
+<h3 id="🍤 markdownItPlugins" tabindex="-1" data-line="1490"><a class="header-anchor" href="#🍤 markdownItPlugins">🍤 markdownItPlugins</a></h3>
+<p data-line="1492">挑选、新增 markdown-it 核心库已预设的扩展。</p>
 
-        <details  data-line="1496" class="md-editor-code" open="">
+        <details  data-line="1494" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2229,9 +2228,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">) =&gt; Array&lt;MarkdownItConfigPlugin&gt;;</span></span></span></code></pre>
 
         </details>
-      <p data-line="1505">使用示例：修改图片的类名</p>
+      <p data-line="1503">使用示例：修改图片的类名</p>
 
-        <details  data-line="1507" class="md-editor-code" open="">
+        <details  data-line="1505" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2262,66 +2261,66 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1529">内置的扩展列表</p>
-<table data-line="1531">
-<thead data-line="1531">
-<tr data-line="1531">
+      <p data-line="1527">内置的扩展列表</p>
+<table data-line="1529">
+<thead data-line="1529">
+<tr data-line="1529">
 <th>类型</th>
 <th>选项</th>
 </tr>
 </thead>
-<tbody data-line="1533">
-<tr data-line="1533">
+<tbody data-line="1531">
+<tr data-line="1531">
 <td>image</td>
 <td><a href="https://github.com/Antonio-Laguna/markdown-it-image-figures?tab=readme-ov-file#options" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1534">
+<tr data-line="1532">
 <td>admonition</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/admonition/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1535">
+<tr data-line="1533">
 <td>taskList</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/task/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1536">
+<tr data-line="1534">
 <td>heading</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/heading/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1537">
+<tr data-line="1535">
 <td>code</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/code/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1538">
+<tr data-line="1536">
 <td>sub</td>
 <td>没有</td>
 </tr>
-<tr data-line="1539">
+<tr data-line="1537">
 <td>sup</td>
 <td>没有</td>
 </tr>
-<tr data-line="1540">
+<tr data-line="1538">
 <td>katex</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/katex/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1541">
+<tr data-line="1539">
 <td>mermaid</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/mermaid/index.ts" target="_blank">URL</a></td>
 </tr>
-<tr data-line="1542">
+<tr data-line="1540">
 <td>echarts</td>
 <td><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/markdownIt/echarts/index.ts" target="_blank">URL</a></td>
 </tr>
 </tbody>
 </table>
-<p data-line="1544"><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/hooks/useMarkdownIt.ts" target="_blank">添加插件的源码</a></p>
-<p data-line="1546"><a href="https://github.com/imzbf/md-editor-rt/tree/develop/packages/MdEditor/layouts/Content/markdownIt" target="_blank">插件对应的源码</a></p>
-<hr data-line="1548">
-<h3 id="🍙 editorConfig" tabindex="-1" data-line="1550"><a class="header-anchor" href="#🍙 editorConfig">🍙 editorConfig</a></h3>
-<p data-line="1552">编辑器常规配置，语言、<code>mermaid</code>默认模板、渲染延迟：</p>
-<h4 id="🍚 languageUserDefined" tabindex="-1" data-line="1554"><a class="header-anchor" href="#🍚 languageUserDefined">🍚 languageUserDefined</a></h4>
-<p data-line="1556">自定义语言允许只提供部分文案；缺失项会回退到内置英文默认文案。</p>
+<p data-line="1542"><a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/hooks/useMarkdownIt.ts" target="_blank">添加插件的源码</a></p>
+<p data-line="1544"><a href="https://github.com/imzbf/md-editor-rt/tree/develop/packages/MdEditor/layouts/Content/markdownIt" target="_blank">插件对应的源码</a></p>
+<hr data-line="1546">
+<h3 id="🍙 editorConfig" tabindex="-1" data-line="1548"><a class="header-anchor" href="#🍙 editorConfig">🍙 editorConfig</a></h3>
+<p data-line="1550">编辑器常规配置，语言、<code>mermaid</code>默认模板、渲染延迟：</p>
+<h4 id="🍚 languageUserDefined" tabindex="-1" data-line="1552"><a class="header-anchor" href="#🍚 languageUserDefined">🍚 languageUserDefined</a></h4>
+<p data-line="1554">自定义语言允许只提供部分文案；缺失项会回退到内置英文默认文案。</p>
 
-        <details  data-line="1558" class="md-editor-code">
+        <details  data-line="1556" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2423,9 +2422,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="90"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h4 id="🍘 mermaidTemplate" tabindex="-1" data-line="1651"><a class="header-anchor" href="#🍘 mermaidTemplate">🍘 mermaidTemplate</a></h4>
+      <h4 id="🍘 mermaidTemplate" tabindex="-1" data-line="1649"><a class="header-anchor" href="#🍘 mermaidTemplate">🍘 mermaidTemplate</a></h4>
 
-        <details  data-line="1653" class="md-editor-code" open="">
+        <details  data-line="1651" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2462,9 +2461,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h4 id="🍥 renderDelay" tabindex="-1" data-line="1681"><a class="header-anchor" href="#🍥 renderDelay">🍥 renderDelay</a></h4>
+      <h4 id="🍥 renderDelay" tabindex="-1" data-line="1679"><a class="header-anchor" href="#🍥 renderDelay">🍥 renderDelay</a></h4>
 
-        <details  data-line="1683" class="md-editor-code" open="">
+        <details  data-line="1681" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2484,10 +2483,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1694">
-<h4 id="🍥 zIndex" tabindex="-1" data-line="1696"><a class="header-anchor" href="#🍥 zIndex">🍥 zIndex</a></h4>
+      <hr data-line="1692">
+<h4 id="🍥 zIndex" tabindex="-1" data-line="1694"><a class="header-anchor" href="#🍥 zIndex">🍥 zIndex</a></h4>
 
-        <details  data-line="1698" class="md-editor-code" open="">
+        <details  data-line="1696" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2507,11 +2506,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1709">
-<h3 id="🥠 editorExtensions" tabindex="-1" data-line="1711"><a class="header-anchor" href="#🥠 editorExtensions">🥠 editorExtensions</a></h3>
-<p data-line="1713">类型如下，用于配置编辑器内部的扩展</p>
+      <hr data-line="1707">
+<h3 id="🥠 editorExtensions" tabindex="-1" data-line="1709"><a class="header-anchor" href="#🥠 editorExtensions">🥠 editorExtensions</a></h3>
+<p data-line="1711">使用 <code>editorExtensions</code> 配置扩展实例和资源地址。若应用已通过 <code>&lt;script&gt;</code> 引入扩展，编辑器只会复用 <code>id</code>、解析后的 <code>src</code>、脚本类型和 <code>noModule</code> 均匹配的脚本。</p>
 
-        <details  data-line="1715" class="md-editor-code" open="">
+        <details  data-line="1713" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2529,7 +2528,7 @@
 
         </details>
       
-        <details  data-line="1723" class="md-editor-code">
+        <details  data-line="1721" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2594,27 +2593,29 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="53"></span><span class="md-editor-code-line-content">    ) =&gt; any;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="54"></span><span class="md-editor-code-line-content">    /**</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="55"></span><span class="md-editor-code-line-content">     * 在 echartsConfig 之后、setOption 之前同步处理渲染配置。</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="56"></span><span class="md-editor-code-line-content">     * 默认使用 richText tooltip、转义数据视图文案并限制跳转协议。</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="57"></span><span class="md-editor-code-line-content">     */</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="58"></span><span class="md-editor-code-line-content">    sanitizeOption?: (</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="59"></span><span class="md-editor-code-line-content">      option: any,</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="60"></span><span class="md-editor-code-line-content">      context: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="61"></span><span class="md-editor-code-line-content">        editorId: string;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="62"></span><span class="md-editor-code-line-content">        element: HTMLElement;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="63"></span><span class="md-editor-code-line-content">      }</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="64"></span><span class="md-editor-code-line-content">    ) =&gt; any;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="65"></span><span class="md-editor-code-line-content">  };</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="66"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="56"></span><span class="md-editor-code-line-content">     * 默认使用 richText tooltip、转义数据视图文案、校验按钮颜色并限制跳转协议。</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="57"></span><span class="md-editor-code-line-content">     * 内置 dataset filter 的 reg 条件会抛出错误。</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="58"></span><span class="md-editor-code-line-content">     */</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="59"></span><span class="md-editor-code-line-content">    sanitizeOption?: (</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="60"></span><span class="md-editor-code-line-content">      option: any,</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="61"></span><span class="md-editor-code-line-content">      context: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="62"></span><span class="md-editor-code-line-content">        editorId: string;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="63"></span><span class="md-editor-code-line-content">        element: HTMLElement;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="64"></span><span class="md-editor-code-line-content">      }</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="65"></span><span class="md-editor-code-line-content">    ) =&gt; any;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="66"></span><span class="md-editor-code-line-content">  };</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="67"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <p data-line="1792">从 v7.x 开始，默认的 <code>editorExtensions.echarts.parseOption</code> 使用 <code>JSON5.parse</code>，并要求解析结果为对象。支持未加引号的属性名、单引号字符串、注释和尾随逗号等 JSON5 数据语法，但不支持函数、变量引用、<code>new</code> 或调用表达式。自定义解析器会接收原始 Markdown 内容，需要自行保证输入可信并完成必要校验。</p>
-<h4 id="ECharts 渲染防护" tabindex="-1" data-line="1794"><a class="header-anchor" href="#ECharts 渲染防护">ECharts 渲染防护</a></h4>
-<p data-line="1796">完整调用顺序为 <code>parseOption → echartsConfig → sanitizeOption → setOption</code>。JSON5 阻止解析阶段执行 JavaScript，但字符串仍可能携带 HTML，因此默认的 <code>editorExtensions.echarts.sanitizeOption</code> 会在 <code>echartsConfig</code> 之后同步处理配置：</p>
-<ul data-line="1798">
-<li data-line="1798">tooltip 固定使用 <code>renderMode: 'richText'</code>，HTML 字符串作为文本绘制；文档中的 <code>renderMode: 'html'</code> 不会恢复 HTML tooltip。</li>
-<li data-line="1799">转义 <code>toolbox.feature.dataView</code> 的 <code>title</code> 和 <code>lang</code> 文案，包括从工具箱和顶层配置继承的值。</li>
+      <p data-line="1791">从 v7.x 开始，默认的 <code>editorExtensions.echarts.parseOption</code> 使用 <code>JSON5.parse</code>，并要求解析结果为对象。支持未加引号的属性名、单引号字符串、注释和尾随逗号等 JSON5 数据语法，但不支持函数、变量引用、<code>new</code> 或调用表达式。自定义解析器会接收原始 Markdown 内容，需要自行保证输入可信并完成必要校验。</p>
+<h4 id="ECharts 渲染防护" tabindex="-1" data-line="1793"><a class="header-anchor" href="#ECharts 渲染防护">ECharts 渲染防护</a></h4>
+<p data-line="1795">完整调用顺序为 <code>parseOption → echartsConfig → sanitizeOption → setOption</code>。JSON5 阻止解析阶段执行 JavaScript，但字符串仍可能携带 HTML，因此默认的 <code>editorExtensions.echarts.sanitizeOption</code> 会在 <code>echartsConfig</code> 之后同步处理配置：</p>
+<ul data-line="1797">
+<li data-line="1797">tooltip 固定使用 <code>renderMode: 'richText'</code>，HTML 字符串作为文本绘制；文档中的 <code>renderMode: 'html'</code> 不会恢复 HTML tooltip。</li>
+<li data-line="1798">转义 <code>toolbox.feature.dataView</code> 的 <code>title</code> 和 <code>lang</code> 文案，并校验按钮颜色，包括从工具箱和顶层配置继承的值。</li>
+<li data-line="1799">内置 <code>dataset.transform</code> 的 <code>filter</code> 和 <code>echarts:filter</code> 条件中出现 <code>reg</code> 时，整个图表配置会被拒绝。此规则也适用于 <code>and</code>、<code>or</code> 和 <code>not</code> 中的嵌套条件。<code>dataset.source</code> 中名为 <code>reg</code> 的数据字段不受影响。</li>
 <li data-line="1800">限制标题的 <code>link</code> / <code>sublink</code> 及 treemap、sunburst 节点的 <code>link</code>，包括从顶层继承的链接。允许 HTTP(S)、<code>mailto:</code>、<code>tel:</code> 和相对地址，移除 <code>javascript:</code> 等其他协议。</li>
-<li data-line="1801">同样处理 <code>baseOption</code>、时间轴 <code>options</code> 和 <code>media[].option</code>，保留已识别的普通系列及 <code>dataset</code> 中的业务数据。</li>
+<li data-line="1801">同样处理 <code>baseOption</code>、时间轴 <code>options</code> 和 <code>media[].option</code>，保留已识别的普通系列及 <code>dataset.source</code> 中的业务数据。</li>
 </ul>
 <p data-line="1803">混合图表中，增量系列若省略 <code>type</code>（或传入空值）且没有可识别的 <code>id</code>，其 <code>link</code> 也会受树图协议限制。需要保留普通系列中的同名业务字段时，请提供明确的 <code>type</code> 或稳定的 <code>id</code>。</p>
 <p data-line="1805"><code>sanitize</code> 处理 Markdown 生成的 HTML，无法覆盖 ECharts 在悬浮或点击时另行创建的 DOM。仅覆盖 <code>parseOption</code> 或 <code>echartsConfig</code> 会继续保留默认渲染防护；应用中的函数回调仍属于受信任代码。</p>
@@ -2644,11 +2645,50 @@
       <p data-line="1821">此配置不会改变 JSON5 解析规则。需要在代码块中使用函数时，还需单独覆盖 <code>parseOption</code>；执行型解析器仅适用于完全可信的输入，并受宿主 CSP 限制。若只需统一的函数回调，优先在应用的 <code>echartsConfig</code> 中添加。</p>
 <p data-line="1823"><code>sanitizeOption(option, { editorId, element })</code> 必须同步返回 option。解析、清洗或 <code>setOption</code> 失败时，会通过 <code>onError</code> 报告 <code>name: 'echarts'</code>，保留转义后的代码块源码；已初始化的失败实例会被释放。</p>
 <p data-line="1825">上述 <code>onError</code> 回调属于 <code>MdEditor</code>；<code>MdPreview</code> 当前不提供此事件。</p>
-<hr data-line="1827">
-<h3 id="🥠 editorExtensionsAttrs" tabindex="-1" data-line="1829"><a class="header-anchor" href="#🥠 editorExtensionsAttrs">🥠 editorExtensionsAttrs</a></h3>
-<p data-line="1831">同步添加 CDN 链接标签上的属性，类型与<code>editorExtensions</code>一致，值类型是<code>HTMLElementTagNameMap&lt;script|link&gt;</code> 内部提供所有链接的<code>integrity</code>值，使用方式如下：</p>
+<h4 id="DataView 按钮颜色" tabindex="-1" data-line="1827"><a class="header-anchor" href="#DataView 按钮颜色">DataView 按钮颜色</a></h4>
+<p data-line="1829"><code>toolbox.feature.dataView</code> 的 <code>buttonColor</code>（背景色）和 <code>buttonTextColor</code>（文字色）支持 <code>#123456</code>、<code>rgb(255, 255, 255)</code> 等常用颜色，也支持不带回退值的 <code>var(--accent)</code>。默认的 <code>sanitizeOption</code> 会单独移除格式不受支持的颜色字段，让 ECharts 使用主题默认值。</p>
+<p data-line="1831">如果需要 <code>var(--accent, #123456)</code> 或 <code>color-mix()</code>，请在宿主应用的全局样式中定义变量。以下示例在未设置 <code>--accent</code> 时使用 <code>#123456</code>。</p>
 
         <details  data-line="1833" class="md-editor-code" open="">
+          <summary class="md-editor-code-head">
+            <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
+            <div class="md-editor-code-action">
+              <span class="md-editor-code-lang">css</span>
+              <span class="md-editor-copy-button" data-tips="复制代码">复制代码</span>
+              
+              <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
+            </div>
+          </summary>
+          <pre><code class="language-css" language="css"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">.md-editor .md-editor-echarts {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">  --dv-bg: var(--accent, #123456);</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">  --dv-fg: color-mix(in srgb, white 90%, black);</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
+
+        </details>
+      <p data-line="1840">然后在 <code>toolbox.feature.dataView</code> 中引用这两个变量。</p>
+
+        <details  data-line="1842" class="md-editor-code" open="">
+          <summary class="md-editor-code-head">
+            <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
+            <div class="md-editor-code-action">
+              <span class="md-editor-code-lang">json</span>
+              <span class="md-editor-copy-button" data-tips="复制代码">复制代码</span>
+              
+              <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
+            </div>
+          </summary>
+          <pre><code class="language-json" language="json"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">{</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">  &quot;show&quot;: true,</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">  &quot;buttonColor&quot;: &quot;var(--dv-bg)&quot;,</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">  &quot;buttonTextColor&quot;: &quot;var(--dv-fg)&quot;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
+
+        </details>
+      <hr data-line="1850">
+<h3 id="🥠 editorExtensionsAttrs" tabindex="-1" data-line="1852"><a class="header-anchor" href="#🥠 editorExtensionsAttrs">🥠 editorExtensionsAttrs</a></h3>
+<p data-line="1854">同步添加 CDN 链接标签上的属性，类型与<code>editorExtensions</code>一致，值类型是<code>HTMLElementTagNameMap&lt;script|link&gt;</code> 内部提供所有链接的<code>integrity</code>值，使用方式如下：</p>
+
+        <details  data-line="1856" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2681,9 +2721,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1857">使用内置的基础属性配置示例：</p>
+      <p data-line="1880">使用内置的基础属性配置示例：</p>
 
-        <details  data-line="1859" class="md-editor-code" open="">
+        <details  data-line="1882" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2700,17 +2740,17 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <div data-line="1867" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="1867" class="md-editor-admonition-title">提醒</p>
-<p data-line="1869">不要尝试在 editorExtensionsAttrs 定义 script 的 src\onload\id，link 的 rel\href\id 它们会被默认值覆盖</p>
+      <div data-line="1890" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="1890" class="md-editor-admonition-title">提醒</p>
+<p data-line="1892">不要尝试在 editorExtensionsAttrs 定义 script 的 src\onload\id，link 的 rel\href\id 它们会被默认值覆盖</p>
 </div>
-<hr data-line="1873">
-<h3 id="🎨 mermaidConfig" tabindex="-1" data-line="1875"><a class="header-anchor" href="#🎨 mermaidConfig">🎨 mermaidConfig</a></h3>
-<p data-line="1877">mermaid 配置项，<a href="https://mermaid.js.org/config/schema-docs/config.html" target="_blank">配置详情</a></p>
-<p data-line="1879">默认使用 <code>securityLevel: 'strict'</code>，图表中的 init 指令和 YAML frontmatter 不能覆盖受保护的安全配置。仅对完全可信的内容，可在应用挂载组件前返回 <code>{ ...base, securityLevel: 'loose' }</code> 开放回调等交互能力；只返回部分主题配置仍会保留安全默认值。</p>
-<p data-line="1881">SVG 缓存按预览实例和代码块隔离。主题或 <code>sanitizeMermaid</code> 变化、调用 <code>rerender()</code> 时会失效旧缓存与异步结果；缓存复用时仍会为新的 DOM 绑定交互事件。</p>
+<hr data-line="1896">
+<h3 id="🎨 mermaidConfig" tabindex="-1" data-line="1898"><a class="header-anchor" href="#🎨 mermaidConfig">🎨 mermaidConfig</a></h3>
+<p data-line="1900">mermaid 配置项，<a href="https://mermaid.js.org/config/schema-docs/config.html" target="_blank">配置详情</a></p>
+<p data-line="1902">默认使用 <code>securityLevel: 'strict'</code>，图表中的 init 指令和 YAML frontmatter 不能覆盖受保护的安全配置。仅对完全可信的内容，可在应用挂载组件前返回 <code>{ ...base, securityLevel: 'loose' }</code> 开放回调等交互能力；只返回部分主题配置仍会保留安全默认值。</p>
+<p data-line="1904">SVG 缓存按预览实例和代码块隔离。主题或 <code>sanitizeMermaid</code> 变化、调用 <code>rerender()</code> 时会失效旧缓存与异步结果；缓存复用时仍会为新的 DOM 绑定交互事件。</p>
 
-        <details  data-line="1883" class="md-editor-code" open="">
+        <details  data-line="1906" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2731,12 +2771,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1895">
-<h3 id="🔧 katexConfig" tabindex="-1" data-line="1897"><a class="header-anchor" href="#🔧 katexConfig">🔧 katexConfig</a></h3>
-<p data-line="1899">katex 配置项，<a href="https://katex.org/docs/options" target="_blank">配置详情</a></p>
-<p data-line="1901">默认使用 <code>trust: false</code>。修改其他 KaTeX 选项不会隐式开放 HTML 命令；完全可信的内容可显式设置 <code>trust: true</code>，或提供信任判断函数。</p>
+      <hr data-line="1918">
+<h3 id="🔧 katexConfig" tabindex="-1" data-line="1920"><a class="header-anchor" href="#🔧 katexConfig">🔧 katexConfig</a></h3>
+<p data-line="1922">katex 配置项，<a href="https://katex.org/docs/options" target="_blank">配置详情</a></p>
+<p data-line="1924">默认使用 <code>trust: false</code>。修改其他 KaTeX 选项不会隐式开放 HTML 命令；完全可信的内容可显式设置 <code>trust: true</code>，或提供信任判断函数。</p>
 
-        <details  data-line="1903" class="md-editor-code" open="">
+        <details  data-line="1926" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2758,11 +2798,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1916">
-<h3 id="📊 echartsConfig" tabindex="-1" data-line="1918"><a class="header-anchor" href="#📊 echartsConfig">📊 echartsConfig</a></h3>
-<p data-line="1920">ECharts 配置项。该函数接收 <code>editorExtensions.echarts.parseOption</code> 解析后的 option，其返回值还会经过 <code>editorExtensions.echarts.sanitizeOption</code>，然后才传给 ECharts 的 <code>setOption</code>；它不会接收原始代码块字符串。仅在这里设置 <code>tooltip.renderMode: 'html'</code> 不会关闭默认防护。</p>
+      <hr data-line="1939">
+<h3 id="📊 echartsConfig" tabindex="-1" data-line="1941"><a class="header-anchor" href="#📊 echartsConfig">📊 echartsConfig</a></h3>
+<p data-line="1943">ECharts 配置项。该函数接收 <code>editorExtensions.echarts.parseOption</code> 解析后的 option，其返回值还会经过 <code>editorExtensions.echarts.sanitizeOption</code>，然后才传给 ECharts 的 <code>setOption</code>；它不会接收原始代码块字符串。仅在这里设置 <code>tooltip.renderMode: 'html'</code> 不会关闭默认防护。</p>
 
-        <details  data-line="1922" class="md-editor-code" open="">
+        <details  data-line="1945" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -2784,199 +2824,199 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <hr data-line="1935">
-<h2 id="🪡 快捷键" tabindex="-1" data-line="1937"><a class="header-anchor" href="#🪡 快捷键">🪡 快捷键</a></h2>
-<p data-line="1939">主要以<code>CTRL</code>搭配对应功能英文单词首字母，冲突项添加<code>SHIFT</code>，再冲突替换为<code>ALT</code>。</p>
-<div data-line="1941" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="1941" class="md-editor-admonition-title">注意事项</p>
-<p data-line="1943">快捷键仅在输入框获取到焦点时可用！</p>
-<p data-line="1945">下划线快捷键仍插入 <code>&lt;u&gt;文字&lt;/u&gt;</code>，需要开启 <code>html: true</code> 才能显示下划线。</p>
+      <hr data-line="1958">
+<h2 id="🪡 快捷键" tabindex="-1" data-line="1960"><a class="header-anchor" href="#🪡 快捷键">🪡 快捷键</a></h2>
+<p data-line="1962">主要以<code>CTRL</code>搭配对应功能英文单词首字母，冲突项添加<code>SHIFT</code>，再冲突替换为<code>ALT</code>。</p>
+<div data-line="1964" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="1964" class="md-editor-admonition-title">注意事项</p>
+<p data-line="1966">快捷键仅在输入框获取到焦点时可用！</p>
+<p data-line="1968">下划线快捷键仍插入 <code>&lt;u&gt;文字&lt;/u&gt;</code>，需要开启 <code>html: true</code> 才能显示下划线。</p>
 </div>
-<table data-line="1949">
-<thead data-line="1949">
-<tr data-line="1949">
+<table data-line="1972">
+<thead data-line="1972">
+<tr data-line="1972">
 <th>键位</th>
 <th>功能</th>
 <th>说明</th>
 </tr>
 </thead>
-<tbody data-line="1951">
-<tr data-line="1951">
+<tbody data-line="1974">
+<tr data-line="1974">
 <td>TAB</td>
 <td>空格</td>
 <td>通过<code>tabWidth</code>属性预设 TAB 键位新增空格长度，默认 2，支持多行</td>
 </tr>
-<tr data-line="1952">
+<tr data-line="1975">
 <td>SHIFT + TAB</td>
 <td>取消空格</td>
 <td>同上，一次取消两个空格，支持多行</td>
 </tr>
-<tr data-line="1953">
+<tr data-line="1976">
 <td>CTRL + C</td>
 <td>复制</td>
 <td>选中时复制选中内容，未选中时复制当前行内容</td>
 </tr>
-<tr data-line="1954">
+<tr data-line="1977">
 <td>CTRL + X</td>
 <td>剪切</td>
 <td>选中时剪切选中内容，未选中时剪切当前行</td>
 </tr>
-<tr data-line="1955">
+<tr data-line="1978">
 <td>CTRL + D</td>
 <td>删除</td>
 <td>选中时删除选中内容，未选中时删除当前行</td>
 </tr>
-<tr data-line="1956">
+<tr data-line="1979">
 <td>CTRL + S</td>
 <td>保存</td>
 <td>触发编辑器的<code>onSave</code>回调</td>
 </tr>
-<tr data-line="1957">
+<tr data-line="1980">
 <td>CTRL + B</td>
 <td>加粗</td>
 <td><code>**加粗**</code></td>
 </tr>
-<tr data-line="1958">
+<tr data-line="1981">
 <td>CTRL + U</td>
 <td>下划线</td>
 <td><code>&lt;u&gt;下划线&lt;/u&gt;</code></td>
 </tr>
-<tr data-line="1959">
+<tr data-line="1982">
 <td>CTRL + I</td>
 <td>斜体</td>
 <td><code>*斜体*</code></td>
 </tr>
-<tr data-line="1960">
+<tr data-line="1983">
 <td>CTRL + 1-6</td>
 <td>1-6 级标题</td>
 <td><code># 标题</code></td>
 </tr>
-<tr data-line="1961">
+<tr data-line="1984">
 <td>CTRL + ↑</td>
 <td>上角标</td>
 <td><code>^上角标^</code></td>
 </tr>
-<tr data-line="1962">
+<tr data-line="1985">
 <td>CTRL + ↓</td>
 <td>下角标</td>
 <td><code>~下角标~</code></td>
 </tr>
-<tr data-line="1963">
+<tr data-line="1986">
 <td>CTRL + O</td>
 <td>有序列表</td>
 <td><code>1. 有序列表</code></td>
 </tr>
-<tr data-line="1964">
+<tr data-line="1987">
 <td>CTRL + L</td>
 <td>链接</td>
 <td><code>[链接](https://github.com/imzbf)</code></td>
 </tr>
-<tr data-line="1965">
+<tr data-line="1988">
 <td>CTRL + Z</td>
 <td>撤回</td>
 <td>触发编辑器内内容撤回，与系统无关</td>
 </tr>
-<tr data-line="1966">
+<tr data-line="1989">
 <td>CTRL + F</td>
 <td>查找替换</td>
 <td></td>
 </tr>
-<tr data-line="1967">
+<tr data-line="1990">
 <td>CTRL + SHIFT + S</td>
 <td>删除线</td>
 <td><code>~删除线~</code></td>
 </tr>
-<tr data-line="1968">
+<tr data-line="1991">
 <td>CTRL + SHIFT + U</td>
 <td>无序列表</td>
 <td><code>- 无序列表</code></td>
 </tr>
-<tr data-line="1969">
+<tr data-line="1992">
 <td>CTRL + SHIFT + C</td>
 <td>块级代码</td>
 <td>多行代码块</td>
 </tr>
-<tr data-line="1970">
+<tr data-line="1993">
 <td>CTRL + SHIFT + I</td>
 <td>图片链接</td>
 <td><code>![图片](https://github.com/imzbf)</code></td>
 </tr>
-<tr data-line="1971">
+<tr data-line="1994">
 <td>CTRL + SHIFT + Z</td>
 <td>前进一步</td>
 <td>触发编辑器内内容前进，与系统无关</td>
 </tr>
-<tr data-line="1972">
+<tr data-line="1995">
 <td>CTRL + SHIFT + F</td>
 <td>美化内容</td>
 <td></td>
 </tr>
-<tr data-line="1973">
+<tr data-line="1996">
 <td>CTRL + ALT + C</td>
 <td>行内代码</td>
 <td>行内代码块</td>
 </tr>
-<tr data-line="1974">
+<tr data-line="1997">
 <td>CTRL + SHIFT + ALT + T</td>
 <td>表格</td>
 <td><code>|表格|</code></td>
 </tr>
 </tbody>
 </table>
-<h2 id="🪤 内置组件" tabindex="-1" data-line="1976"><a class="header-anchor" href="#🪤 内置组件">🪤 内置组件</a></h2>
-<p data-line="1978">按需引用编辑器的扩展组件，例如：<code>import { DropdownToolbar } from 'md-editor-rt'</code>。</p>
-<div data-line="1980" class="md-editor-admonition md-editor-admonition-info">
-<p data-line="1980" class="md-editor-admonition-title">内置属性提示</p>
-<p data-line="1982">为了帮助开发者快速插入和使用编辑器的属性，编辑器组件已经默认向头部工具栏和尾部工具栏中的扩展组件添加了下面的属性的值（如果你也提供了，那么会优先使用你提供的内容），更详细的参考示例：<a href="https://github.com/imzbf/md-editor-extension/blob/main/packages/rt/components/ExportPDF/ExportPDF.tsx#L71" target="_blank">ExportPDF</a></p>
-<table data-line="1984">
-<thead data-line="1984">
-<tr data-line="1984">
+<h2 id="🪤 内置组件" tabindex="-1" data-line="1999"><a class="header-anchor" href="#🪤 内置组件">🪤 内置组件</a></h2>
+<p data-line="2001">按需引用编辑器的扩展组件，例如：<code>import { DropdownToolbar } from 'md-editor-rt'</code>。</p>
+<div data-line="2003" class="md-editor-admonition md-editor-admonition-info">
+<p data-line="2003" class="md-editor-admonition-title">内置属性提示</p>
+<p data-line="2005">为了帮助开发者快速插入和使用编辑器的属性，编辑器组件已经默认向头部工具栏和尾部工具栏中的扩展组件添加了下面的属性的值（如果你也提供了，那么会优先使用你提供的内容），更详细的参考示例：<a href="https://github.com/imzbf/md-editor-extension/blob/main/packages/rt/components/ExportPDF/ExportPDF.tsx#L71" target="_blank">ExportPDF</a></p>
+<table data-line="2007">
+<thead data-line="2007">
+<tr data-line="2007">
 <th>名称</th>
 <th>defToolbars</th>
 <th>defFooters</th>
 </tr>
 </thead>
-<tbody data-line="1986">
-<tr data-line="1986">
+<tbody data-line="2009">
+<tr data-line="2009">
 <td>insert</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1987">
+<tr data-line="2010">
 <td>theme</td>
 <td>√</td>
 <td>√</td>
 </tr>
-<tr data-line="1988">
+<tr data-line="2011">
 <td>previewTheme</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1989">
+<tr data-line="2012">
 <td>codeTheme</td>
 <td>√</td>
 <td>×</td>
 </tr>
-<tr data-line="1990">
+<tr data-line="2013">
 <td>language</td>
 <td>√</td>
 <td>√</td>
 </tr>
-<tr data-line="1991">
+<tr data-line="2014">
 <td>disabled</td>
 <td>√</td>
 <td>√</td>
 </tr>
-<tr data-line="1992">
+<tr data-line="2015">
 <td>showToolbarName</td>
 <td>√</td>
 <td>×</td>
 </tr>
 </tbody>
 </table>
-<p data-line="1994">例子：</p>
+<p data-line="2017">例子：</p>
 
-        <details  data-line="1996" class="md-editor-code" open="">
+        <details  data-line="2019" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3018,26 +3058,26 @@
 
         </details>
       </div>
-<h3 id="🐣 NormalToolbar" tabindex="-1" data-line="2030"><a class="header-anchor" href="#🐣 NormalToolbar">🐣 NormalToolbar</a></h3>
-<ul data-line="2032">
-<li data-line="2032">
-<p data-line="2032"><strong>props</strong></p>
-<ul data-line="2033">
-<li data-line="2033"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
-<li data-line="2034"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
-<li data-line="2035"><strong>children</strong>: <code>ReactNode</code>，非必须，通常是个图标，用来展示在工具栏上。</li>
-<li data-line="2036"><s><strong>trigger</strong></s>: <code>ReactNode</code>，非必须，已废弃，同上。</li>
+<h3 id="🐣 NormalToolbar" tabindex="-1" data-line="2053"><a class="header-anchor" href="#🐣 NormalToolbar">🐣 NormalToolbar</a></h3>
+<ul data-line="2055">
+<li data-line="2055">
+<p data-line="2055"><strong>props</strong></p>
+<ul data-line="2056">
+<li data-line="2056"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
+<li data-line="2057"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
+<li data-line="2058"><strong>children</strong>: <code>ReactNode</code>，非必须，通常是个图标，用来展示在工具栏上。</li>
+<li data-line="2059"><s><strong>trigger</strong></s>: <code>ReactNode</code>，非必须，已废弃，同上。</li>
 </ul>
 </li>
-<li data-line="2038">
-<p data-line="2038"><strong>events</strong></p>
-<ul data-line="2039">
-<li data-line="2039"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，必须，点击事件。</li>
+<li data-line="2061">
+<p data-line="2061"><strong>events</strong></p>
+<ul data-line="2062">
+<li data-line="2062"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，必须，点击事件。</li>
 </ul>
 </li>
 </ul>
 
-        <details  data-line="2041" class="md-editor-code">
+        <details  data-line="2064" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3100,30 +3140,30 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="51"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="2095"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/Mark/Mark.tsx" target="_blank">标记组件的源码</a></p>
-<hr data-line="2097">
-<h3 id="🐼 DropdownToolbar" tabindex="-1" data-line="2099"><a class="header-anchor" href="#🐼 DropdownToolbar">🐼 DropdownToolbar</a></h3>
-<ul data-line="2101">
-<li data-line="2101">
-<p data-line="2101"><strong>props</strong></p>
-<ul data-line="2102">
-<li data-line="2102"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
-<li data-line="2103"><strong>visible</strong>: <code>boolean</code>，必须，下拉状态。</li>
-<li data-line="2104"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
-<li data-line="2105"><strong>children</strong>: <code>ReactNode</code>，非必须，通常是个图标，用来展示在工具栏上。</li>
-<li data-line="2106"><s><strong>trigger</strong></s>: <code>ReactNode</code>，非必须，已废弃，同上。</li>
-<li data-line="2107"><strong>overlay</strong>: <code>ReactNode</code>，必须，下拉框中的内容。</li>
+      <p data-line="2118"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/Mark/Mark.tsx" target="_blank">标记组件的源码</a></p>
+<hr data-line="2120">
+<h3 id="🐼 DropdownToolbar" tabindex="-1" data-line="2122"><a class="header-anchor" href="#🐼 DropdownToolbar">🐼 DropdownToolbar</a></h3>
+<ul data-line="2124">
+<li data-line="2124">
+<p data-line="2124"><strong>props</strong></p>
+<ul data-line="2125">
+<li data-line="2125"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
+<li data-line="2126"><strong>visible</strong>: <code>boolean</code>，必须，下拉状态。</li>
+<li data-line="2127"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
+<li data-line="2128"><strong>children</strong>: <code>ReactNode</code>，非必须，通常是个图标，用来展示在工具栏上。</li>
+<li data-line="2129"><s><strong>trigger</strong></s>: <code>ReactNode</code>，非必须，已废弃，同上。</li>
+<li data-line="2130"><strong>overlay</strong>: <code>ReactNode</code>，必须，下拉框中的内容。</li>
 </ul>
 </li>
-<li data-line="2109">
-<p data-line="2109"><strong>events</strong></p>
-<ul data-line="2110">
-<li data-line="2110"><strong>onChange</strong>: <code>(visible: boolean) =&gt; void</code>，必须，状态变化事件。</li>
+<li data-line="2132">
+<p data-line="2132"><strong>events</strong></p>
+<ul data-line="2133">
+<li data-line="2133"><strong>onChange</strong>: <code>(visible: boolean) =&gt; void</code>，必须，状态变化事件。</li>
 </ul>
 </li>
 </ul>
 
-        <details  data-line="2112" class="md-editor-code">
+        <details  data-line="2135" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3189,39 +3229,39 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="54"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="2169"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/Emoji/Emoji.tsx" target="_blank">Emoji 组件的源码</a></p>
-<hr data-line="2171">
-<h3 id="🦉 ModalToolbar" tabindex="-1" data-line="2173"><a class="header-anchor" href="#🦉 ModalToolbar">🦉 ModalToolbar</a></h3>
-<ul data-line="2175">
-<li data-line="2175">
-<p data-line="2175"><strong>props</strong></p>
-<ul data-line="2176">
-<li data-line="2176"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
-<li data-line="2177"><strong>modalTitle</strong>: <code>string</code>，非必须，弹窗的标题。</li>
-<li data-line="2178"><strong>visible</strong>: <code>boolean</code>，必须，弹窗显示状态。</li>
-<li data-line="2179"><strong>width</strong>: <code>string</code>，非必须，弹窗宽度，默认<code>auto</code>。</li>
-<li data-line="2180"><strong>height</strong>: <code>string</code>，同<code>width</code>。</li>
-<li data-line="2181"><strong>showAdjust</strong>: <code>boolean</code>，非必须，是否显示弹窗全屏按钮。</li>
-<li data-line="2182"><strong>isFullscreen</strong>: <code>boolean</code>，非必须，弹窗全屏状态。</li>
-<li data-line="2183"><strong>trigger</strong>: <code>ReactNode</code>，必须，通常是个图标，用来展示在工具栏上。</li>
-<li data-line="2184"><strong>children</strong>: <code>any</code>，非必须，弹窗中的内容。</li>
-<li data-line="2185"><strong>className</strong>: <code>string</code>，<code>^4.16.8</code>，非必须，类名。</li>
-<li data-line="2186"><strong>style</strong>: <code>CSSProperties</code>，<code>^4.16.8</code>，非必须，样式。</li>
-<li data-line="2187"><strong>showMask</strong>: <code>boolean</code>，<code>^4.16.8</code>，非必须，是否展示遮罩层，默认 true。</li>
-<li data-line="2188"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
+      <p data-line="2192"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/Emoji/Emoji.tsx" target="_blank">Emoji 组件的源码</a></p>
+<hr data-line="2194">
+<h3 id="🦉 ModalToolbar" tabindex="-1" data-line="2196"><a class="header-anchor" href="#🦉 ModalToolbar">🦉 ModalToolbar</a></h3>
+<ul data-line="2198">
+<li data-line="2198">
+<p data-line="2198"><strong>props</strong></p>
+<ul data-line="2199">
+<li data-line="2199"><strong>title</strong>: <code>string</code>，非必须，作为工具栏上的 hover 提示。</li>
+<li data-line="2200"><strong>modalTitle</strong>: <code>string</code>，非必须，弹窗的标题。</li>
+<li data-line="2201"><strong>visible</strong>: <code>boolean</code>，必须，弹窗显示状态。</li>
+<li data-line="2202"><strong>width</strong>: <code>string</code>，非必须，弹窗宽度，默认<code>auto</code>。</li>
+<li data-line="2203"><strong>height</strong>: <code>string</code>，同<code>width</code>。</li>
+<li data-line="2204"><strong>showAdjust</strong>: <code>boolean</code>，非必须，是否显示弹窗全屏按钮。</li>
+<li data-line="2205"><strong>isFullscreen</strong>: <code>boolean</code>，非必须，弹窗全屏状态。</li>
+<li data-line="2206"><strong>trigger</strong>: <code>ReactNode</code>，必须，通常是个图标，用来展示在工具栏上。</li>
+<li data-line="2207"><strong>children</strong>: <code>any</code>，非必须，弹窗中的内容。</li>
+<li data-line="2208"><strong>className</strong>: <code>string</code>，<code>^4.16.8</code>，非必须，类名。</li>
+<li data-line="2209"><strong>style</strong>: <code>CSSProperties</code>，<code>^4.16.8</code>，非必须，样式。</li>
+<li data-line="2210"><strong>showMask</strong>: <code>boolean</code>，<code>^4.16.8</code>，非必须，是否展示遮罩层，默认 true。</li>
+<li data-line="2211"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用工具栏。</li>
 </ul>
 </li>
-<li data-line="2190">
-<p data-line="2190"><strong>events</strong></p>
-<ul data-line="2191">
-<li data-line="2191"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，必须，工具栏点击事件。</li>
-<li data-line="2192"><strong>onClose</strong>: <code>() =&gt; void</code>，必须，弹窗点击关闭事件。</li>
-<li data-line="2193"><strong>onAdjust</strong>: <code>(val: boolean) =&gt; void</code>，非必须，弹窗全屏按钮点击事件。</li>
+<li data-line="2213">
+<p data-line="2213"><strong>events</strong></p>
+<ul data-line="2214">
+<li data-line="2214"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，必须，工具栏点击事件。</li>
+<li data-line="2215"><strong>onClose</strong>: <code>() =&gt; void</code>，必须，弹窗点击关闭事件。</li>
+<li data-line="2216"><strong>onAdjust</strong>: <code>(val: boolean) =&gt; void</code>，非必须，弹窗全屏按钮点击事件。</li>
 </ul>
 </li>
 </ul>
 
-        <details  data-line="2195" class="md-editor-code">
+        <details  data-line="2218" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3311,39 +3351,39 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="78"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="2276"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/ExportPDF/ExportPDF.tsx" target="_blank">ExportPDF 组件的源码</a></p>
-<hr data-line="2278">
-<h3 id="🐻 MdCatalog" tabindex="-1" data-line="2280"><a class="header-anchor" href="#🐻 MdCatalog">🐻 MdCatalog</a></h3>
-<ul data-line="2282">
-<li data-line="2282">
-<p data-line="2282"><strong>props</strong></p>
-<ul data-line="2283">
-<li data-line="2283"><strong>editorId</strong>: <code>string</code>，必须，对应编辑器的<code>id</code>，在内部注册目录变化监听事件。</li>
-<li data-line="2284"><strong>className</strong>: <code>string</code>，非必须，目录组件最外层类名。</li>
-<li data-line="2285"><strong>mdHeadingId</strong>: <code>MdHeadingId</code>，非必须，特殊化编辑器标题的算法，与编辑器相同。</li>
-<li data-line="2286"><strong>scrollElement</strong>: <code>string | HTMLElement</code>，非必须，为字符时应是一个元素选择器。仅预览模式中，整页滚动时，设置为<code>document.documentElement</code>。⚠️ 该元素必须定位（如相对、绝对或固定），且内容可滚动。</li>
-<li data-line="2287"><strong>style</strong>: <code>CSSProperties</code>，非必须，目录组件最外层内联样式。</li>
-<li data-line="2288"><strong>theme</strong>: <code>'light' | 'dark'</code>，非必须，当需要切换主题时提供，同编辑器的<code>theme</code>。</li>
-<li data-line="2289"><strong>offsetTop</strong>: <code>number</code>，非必须，标题距离顶部该像素时高亮当前目录项，默认 20 像素。</li>
-<li data-line="2290"><strong>scrollElementOffsetTop</strong>: <code>number</code>，非必须，滚动区域的固定顶部高度，默认 0。</li>
-<li data-line="2291"><strong>isScrollElementInShadow</strong>: <code>boolean</code>，非必须，滚动容器是否位于 Shadow DOM 中，默认<code>false</code>。</li>
-<li data-line="2292"><strong>syncWith</strong>: <code>'editor' | 'preview'</code>，非必须，目录与编辑区或预览区同步，默认<code>'preview'</code>。</li>
-<li data-line="2293"><strong>catalogMaxDepth</strong>: <code>number</code>，<code>^5.5.0</code>，非必须，控制要显示的目录的最大深度。</li>
+      <p data-line="2299"><a href="https://github.com/imzbf/md-editor-extension/blob/develop/packages/rt/components/ExportPDF/ExportPDF.tsx" target="_blank">ExportPDF 组件的源码</a></p>
+<hr data-line="2301">
+<h3 id="🐻 MdCatalog" tabindex="-1" data-line="2303"><a class="header-anchor" href="#🐻 MdCatalog">🐻 MdCatalog</a></h3>
+<ul data-line="2305">
+<li data-line="2305">
+<p data-line="2305"><strong>props</strong></p>
+<ul data-line="2306">
+<li data-line="2306"><strong>editorId</strong>: <code>string</code>，必须，对应编辑器的<code>id</code>，在内部注册目录变化监听事件。</li>
+<li data-line="2307"><strong>className</strong>: <code>string</code>，非必须，目录组件最外层类名。</li>
+<li data-line="2308"><strong>mdHeadingId</strong>: <code>MdHeadingId</code>，非必须，特殊化编辑器标题的算法，与编辑器相同。</li>
+<li data-line="2309"><strong>scrollElement</strong>: <code>string | HTMLElement</code>，非必须，为字符时应是一个元素选择器。仅预览模式中，整页滚动时，设置为<code>document.documentElement</code>。⚠️ 该元素必须定位（如相对、绝对或固定），且内容可滚动。</li>
+<li data-line="2310"><strong>style</strong>: <code>CSSProperties</code>，非必须，目录组件最外层内联样式。</li>
+<li data-line="2311"><strong>theme</strong>: <code>'light' | 'dark'</code>，非必须，当需要切换主题时提供，同编辑器的<code>theme</code>。</li>
+<li data-line="2312"><strong>offsetTop</strong>: <code>number</code>，非必须，标题距离顶部该像素时高亮当前目录项，默认 20 像素。</li>
+<li data-line="2313"><strong>scrollElementOffsetTop</strong>: <code>number</code>，非必须，滚动区域的固定顶部高度，默认 0。</li>
+<li data-line="2314"><strong>isScrollElementInShadow</strong>: <code>boolean</code>，非必须，滚动容器是否位于 Shadow DOM 中，默认<code>false</code>。</li>
+<li data-line="2315"><strong>syncWith</strong>: <code>'editor' | 'preview'</code>，非必须，目录与编辑区或预览区同步，默认<code>'preview'</code>。</li>
+<li data-line="2316"><strong>catalogMaxDepth</strong>: <code>number</code>，<code>^5.5.0</code>，非必须，控制要显示的目录的最大深度。</li>
 </ul>
 </li>
-<li data-line="2295">
-<p data-line="2295"><strong>events</strong></p>
-<ul data-line="2296">
-<li data-line="2296"><strong>onClick</strong>: <code>(e: MouseEvent, t: TocItem) =&gt; void</code>，非必须，导航点击事件。</li>
-<li data-line="2297"><strong>onActive</strong>: <code>(heading: HeadList | undefined, activeElement: HTMLDivElement) =&gt; void</code>，非必须，高亮的标题变化事件，第二个参数是当前目录项元素。</li>
+<li data-line="2318">
+<p data-line="2318"><strong>events</strong></p>
+<ul data-line="2319">
+<li data-line="2319"><strong>onClick</strong>: <code>(e: MouseEvent, t: TocItem) =&gt; void</code>，非必须，导航点击事件。</li>
+<li data-line="2320"><strong>onActive</strong>: <code>(heading: HeadList | undefined, activeElement: HTMLDivElement) =&gt; void</code>，非必须，高亮的标题变化事件，第二个参数是当前目录项元素。</li>
 </ul>
 </li>
 </ul>
-<blockquote data-line="2299">
-<p data-line="2299"><code>scrollElement</code>说明：仅预览下，该元素必须已定位的并且支持滚动。</p>
+<blockquote data-line="2322">
+<p data-line="2322"><code>scrollElement</code>说明：仅预览下，该元素必须已定位的并且支持滚动。</p>
 </blockquote>
 
-        <details  data-line="2301" class="md-editor-code" open="">
+        <details  data-line="2324" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3374,35 +3414,35 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <hr data-line="2323">
-<h3 id="🛸 MdModal" tabindex="-1" data-line="2325"><a class="header-anchor" href="#🛸 MdModal">🛸 MdModal</a></h3>
-<p data-line="2327">编辑器内部的弹窗组件，它通常配合下拉工具栏组件使用。</p>
-<ul data-line="2329">
-<li data-line="2329">
-<p data-line="2329"><strong>props</strong></p>
-<ul data-line="2330">
-<li data-line="2330"><strong>title</strong>: <code>ReactNode</code>，非必须，弹窗标题栏。</li>
-<li data-line="2331"><strong>visible</strong>: <code>boolean</code>，非必须，弹窗显示状态。</li>
-<li data-line="2332"><strong>width</strong>: <code>string</code>，非必须，弹窗宽度，默认<code>auto</code>。</li>
-<li data-line="2333"><strong>height</strong>: <code>string</code>，同<code>width</code>。</li>
-<li data-line="2334"><strong>showAdjust</strong>: <code>boolean</code>，非必须，是否显示弹窗全屏按钮。</li>
-<li data-line="2335"><strong>isFullscreen</strong>: <code>boolean</code>，非必须，弹窗全屏状态。</li>
-<li data-line="2336"><strong>children</strong>: <code>any</code>，非必须，弹窗显示的内容。</li>
-<li data-line="2337"><strong>className</strong>: <code>string</code>，非必须，类名。</li>
-<li data-line="2338"><strong>style</strong>: <code>CSSProperties</code>，非必须，样式。</li>
-<li data-line="2339"><strong>showMask</strong>: <code>boolean</code>，<code>^4.16.8</code>，非必须，是否展示遮罩层，默认 true。</li>
+      <hr data-line="2346">
+<h3 id="🛸 MdModal" tabindex="-1" data-line="2348"><a class="header-anchor" href="#🛸 MdModal">🛸 MdModal</a></h3>
+<p data-line="2350">编辑器内部的弹窗组件，它通常配合下拉工具栏组件使用。</p>
+<ul data-line="2352">
+<li data-line="2352">
+<p data-line="2352"><strong>props</strong></p>
+<ul data-line="2353">
+<li data-line="2353"><strong>title</strong>: <code>ReactNode</code>，非必须，弹窗标题栏。</li>
+<li data-line="2354"><strong>visible</strong>: <code>boolean</code>，非必须，弹窗显示状态。</li>
+<li data-line="2355"><strong>width</strong>: <code>string</code>，非必须，弹窗宽度，默认<code>auto</code>。</li>
+<li data-line="2356"><strong>height</strong>: <code>string</code>，同<code>width</code>。</li>
+<li data-line="2357"><strong>showAdjust</strong>: <code>boolean</code>，非必须，是否显示弹窗全屏按钮。</li>
+<li data-line="2358"><strong>isFullscreen</strong>: <code>boolean</code>，非必须，弹窗全屏状态。</li>
+<li data-line="2359"><strong>children</strong>: <code>any</code>，非必须，弹窗显示的内容。</li>
+<li data-line="2360"><strong>className</strong>: <code>string</code>，非必须，类名。</li>
+<li data-line="2361"><strong>style</strong>: <code>CSSProperties</code>，非必须，样式。</li>
+<li data-line="2362"><strong>showMask</strong>: <code>boolean</code>，<code>^4.16.8</code>，非必须，是否展示遮罩层，默认 true。</li>
 </ul>
 </li>
-<li data-line="2341">
-<p data-line="2341"><strong>events</strong></p>
-<ul data-line="2342">
-<li data-line="2342"><strong>onClose</strong>: <code>() =&gt; void</code>，非必须，弹窗点击关闭事件。</li>
-<li data-line="2343"><strong>onAdjust</strong>: <code>(val: boolean) =&gt; void</code>，非必须，弹窗全屏按钮点击事件。</li>
+<li data-line="2364">
+<p data-line="2364"><strong>events</strong></p>
+<ul data-line="2365">
+<li data-line="2365"><strong>onClose</strong>: <code>() =&gt; void</code>，非必须，弹窗点击关闭事件。</li>
+<li data-line="2366"><strong>onAdjust</strong>: <code>(val: boolean) =&gt; void</code>，非必须，弹窗全屏按钮点击事件。</li>
 </ul>
 </li>
 </ul>
 
-        <details  data-line="2345" class="md-editor-code">
+        <details  data-line="2368" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3465,31 +3505,31 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="51"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <hr data-line="2399">
-<h3 id="🛸 NormalFooterToolbar" tabindex="-1" data-line="2401"><a class="header-anchor" href="#🛸 NormalFooterToolbar">🛸 NormalFooterToolbar</a></h3>
-<p data-line="2403">通用的页脚工具组件</p>
-<ul data-line="2405">
-<li data-line="2405">
-<p data-line="2405"><strong>props</strong></p>
-<ul data-line="2406">
-<li data-line="2406"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用页脚工具。</li>
+      <hr data-line="2422">
+<h3 id="🛸 NormalFooterToolbar" tabindex="-1" data-line="2424"><a class="header-anchor" href="#🛸 NormalFooterToolbar">🛸 NormalFooterToolbar</a></h3>
+<p data-line="2426">通用的页脚工具组件</p>
+<ul data-line="2428">
+<li data-line="2428">
+<p data-line="2428"><strong>props</strong></p>
+<ul data-line="2429">
+<li data-line="2429"><strong>disabled</strong>: <code>boolean</code>，非必须，是否禁用页脚工具。</li>
 </ul>
 </li>
-<li data-line="2408">
-<p data-line="2408"><strong>events</strong></p>
-<ul data-line="2409">
-<li data-line="2409"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，非必须，点击事件。</li>
+<li data-line="2431">
+<p data-line="2431"><strong>events</strong></p>
+<ul data-line="2432">
+<li data-line="2432"><strong>onClick</strong>: <code>(e: MouseEvent) =&gt; void</code>，非必须，点击事件。</li>
 </ul>
 </li>
-<li data-line="2411">
-<p data-line="2411"><strong>slots</strong></p>
-<ul data-line="2412">
-<li data-line="2412"><strong>children</strong>: <code>ReactNode</code>，必须，内容。</li>
+<li data-line="2434">
+<p data-line="2434"><strong>slots</strong></p>
+<ul data-line="2435">
+<li data-line="2435"><strong>children</strong>: <code>ReactNode</code>，必须，内容。</li>
 </ul>
 </li>
 </ul>
 
-        <details  data-line="2414" class="md-editor-code" open="">
+        <details  data-line="2437" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3513,10 +3553,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <hr data-line="2429">
-<h2 id="🪤 内部配置" tabindex="-1" data-line="2431"><a class="header-anchor" href="#🪤 内部配置">🪤 内部配置</a></h2>
+      <hr data-line="2452">
+<h2 id="🪤 内部配置" tabindex="-1" data-line="2454"><a class="header-anchor" href="#🪤 内部配置">🪤 内部配置</a></h2>
 
-        <details  data-line="2433" class="md-editor-code" open="">
+        <details  data-line="2456" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3531,12 +3571,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">console.log(allToolbar, allFooter, zh_CN, en_US, editorExtensionsAttrs, prefix);</span></span></span></code></pre>
 
         </details>
-      <h2 id="📦 内部工具" tabindex="-1" data-line="2439"><a class="header-anchor" href="#📦 内部工具">📦 内部工具</a></h2>
-<h3 id="🧹 clearSideEffects" tabindex="-1" data-line="2441"><a class="header-anchor" href="#🧹 clearSideEffects">🧹 clearSideEffects</a></h3>
-<p data-line="2443"><code>&gt;=5.0.0</code></p>
-<p data-line="2445">清空组件带来的副作用，例如：使用 CDN 嵌入的链接，为了保证多个组件能够正常使用，组件在卸载时不会主动移除</p>
+      <h2 id="📦 内部工具" tabindex="-1" data-line="2462"><a class="header-anchor" href="#📦 内部工具">📦 内部工具</a></h2>
+<h3 id="🧹 clearSideEffects" tabindex="-1" data-line="2464"><a class="header-anchor" href="#🧹 clearSideEffects">🧹 clearSideEffects</a></h3>
+<p data-line="2466"><code>&gt;=5.0.0</code></p>
+<p data-line="2468">从 7.2.0 开始，<code>clearSideEffects()</code> 只移除编辑器加载器添加到 <code>&lt;head&gt;</code> 的脚本和样式链接。宿主应用预先引入的资源和正文中同 <code>id</code> 的元素会保留。</p>
 
-        <details  data-line="2447" class="md-editor-code" open="">
+        <details  data-line="2470" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -3551,12 +3591,24 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">clearSideEffects();</span></span></span></code></pre>
 
         </details>
-      <div data-line="2453" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="2455">这会删除掉页面中的 CDN 引用，如果当前页面还存在该组件实例，请不要这样做！</p>
+      <div data-line="2476" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="2478">同一页面上的 <code>MdEditor</code> 和 <code>MdPreview</code> 共享这些资源，单个组件卸载时不会自动清理。请在所有相关实例卸载后再调用。</p>
 </div>
-<h3 id="XSSPlugin" tabindex="-1" data-line="2459"><a class="header-anchor" href="#XSSPlugin">XSSPlugin</a></h3>
-<p data-line="2461"><code>&gt;=5.0.0</code></p>
-<p data-line="2463">使用示例：<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%94%92%20%E6%B7%BB%E5%8A%A0%20xss%20%E6%89%A9%E5%B1%95" target="_blank">添加 xss 扩展</a></p>
-<h2 id="✍️ 编辑此页面" tabindex="-1" data-line="2465"><a class="header-anchor" href="#✍️ 编辑此页面">✍️ 编辑此页面</a></h2>
-<p data-line="2467"><a href="https://github.com/imzbf/md-editor-rt/blob/dev-docs/public/api-zh-CN.md" target="_blank">doc-zh-CN</a></p>
-</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/zh-CN/api","query":{},"buildId":"DM0ut1fEdHe72eUHOfR2q","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>
+<h3 id="XSSPlugin" tabindex="-1" data-line="2482"><a class="header-anchor" href="#XSSPlugin">XSSPlugin</a></h3>
+<p data-line="2484"><code>&gt;=5.0.0</code>（单独导出）</p>
+<p data-line="2486"><code>XSSPlugin</code> 是可选的 markdown-it 插件，默认不注册。注册插件不会开启原生 HTML 解析。启用 <code>html: true</code> 后，插件逐个过滤块级和行内的原生 HTML token。处理不可信内容时，请通过 <code>sanitize</code> 清洗完整的 HTML 输出。</p>
+<p data-line="2488">直接注册插件时，默认配置随版本而异：</p>
+<ul data-line="2490">
+<li data-line="2490"><strong>7.1.2</strong>：需调用 <code>md.use(XSSPlugin, {})</code>。默认白名单包含 <code>&lt;iframe&gt;</code>。</li>
+<li data-line="2491"><strong>从 7.2.0 开始</strong>：可省略配置对象，直接调用 <code>md.use(XSSPlugin)</code>。插件默认将 <code>&lt;iframe&gt;</code> 转义为文本。</li>
+</ul>
+<p data-line="2493">自定义配置：</p>
+<ul data-line="2495">
+<li data-line="2495"><code>extendedWhiteList</code> 在 js-xss 和插件的默认白名单上追加标签和属性名。</li>
+<li data-line="2496">设置 <code>xss</code> 回调后，插件直接使用回调返回的 js-xss 配置，跳过白名单合并并忽略 <code>extendedWhiteList</code>。</li>
+</ul>
+<p data-line="2498">使用示例：<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%94%92%20%E6%B7%BB%E5%8A%A0%20xss%20%E6%89%A9%E5%B1%95" target="_blank">添加 xss 扩展</a></p>
+<p data-line="2500">如需在完全可信的 Markdown 中嵌入视频，参见<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%8E%AC%20%E9%87%8D%E6%96%B0%E5%BC%80%E5%90%AF%E8%A7%86%E9%A2%91%E5%B5%8C%E5%85%A5" target="_blank">🎬 重新开启视频嵌入</a>。</p>
+<h2 id="✍️ 编辑此页面" tabindex="-1" data-line="2502"><a class="header-anchor" href="#✍️ 编辑此页面">✍️ 编辑此页面</a></h2>
+<p data-line="2504"><a href="https://github.com/imzbf/md-editor-rt/blob/dev-docs/public/api-zh-CN.md" target="_blank">doc-zh-CN</a></p>
+</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/zh-CN/api","query":{},"buildId":"pWhk_QV4BuV-uKxCNtpCd","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>

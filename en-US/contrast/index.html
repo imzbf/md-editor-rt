@@ -1,10 +1,21 @@
-<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">Version Contrast - MdEditorRT Documentation</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown Editor, React Markdown, React TSX, Markdown Component, Markdown preview, React Editor" data-next-head=""/><meta name="description" content="md-editor-rt is a Markdown editor component developed based on React and TSX, supporting real-time preview and rich Markdown features. Review the detailed development documentation and usage examples." data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-ff609c5b4390dd5f.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-c82b865f3424385c.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/en-US/contrast-89f71d58775fafc9.js" defer=""></script><script src="/md-editor-rt/_next/static/DM0ut1fEdHe72eUHOfR2q/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/DM0ut1fEdHe72eUHOfR2q/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.1.2</sup></h1><p class="project-desc">Markdown Editor for React, developed in jsx and typescript, support different themes、beautify content by prettier.</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/en-US"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>Home</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>Demo</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>Github</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>Syntax</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>Contrast</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>About</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/zh-CN">中文</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-cn"></use></svg>中文</li></ul><p class="header-actions"><button class="btn btn-header">Default Theme</button><button class="btn btn-header">Dark Theme</button><button class="btn btn-header">Preview Style</button><button class="btn btn-header">Code Style</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-contrast-en" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-contrast-en-preview" class="md-editor-preview default-theme md-editor-scrn"><p data-line="0">This is the content that is incompatible only.</p>
-<h2 id="🧙🏼 Upgrade from 6.x to 7.x" tabindex="-1" data-line="2"><a class="header-anchor" href="#🧙🏼 Upgrade from 6.x to 7.x">🧙🏼 Upgrade from 6.x to 7.x</a></h2>
-<h3 id="💴 Config" tabindex="-1" data-line="4"><a class="header-anchor" href="#💴 Config">💴 Config</a></h3>
-<h4 id="🍤 markdownItConfig: raw HTML disabled by default" tabindex="-1" data-line="6"><a class="header-anchor" href="#🍤 markdownItConfig: raw HTML disabled by default">🍤 markdownItConfig: raw HTML disabled by default</a></h4>
-<p data-line="8">This is a breaking change: in 7.x, <code>MdEditor</code> and <code>MdPreview</code> initialize markdown-it with <code>html</code> set to <code>false</code> instead of <code>true</code>:</p>
+<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">Version Contrast - MdEditorRT Documentation</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown Editor, React Markdown, React TSX, Markdown Component, Markdown preview, React Editor" data-next-head=""/><meta name="description" content="md-editor-rt is a Markdown editor component developed based on React and TSX, supporting real-time preview and rich Markdown features. Review the detailed development documentation and usage examples." data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-af81c0610f91873c.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-72700127205618c8.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/en-US/contrast-7352476704c005a8.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.2.0</sup></h1><p class="project-desc">Markdown Editor for React, developed in jsx and typescript, support different themes、beautify content by prettier.</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/en-US"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>Home</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>Demo</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>Github</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>Syntax</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>Contrast</a></li><li class="nav-item"><a href="/md-editor-rt/en-US/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>About</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/zh-CN">中文</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-cn"></use></svg>中文</li></ul><p class="header-actions"><button class="btn btn-header">Default Theme</button><button class="btn btn-header">Dark Theme</button><button class="btn btn-header">Preview Style</button><button class="btn btn-header">Code Style</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-contrast-en" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-contrast-en-preview" class="md-editor-preview default-theme md-editor-scrn"><p data-line="0">This is the content that is incompatible only.</p>
+<h2 id="🔒 Upgrade from 7.1.2 to 7.2.0" tabindex="-1" data-line="2"><a class="header-anchor" href="#🔒 Upgrade from 7.1.2 to 7.2.0">🔒 Upgrade from 7.1.2 to 7.2.0</a></h2>
+<h3 id="🎬 XSSPlugin and iframe embeds" tabindex="-1" data-line="4"><a class="header-anchor" href="#🎬 XSSPlugin and iframe embeds">🎬 XSSPlugin and iframe embeds</a></h3>
+<p data-line="6">With <code>html: true</code> and the default <code>XSSPlugin</code> allowlist, the plugin now escapes <code>&lt;iframe&gt;</code> as text. This allowlist change does not affect applications that use the default <code>html: false</code>, do not register <code>XSSPlugin</code>, or provide a custom <code>xss</code> callback.</p>
+<p data-line="8">If you don't need embedded playback, replace <code>&lt;iframe&gt;</code> tags with Markdown links. To keep video embeds in fully trusted Markdown, see <a href="https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%8E%AC%20Re-enable%20video%20embeds" target="_blank">🎬 Re-enable video embeds</a>. If you already use <code>extendedWhiteList.iframe</code>, explicitly list all required attributes, such as <code>src</code>, <code>width</code>, and <code>height</code>. The plugin no longer inherits them from the built-in allowlist.</p>
+<p data-line="10">If you must keep embeds in untrusted content, restrict <code>src</code> to trusted origins, enforce a restrictive <code>sandbox</code>, limit the permissions granted by <code>allow</code>, and use <code>sanitize</code> to clean the entire HTML output.</p>
+<h3 id="📊 ECharts rendering options" tabindex="-1" data-line="12"><a class="header-anchor" href="#📊 ECharts rendering options">📊 ECharts rendering options</a></h3>
+<p data-line="14">The default <code>editorExtensions.echarts.sanitizeOption</code> now performs two additional checks:</p>
+<ul data-line="16">
+<li data-line="16">The editor removes DataView <code>buttonColor</code> and <code>buttonTextColor</code> values that use a fallback such as <code>var(--accent, #123456)</code> or a <code>color-mix()</code> expression. Define the expression as a CSS variable in your application's stylesheet and reference it with <code>var(--dv-bg)</code> instead.</li>
+<li data-line="17">The editor rejects the entire chart configuration if a condition in the built-in <code>filter</code> or <code>echarts:filter</code> transform for <code>dataset</code> contains <code>reg</code>. Filter the data beforehand or use comparisons instead.</li>
+</ul>
+<h2 id="🧙🏼 Upgrade from 6.x to 7.x" tabindex="-1" data-line="19"><a class="header-anchor" href="#🧙🏼 Upgrade from 6.x to 7.x">🧙🏼 Upgrade from 6.x to 7.x</a></h2>
+<h3 id="💴 Config" tabindex="-1" data-line="21"><a class="header-anchor" href="#💴 Config">💴 Config</a></h3>
+<h4 id="🍤 markdownItConfig: raw HTML disabled by default" tabindex="-1" data-line="23"><a class="header-anchor" href="#🍤 markdownItConfig: raw HTML disabled by default">🍤 markdownItConfig: raw HTML disabled by default</a></h4>
+<p data-line="25">This is a breaking change: in 7.x, <code>MdEditor</code> and <code>MdPreview</code> initialize markdown-it with <code>html</code> set to <code>false</code> instead of <code>true</code>:</p>
 
-        <details  data-line="10" class="md-editor-code" open="">
+        <details  data-line="27" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -18,11 +29,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">+ html: false</span></span></span></code></pre>
 
         </details>
-      <p data-line="15">After upgrading, raw HTML entered in Markdown, such as <code>&lt;u&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;iframe&gt;</code>, and <code>&lt;details&gt;</code>, is displayed as text. HTML in image captions is also displayed as text. The underline toolbar button and shortcut still insert <code>&lt;u&gt;text&lt;/u&gt;</code>, which no longer renders an underline by default.</p>
-<p data-line="17">Existing HTML images, superscripts, and subscripts can be migrated to Markdown or plugin syntax such as <code>![description](url)</code>, <code>^superscript^</code>, and <code>~subscript~</code>. HTML generated by plugins for task lists, code blocks, math, and diagrams is unaffected by this option.</p>
-<p data-line="19">To preserve the raw HTML rendering behavior from 6.x, explicitly enable it before creating an editor or preview component:</p>
+      <p data-line="32">After upgrading, raw HTML entered in Markdown, such as <code>&lt;u&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;iframe&gt;</code>, and <code>&lt;details&gt;</code>, is displayed as text. HTML in image captions is also displayed as text. The underline toolbar button and shortcut still insert <code>&lt;u&gt;text&lt;/u&gt;</code>, which no longer renders an underline by default.</p>
+<p data-line="34">Existing HTML images, superscripts, and subscripts can be migrated to Markdown or plugin syntax such as <code>![description](url)</code>, <code>^superscript^</code>, and <code>~subscript~</code>. HTML generated by plugins for task lists, code blocks, math, and diagrams is unaffected by this option.</p>
+<p data-line="36">To preserve the raw HTML rendering behavior from 6.x, explicitly enable it before creating an editor or preview component:</p>
 
-        <details  data-line="21" class="md-editor-code" open="">
+        <details  data-line="38" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -41,11 +52,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="31"><code>html</code> controls raw HTML parsing and does not sanitize the final output. Use <code>sanitize</code> when the generated HTML needs sanitization. See <a href="https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> for more details.</p>
-<h4 id="📊 editorExtensions.echarts.parseOption" tabindex="-1" data-line="33"><a class="header-anchor" href="#📊 editorExtensions.echarts.parseOption">📊 editorExtensions.echarts.parseOption</a></h4>
-<p data-line="35">The default parser in 6.x executes JavaScript from code blocks, so functions can be used directly:</p>
+      <p data-line="48"><code>html</code> controls raw HTML parsing and does not sanitize the final output. Use <code>sanitize</code> when the generated HTML needs sanitization. See <a href="https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> for more details.</p>
+<h4 id="📊 editorExtensions.echarts.parseOption" tabindex="-1" data-line="50"><a class="header-anchor" href="#📊 editorExtensions.echarts.parseOption">📊 editorExtensions.echarts.parseOption</a></h4>
+<p data-line="52">The default parser in 6.x executes JavaScript from code blocks, so functions can be used directly:</p>
 
-        <details  data-line="37" class="md-editor-code" open="">
+        <details  data-line="54" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -62,9 +73,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <p data-line="45">Starting with 7.x, the default uses <code>JSON5.parse</code> and requires the top-level result to be a non-array object. Update the option to JSON5 data without functions, variable references, <code>new</code>, or call expressions:</p>
+      <p data-line="62">Starting with 7.x, the default uses <code>JSON5.parse</code> and requires the top-level result to be a non-array object. Update the option to JSON5 data without functions, variable references, <code>new</code>, or call expressions:</p>
 
-        <details  data-line="47" class="md-editor-code" open="">
+        <details  data-line="64" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -87,9 +98,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <p data-line="61">If function syntax is still required, explicitly override <code>parseOption(code, { editorId, element })</code>:</p>
+      <p data-line="78">If function syntax is still required, explicitly override <code>parseOption(code, { editorId, element })</code>:</p>
 
-        <details  data-line="63" class="md-editor-code" open="">
+        <details  data-line="80" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -112,21 +123,21 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <div data-line="77" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="79">Only use an executable parser with fully trusted Markdown. A custom parser must enforce its own input validation and security controls.</p>
+      <div data-line="94" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="96">Only use an executable parser with fully trusted Markdown. A custom parser must enforce its own input validation and security controls.</p>
 </div>
-<h4 id="📊 editorExtensions.echarts.sanitizeOption" tabindex="-1" data-line="83"><a class="header-anchor" href="#📊 editorExtensions.echarts.sanitizeOption">📊 editorExtensions.echarts.sanitizeOption</a></h4>
-<p data-line="85">Chart rendering now has an independent protection step: <code>parseOption → echartsConfig → sanitizeOption → setOption</code>. Tooltips use <code>richText</code> by default, so HTML formatters no longer create HTML nodes. Data-view labels are escaped, and title and tree-node links use restricted protocols. These rules also cover timeline and media options.</p>
-<p data-line="87">Existing custom <code>parseOption</code> implementations still pass through the default protection. If fully trusted content requires HTML tooltips, separately set <code>editorExtensions.echarts.sanitizeOption: (option) =&gt; option</code>. This does not enable JavaScript parsing. If you only need callbacks, prefer adding them in your application's <code>echartsConfig</code>.</p>
-<p data-line="89"><code>sanitize</code> cannot clean DOM that ECharts generates during interactions and cannot replace this setting. See <a href="https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%A5%A0%20editorExtensions" target="_blank">editorExtensions</a> for the full API.</p>
-<h4 id="🛡 Mermaid and KaTeX security defaults" tabindex="-1" data-line="91"><a class="header-anchor" href="#🛡 Mermaid and KaTeX security defaults">🛡 Mermaid and KaTeX security defaults</a></h4>
-<p data-line="93">Mermaid renders with <code>securityLevel: 'strict'</code> by default, and document directives cannot override protected settings. KaTeX defaults to <code>trust: false</code>. Returning partial theme or formatting options preserves these defaults.</p>
-<p data-line="95">For fully trusted content, return <code>{ ...base, securityLevel: 'loose' }</code> from <code>mermaidConfig(base)</code> and independently return <code>{ ...base, trust: true }</code> or a trust predicate from <code>katexConfig(base)</code>. <code>sanitizeMermaid</code> remains an asynchronous SVG hook. Theme changes, sanitizer changes, and manual <code>rerender()</code> calls invalidate cached and pending results.</p>
-<h3 id="🎨 Styles" tabindex="-1" data-line="97"><a class="header-anchor" href="#🎨 Styles">🎨 Styles</a></h3>
-<h4 id="🌗 Dark-theme selectors" tabindex="-1" data-line="99"><a class="header-anchor" href="#🌗 Dark-theme selectors">🌗 Dark-theme selectors</a></h4>
-<p data-line="101">Migrate dark-mode selectors as follows:</p>
+<h4 id="📊 editorExtensions.echarts.sanitizeOption" tabindex="-1" data-line="100"><a class="header-anchor" href="#📊 editorExtensions.echarts.sanitizeOption">📊 editorExtensions.echarts.sanitizeOption</a></h4>
+<p data-line="102">Chart rendering now has an independent protection step: <code>parseOption → echartsConfig → sanitizeOption → setOption</code>. Tooltips use <code>richText</code> by default, so HTML formatters no longer create HTML nodes. Data-view labels are escaped, and title and tree-node links use restricted protocols. These rules also cover timeline and media options.</p>
+<p data-line="104">Existing custom <code>parseOption</code> implementations still pass through the default protection. If fully trusted content requires HTML tooltips, separately set <code>editorExtensions.echarts.sanitizeOption: (option) =&gt; option</code>. This does not enable JavaScript parsing. If you only need callbacks, prefer adding them in your application's <code>echartsConfig</code>.</p>
+<p data-line="106"><code>sanitize</code> cannot clean DOM that ECharts generates during interactions and cannot replace this setting. See <a href="https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%A5%A0%20editorExtensions" target="_blank">editorExtensions</a> for the full API.</p>
+<h4 id="🛡 Mermaid and KaTeX security defaults" tabindex="-1" data-line="108"><a class="header-anchor" href="#🛡 Mermaid and KaTeX security defaults">🛡 Mermaid and KaTeX security defaults</a></h4>
+<p data-line="110">Mermaid renders with <code>securityLevel: 'strict'</code> by default, and document directives cannot override protected settings. KaTeX defaults to <code>trust: false</code>. Returning partial theme or formatting options preserves these defaults.</p>
+<p data-line="112">For fully trusted content, return <code>{ ...base, securityLevel: 'loose' }</code> from <code>mermaidConfig(base)</code> and independently return <code>{ ...base, trust: true }</code> or a trust predicate from <code>katexConfig(base)</code>. <code>sanitizeMermaid</code> remains an asynchronous SVG hook. Theme changes, sanitizer changes, and manual <code>rerender()</code> calls invalidate cached and pending results.</p>
+<h3 id="🎨 Styles" tabindex="-1" data-line="114"><a class="header-anchor" href="#🎨 Styles">🎨 Styles</a></h3>
+<h4 id="🌗 Dark-theme selectors" tabindex="-1" data-line="116"><a class="header-anchor" href="#🌗 Dark-theme selectors">🌗 Dark-theme selectors</a></h4>
+<p data-line="118">Migrate dark-mode selectors as follows:</p>
 
-        <details  data-line="103" class="md-editor-code" open="">
+        <details  data-line="120" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -144,18 +155,18 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <h2 id="🧙🏼 Upgrade from 5.x to 6.x" tabindex="-1" data-line="112"><a class="header-anchor" href="#🧙🏼 Upgrade from 5.x to 6.x">🧙🏼 Upgrade from 5.x to 6.x</a></h2>
-<h3 id="🐈 UMD" tabindex="-1" data-line="114"><a class="header-anchor" href="#🐈 UMD">🐈 UMD</a></h3>
-<p data-line="116">To keep pace with the evolution of the frontend ecosystem, some third-party dependencies have fully transitioned to ESM format starting from version 6.x. we will no longer provide UMD format support.</p>
-<p data-line="118">Here is the updated reference for global usage: <a href="https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%A4%93%20CDN" target="_blank">🤓 CDN</a></p>
-<h3 id="🔖 Props" tabindex="-1" data-line="120"><a class="header-anchor" href="#🔖 Props">🔖 Props</a></h3>
-<h4 id="🧷 insertLinkDirect" tabindex="-1" data-line="122"><a class="header-anchor" href="#🧷 insertLinkDirect">🧷 insertLinkDirect</a></h4>
-<p data-line="124">Removed, now the input box no longer pops up when clicking on the add link</p>
-<h4 id="🎱 mdHeadingId" tabindex="-1" data-line="126"><a class="header-anchor" href="#🎱 mdHeadingId">🎱 mdHeadingId</a></h4>
-<p data-line="128">Type changed</p>
-<p data-line="130">Now</p>
+      <h2 id="🧙🏼 Upgrade from 5.x to 6.x" tabindex="-1" data-line="129"><a class="header-anchor" href="#🧙🏼 Upgrade from 5.x to 6.x">🧙🏼 Upgrade from 5.x to 6.x</a></h2>
+<h3 id="🐈 UMD" tabindex="-1" data-line="131"><a class="header-anchor" href="#🐈 UMD">🐈 UMD</a></h3>
+<p data-line="133">To keep pace with the evolution of the frontend ecosystem, some third-party dependencies have fully transitioned to ESM format starting from version 6.x. we will no longer provide UMD format support.</p>
+<p data-line="135">Here is the updated reference for global usage: <a href="https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%A4%93%20CDN" target="_blank">🤓 CDN</a></p>
+<h3 id="🔖 Props" tabindex="-1" data-line="137"><a class="header-anchor" href="#🔖 Props">🔖 Props</a></h3>
+<h4 id="🧷 insertLinkDirect" tabindex="-1" data-line="139"><a class="header-anchor" href="#🧷 insertLinkDirect">🧷 insertLinkDirect</a></h4>
+<p data-line="141">Removed, now the input box no longer pops up when clicking on the add link</p>
+<h4 id="🎱 mdHeadingId" tabindex="-1" data-line="143"><a class="header-anchor" href="#🎱 mdHeadingId">🎱 mdHeadingId</a></h4>
+<p data-line="145">Type changed</p>
+<p data-line="147">Now</p>
 
-        <details  data-line="132" class="md-editor-code" open="">
+        <details  data-line="149" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -174,9 +185,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">}) =&gt; string;</span></span></span></code></pre>
 
         </details>
-      <p data-line="142">Past</p>
+      <p data-line="159">Past</p>
 
-        <details  data-line="144" class="md-editor-code" open="">
+        <details  data-line="161" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -189,10 +200,10 @@
           <pre><code class="language-ts" language="ts"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">type MdHeadingId = (text: string, level: number, index: number) =&gt; string;</span></span></span></code></pre>
 
         </details>
-      <h3 id="💴 Config" tabindex="-1" data-line="148"><a class="header-anchor" href="#💴 Config-1">💴 Config</a></h3>
-<p data-line="150">New:</p>
+      <h3 id="💴 Config" tabindex="-1" data-line="165"><a class="header-anchor" href="#💴 Config-1">💴 Config</a></h3>
+<p data-line="167">New:</p>
 
-        <details  data-line="152" class="md-editor-code" open="">
+        <details  data-line="169" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -220,7 +231,7 @@
 
         </details>
       
-        <details  data-line="170" class="md-editor-code">
+        <details  data-line="187" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -248,12 +259,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <div data-line="189" class="md-editor-admonition md-editor-admonition-note">
-<p data-line="191">Now you can accurately know which extension this is from extensions[i].type.</p>
+      <div data-line="206" class="md-editor-admonition md-editor-admonition-note">
+<p data-line="208">Now you can accurately know which extension this is from extensions[i].type.</p>
 </div>
-<p data-line="195">Past:</p>
+<p data-line="212">Past:</p>
 
-        <details  data-line="197" class="md-editor-code" open="">
+        <details  data-line="214" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -280,64 +291,64 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h2 id="🧙🏼 Upgrade from 4.x to 5.x" tabindex="-1" data-line="215"><a class="header-anchor" href="#🧙🏼 Upgrade from 4.x to 5.x">🧙🏼 Upgrade from 4.x to 5.x</a></h2>
-<div data-line="217" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="219">Version 18.0.0 or higher of <code>react</code> must be used now!!!</p>
+      <h2 id="🧙🏼 Upgrade from 4.x to 5.x" tabindex="-1" data-line="232"><a class="header-anchor" href="#🧙🏼 Upgrade from 4.x to 5.x">🧙🏼 Upgrade from 4.x to 5.x</a></h2>
+<div data-line="234" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="236">Version 18.0.0 or higher of <code>react</code> must be used now!!!</p>
 </div>
-<h3 id="🔖 Props" tabindex="-1" data-line="223"><a class="header-anchor" href="#🔖 Props-1">🔖 Props</a></h3>
-<table data-line="225">
-<thead data-line="225">
-<tr data-line="225">
+<h3 id="🔖 Props" tabindex="-1" data-line="240"><a class="header-anchor" href="#🔖 Props-1">🔖 Props</a></h3>
+<table data-line="242">
+<thead data-line="242">
+<tr data-line="242">
 <th>name</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="227">
-<tr data-line="227">
+<tbody data-line="244">
+<tr data-line="244">
 <td>editorId</td>
 <td>Marked as deprecated, but still usable; it is recommended to use id instead. Note: Only the <code>MdEditor</code> and <code>MdPreview</code> components have been adjusted; other components still use <code>editorId</code> to identify that this is the editor's ID, not their own.</td>
 </tr>
-<tr data-line="228">
+<tr data-line="245">
 <td>inputBoxWitdh</td>
 <td>Spelling error, corrected to: inputBoxWidth.</td>
 </tr>
-<tr data-line="229">
+<tr data-line="246">
 <td>noIconfont</td>
 <td>Removed, and now use the open-source icon library <a href="https://lucide.dev/icons/" target="_blank">lucide</a> as a replacement.</td>
 </tr>
-<tr data-line="230">
+<tr data-line="247">
 <td>customIcon</td>
 <td>Still supports custom icons, but some icon keywords have been updated. Please check <a href="https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%98%AC%20customIcon" target="_blank">CustomIcon</a>.</td>
 </tr>
 </tbody>
 </table>
-<h3 id="Events" tabindex="-1" data-line="232"><a class="header-anchor" href="#Events">Events</a></h3>
-<table data-line="234">
-<thead data-line="234">
-<tr data-line="234">
+<h3 id="Events" tabindex="-1" data-line="249"><a class="header-anchor" href="#Events">Events</a></h3>
+<table data-line="251">
+<thead data-line="251">
+<tr data-line="251">
 <th>name</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="236">
-<tr data-line="236">
+<tbody data-line="253">
+<tr data-line="253">
 <td>onInputBoxWitdhChange</td>
 <td>Spelling error, corrected to: onInputBoxWidthChange</td>
 </tr>
 </tbody>
 </table>
-<h3 id="🪤 Internal Components" tabindex="-1" data-line="238"><a class="header-anchor" href="#🪤 Internal Components">🪤 Internal Components</a></h3>
-<ol data-line="240">
-<li data-line="240">Remove the default XSS extension. Now export the extension XSSPlugin. Please add it yourself. <a href="https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%94%92%20Add%20XSS%20extension" target="_blank">Example</a>.</li>
-<li data-line="241">Remove the configuration related to iconfont. Specifically, this includes: <code>iconfontType</code>、<code>editorExtensions.iconfont</code>、<code>editorExtensions.iconfontClass</code>、<code>editorExtensionsAttrs.iconfont</code>、<code>editorExtensionsAttrs.iconfontClass</code>.</li>
+<h3 id="🪤 Internal Components" tabindex="-1" data-line="255"><a class="header-anchor" href="#🪤 Internal Components">🪤 Internal Components</a></h3>
+<ol data-line="257">
+<li data-line="257">Remove the default XSS extension. Now export the extension XSSPlugin. Please add it yourself. <a href="https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%94%92%20Add%20XSS%20extension" target="_blank">Example</a>.</li>
+<li data-line="258">Remove the configuration related to iconfont. Specifically, this includes: <code>iconfontType</code>、<code>editorExtensions.iconfont</code>、<code>editorExtensions.iconfontClass</code>、<code>editorExtensionsAttrs.iconfont</code>、<code>editorExtensionsAttrs.iconfontClass</code>.</li>
 </ol>
-<hr data-line="243">
-<h2 id="🧙🏼 Upgrade from 3.x to 4.x" tabindex="-1" data-line="245"><a class="header-anchor" href="#🧙🏼 Upgrade from 3.x to 4.x">🧙🏼 Upgrade from 3.x to 4.x</a></h2>
-<h3 id="🏄🏼 Usage" tabindex="-1" data-line="247"><a class="header-anchor" href="#🏄🏼 Usage">🏄🏼 Usage</a></h3>
-<p data-line="249">Starting from version 4.0, supports on-demand importing components and no longer exporting default editor.</p>
-<h4 id="🏄🏼‍♂️ CDN" tabindex="-1" data-line="251"><a class="header-anchor" href="#🏄🏼‍♂️ CDN">🏄🏼‍♂️ CDN</a></h4>
+<hr data-line="260">
+<h2 id="🧙🏼 Upgrade from 3.x to 4.x" tabindex="-1" data-line="262"><a class="header-anchor" href="#🧙🏼 Upgrade from 3.x to 4.x">🧙🏼 Upgrade from 3.x to 4.x</a></h2>
+<h3 id="🏄🏼 Usage" tabindex="-1" data-line="264"><a class="header-anchor" href="#🏄🏼 Usage">🏄🏼 Usage</a></h3>
+<p data-line="266">Starting from version 4.0, supports on-demand importing components and no longer exporting default editor.</p>
+<h4 id="🏄🏼‍♂️ CDN" tabindex="-1" data-line="268"><a class="header-anchor" href="#🏄🏼‍♂️ CDN">🏄🏼‍♂️ CDN</a></h4>
 
-        <details  data-line="253" class="md-editor-code" open="">
+        <details  data-line="270" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -359,9 +370,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">&lt;/script&gt;</span></span></span></code></pre>
 
         </details>
-      <h4 id="🏄🏼‍♀️ ES Module" tabindex="-1" data-line="266"><a class="header-anchor" href="#🏄🏼‍♀️ ES Module">🏄🏼‍♀️ ES Module</a></h4>
+      <h4 id="🏄🏼‍♀️ ES Module" tabindex="-1" data-line="283"><a class="header-anchor" href="#🏄🏼‍♀️ ES Module">🏄🏼‍♀️ ES Module</a></h4>
 
-        <details  data-line="268" class="md-editor-code" open="">
+        <details  data-line="285" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -380,25 +391,25 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span></span></code></pre>
 
         </details>
-      <h3 id="🔖 Props" tabindex="-1" data-line="278"><a class="header-anchor" href="#🔖 Props-2">🔖 Props</a></h3>
-<table data-line="280">
-<thead data-line="280">
-<tr data-line="280">
+      <h3 id="🔖 Props" tabindex="-1" data-line="295"><a class="header-anchor" href="#🔖 Props-2">🔖 Props</a></h3>
+<table data-line="297">
+<thead data-line="297">
+<tr data-line="297">
 <th>name</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="282">
-<tr data-line="282">
+<tbody data-line="299">
+<tr data-line="299">
 <td>previewOnly</td>
 <td>deleted, replace with <code>MdPreview</code></td>
 </tr>
 </tbody>
 </table>
-<h3 id="🪤 Internal Components" tabindex="-1" data-line="284"><a class="header-anchor" href="#🪤 Internal Components-1">🪤 Internal Components</a></h3>
-<p data-line="286">New component <code>MdPreview</code> and replacing the attribute <code>previewOnly</code>.</p>
+<h3 id="🪤 Internal Components" tabindex="-1" data-line="301"><a class="header-anchor" href="#🪤 Internal Components-1">🪤 Internal Components</a></h3>
+<p data-line="303">New component <code>MdPreview</code> and replacing the attribute <code>previewOnly</code>.</p>
 
-        <details  data-line="288" class="md-editor-code" open="">
+        <details  data-line="305" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -421,15 +432,15 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <hr data-line="302">
-<h2 id="🧙🏻‍♂️ Upgrade from 2.x to 3.x" tabindex="-1" data-line="304"><a class="header-anchor" href="#🧙🏻‍♂️ Upgrade from 2.x to 3.x">🧙🏻‍♂️ Upgrade from 2.x to 3.x</a></h2>
-<p data-line="306">This is the content that 3.x is incompatible with version 2.x only.</p>
-<h3 id="🤹🏼‍♂️ Grammar" tabindex="-1" data-line="308"><a class="header-anchor" href="#🤹🏼‍♂️ Grammar">🤹🏼‍♂️ Grammar</a></h3>
-<ul data-line="310">
-<li data-line="310">
-<p data-line="310">Strikethrough</p>
+      <hr data-line="319">
+<h2 id="🧙🏻‍♂️ Upgrade from 2.x to 3.x" tabindex="-1" data-line="321"><a class="header-anchor" href="#🧙🏻‍♂️ Upgrade from 2.x to 3.x">🧙🏻‍♂️ Upgrade from 2.x to 3.x</a></h2>
+<p data-line="323">This is the content that 3.x is incompatible with version 2.x only.</p>
+<h3 id="🤹🏼‍♂️ Grammar" tabindex="-1" data-line="325"><a class="header-anchor" href="#🤹🏼‍♂️ Grammar">🤹🏼‍♂️ Grammar</a></h3>
+<ul data-line="327">
+<li data-line="327">
+<p data-line="327">Strikethrough</p>
 
-        <details  data-line="312" class="md-editor-code" open="">
+        <details  data-line="329" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -445,28 +456,28 @@
         </details>
       </li>
 </ul>
-<h3 id="🔩 Props" tabindex="-1" data-line="317"><a class="header-anchor" href="#🔩 Props">🔩 Props</a></h3>
-<table data-line="319">
-<thead data-line="319">
-<tr data-line="319">
+<h3 id="🔩 Props" tabindex="-1" data-line="334"><a class="header-anchor" href="#🔩 Props">🔩 Props</a></h3>
+<table data-line="336">
+<thead data-line="336">
+<tr data-line="336">
 <th>name</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="321">
-<tr data-line="321">
+<tbody data-line="338">
+<tr data-line="338">
 <td>markedHeadingId</td>
 <td>rename to <code>mdHeadingId</code></td>
 </tr>
-<tr data-line="322">
+<tr data-line="339">
 <td>historyLength</td>
 <td>deleted</td>
 </tr>
 </tbody>
 </table>
-<h3 id="🤿 Config" tabindex="-1" data-line="324"><a class="header-anchor" href="#🤿 Config">🤿 Config</a></h3>
+<h3 id="🤿 Config" tabindex="-1" data-line="341"><a class="header-anchor" href="#🤿 Config">🤿 Config</a></h3>
 
-        <details  data-line="326" class="md-editor-code" open="">
+        <details  data-line="343" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -485,128 +496,128 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">})</span></span></span></code></pre>
 
         </details>
-      <h3 id="🎤 Shortcut Key" tabindex="-1" data-line="336"><a class="header-anchor" href="#🎤 Shortcut Key">🎤 Shortcut Key</a></h3>
-<table data-line="338">
-<thead data-line="338">
-<tr data-line="338">
+      <h3 id="🎤 Shortcut Key" tabindex="-1" data-line="353"><a class="header-anchor" href="#🎤 Shortcut Key">🎤 Shortcut Key</a></h3>
+<table data-line="355">
+<thead data-line="355">
+<tr data-line="355">
 <th>key</th>
 <th>function</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="340">
-<tr data-line="340">
+<tbody data-line="357">
+<tr data-line="357">
 <td>CTRL + Q</td>
 <td>quote</td>
 <td>deleted</td>
 </tr>
 </tbody>
 </table>
-<h3 id="🪤 Component" tabindex="-1" data-line="342"><a class="header-anchor" href="#🪤 Component">🪤 Component</a></h3>
-<h4 id="🐻 MdCatalog" tabindex="-1" data-line="344"><a class="header-anchor" href="#🐻 MdCatalog">🐻 MdCatalog</a></h4>
-<ul data-line="346">
-<li data-line="346"><strong>props</strong>
-<ul data-line="347">
-<li data-line="347"><strong>markedHeadingId</strong>: deleted, use <code>mdHeadingId</code> instead of it</li>
+<h3 id="🪤 Component" tabindex="-1" data-line="359"><a class="header-anchor" href="#🪤 Component">🪤 Component</a></h3>
+<h4 id="🐻 MdCatalog" tabindex="-1" data-line="361"><a class="header-anchor" href="#🐻 MdCatalog">🐻 MdCatalog</a></h4>
+<ul data-line="363">
+<li data-line="363"><strong>props</strong>
+<ul data-line="364">
+<li data-line="364"><strong>markedHeadingId</strong>: deleted, use <code>mdHeadingId</code> instead of it</li>
 </ul>
 </li>
 </ul>
-<hr data-line="349">
-<h2 id="Upgrade from 1.x to 2.x" tabindex="-1" data-line="351"><a class="header-anchor" href="#Upgrade from 1.x to 2.x">Upgrade from 1.x to 2.x</a></h2>
-<p data-line="353">This is the content that 2.x is incompatible with version 1.x only.</p>
-<h3 id="Props" tabindex="-1" data-line="355"><a class="header-anchor" href="#Props">Props</a></h3>
-<table data-line="357">
-<thead data-line="357">
-<tr data-line="357">
+<hr data-line="366">
+<h2 id="Upgrade from 1.x to 2.x" tabindex="-1" data-line="368"><a class="header-anchor" href="#Upgrade from 1.x to 2.x">Upgrade from 1.x to 2.x</a></h2>
+<p data-line="370">This is the content that 2.x is incompatible with version 1.x only.</p>
+<h3 id="Props" tabindex="-1" data-line="372"><a class="header-anchor" href="#Props">Props</a></h3>
+<table data-line="374">
+<thead data-line="374">
+<tr data-line="374">
 <th>name</th>
 <th>description</th>
 </tr>
 </thead>
-<tbody data-line="359">
-<tr data-line="359">
+<tbody data-line="376">
+<tr data-line="376">
 <td>editorClass</td>
 <td>rename to <code>className</code></td>
 </tr>
-<tr data-line="360">
+<tr data-line="377">
 <td>hljs</td>
 <td>removed, use <code>MdEditor.config</code> to config</td>
 </tr>
-<tr data-line="361">
+<tr data-line="378">
 <td>highlightJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="362">
+<tr data-line="379">
 <td>highlightCss</td>
 <td>the same</td>
 </tr>
-<tr data-line="363">
+<tr data-line="380">
 <td>languageUserDefined</td>
 <td>the same</td>
 </tr>
-<tr data-line="364">
+<tr data-line="381">
 <td>prettier</td>
 <td>rename to <code>noPrettier</code>, default <code>false</code></td>
 </tr>
-<tr data-line="365">
+<tr data-line="382">
 <td>prettierCDN</td>
 <td>removed, use <code>MdEditor.config</code> to config</td>
 </tr>
-<tr data-line="366">
+<tr data-line="383">
 <td>prettierMDCDN</td>
 <td>the same</td>
 </tr>
-<tr data-line="367">
+<tr data-line="384">
 <td>cropperCss</td>
 <td>the same</td>
 </tr>
-<tr data-line="368">
+<tr data-line="385">
 <td>cropperJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="369">
+<tr data-line="386">
 <td>iconfontJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="370">
+<tr data-line="387">
 <td>screenfull</td>
 <td>the same</td>
 </tr>
-<tr data-line="371">
+<tr data-line="388">
 <td>screenfullJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="372">
+<tr data-line="389">
 <td>mermaid</td>
 <td>the same</td>
 </tr>
-<tr data-line="373">
+<tr data-line="390">
 <td>mermaidJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="374">
+<tr data-line="391">
 <td>katex</td>
 <td>the same</td>
 </tr>
-<tr data-line="375">
+<tr data-line="392">
 <td>katexJs</td>
 <td>the same</td>
 </tr>
-<tr data-line="376">
+<tr data-line="393">
 <td>katexCss</td>
 <td>the same</td>
 </tr>
-<tr data-line="377">
+<tr data-line="394">
 <td>extensions</td>
 <td>the same</td>
 </tr>
 </tbody>
 </table>
-<h3 id="Component" tabindex="-1" data-line="379"><a class="header-anchor" href="#Component">Component</a></h3>
-<ul data-line="381">
-<li data-line="381">
-<p data-line="381">Catalog</p>
-<p data-line="383"><code>Editor.Catalog</code> is renamed to <code>Editor.MdCatalog</code>.</p>
-<p data-line="385">For more usage, refer to branch <a href="https://github.com/imzbf/md-editor-rt/tree/docs" target="_blank">docs</a>.</p>
+<h3 id="Component" tabindex="-1" data-line="396"><a class="header-anchor" href="#Component">Component</a></h3>
+<ul data-line="398">
+<li data-line="398">
+<p data-line="398">Catalog</p>
+<p data-line="400"><code>Editor.Catalog</code> is renamed to <code>Editor.MdCatalog</code>.</p>
+<p data-line="402">For more usage, refer to branch <a href="https://github.com/imzbf/md-editor-rt/tree/docs" target="_blank">docs</a>.</p>
 </li>
 </ul>
-</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/en-US/contrast","query":{},"buildId":"DM0ut1fEdHe72eUHOfR2q","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>
+</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/en-US/contrast","query":{},"buildId":"pWhk_QV4BuV-uKxCNtpCd","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>
