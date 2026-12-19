@@ -1,5 +1,40 @@
 <!-- next-release -->
 
+## 7.2.0 (2026-12-19)
+
+### Fixed Bugs
+
+- make iframe embeds opt-in for XSSPlugin ([commit dc6371a](https://github.com/imzbf/md-editor-rt/commit/dc6371afb504163ec1583c641e2bdea06a02cda4))
+  - The built-in allowlist permitted unsandboxed frames from arbitrary
+  - origins. Remove the iframe entry and allow `md.use(XSSPlugin)`
+  - without an options object.
+  - **BREAKING CHANGE: With `html: true`, the default XSSPlugin configuration**
+  - now displays raw `<iframe>` tags as text. The default `html: false`
+  - setting and custom `xss` callbacks are unaffected.
+  - When upgrading from 7.1.2, replace embeds with Markdown links or list
+  - all required attributes in `extendedWhiteList.iframe`. Existing entries
+  - no longer inherit attributes such as `src`, `width`, and `height`.
+  - To keep embeds, the host application must restrict `src` to trusted
+  - origins, enforce a restrictive `sandbox`, and limit the permissions
+  - granted by `allow`.
+
+- harden ECharts rendering and extension loading ([commit 902e437](https://github.com/imzbf/md-editor-rt/commit/902e437e8259cccc8697d6393ce7528e309d49b6))
+  - Validate DataView button colors and reject regex conditions in dataset filters.
+  - Prefer configured Prettier and Cropper instances and only remove resources
+  - managed by the editor. Split admonition types and titles on whitespace.
+  - Refs GHSA-vhm6-ppgr-wg8f
+
+### Others
+
+- docs(props): align JSDoc defaults and examples with editor behavior ([commit 58ef50e](https://github.com/imzbf/md-editor-rt/commit/58ef50e0ed67cd5ead01ffd9b51986a57a49e531))
+  - Document how id takes precedence over the deprecated editorId and
+  - when the editor generates an ID. Clarify that Prettier is enabled
+  - by default and show a percentage example for inputBoxWidth.
+
+**Full Changelog**: [v7.1.2...v7.2.0](https://github.com/imzbf/md-editor-rt/compare/v7.1.2...v7.2.0)
+
+---
+
 ## 7.1.2 (2026-11-27)
 
 ### Fixed Bugs
