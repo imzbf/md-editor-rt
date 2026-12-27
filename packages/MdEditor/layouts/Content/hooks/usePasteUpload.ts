@@ -6,6 +6,7 @@ import { ContentProps } from '../props';
 import { EditorContext } from '~/context';
 import { ERROR_CATCHER, UPLOAD_IMAGE } from '~/static/event-name';
 import bus from '~/utils/event-bus';
+import { handleImagePaste } from '~/utils/pasted-images';
 import { emitReplace } from '~/utils/replace';
 
 /**
@@ -16,39 +17,6 @@ const usePasteUpload = (
   codeMirrorUt: RefObject<CodeMirrorUt | null>
 ) => {
   const { editorId } = useContext(EditorContext);
-
-  const imgInsert = useCallback(
-    (tv: string | Promise<string>) => {
-      if (tv instanceof Promise) {
-        tv.then((targetValue) => {
-          emitReplace(editorId, {
-            direct: 'universal',
-            params: {
-              generate() {
-                return {
-                  targetValue
-                };
-              }
-            }
-          });
-        }).catch((err) => {
-          console.error(err);
-        });
-      } else {
-        emitReplace(editorId, {
-          direct: 'universal',
-          params: {
-            generate() {
-              return {
-                targetValue: tv
-              };
-            }
-          }
-        });
-      }
-    },
-    [editorId]
-  );
 
   // 粘贴板上传
   const pasteHandler = useCallback(
@@ -74,48 +42,11 @@ const usePasteUpload = (
       }
       const targetValue = e.clipboardData.getData('text/plain');
 
-      const to = codeMirrorUt.current?.view.state.selection.main.to || 0;
-      const from = codeMirrorUt.current?.view.state.doc.lineAt(to).from || 0;
-      // 当前光标到当前行开头的字符串
-      const lineStart = codeMirrorUt.current?.view.state.doc.sliceString(from, to) || '';
-
-      // 图片语法在当前行开头
-      const templateStart = /!\[.*\]\(\s*$/.test(lineStart);
-      // 图片语法在粘贴的内容中
-      const templateIn = /!\[.*\]\((.*)\s?.*\)/.test(targetValue);
-
-      if (templateStart) {
-        const tv = props.transformImgUrl(targetValue);
-        imgInsert(tv);
-
-        e.preventDefault();
-        return;
-      } else if (templateIn) {
-        const matchArr = targetValue.match(
-          /(?<=!\[.*\]\()([^)\s]+)(?=\s?["']?.*["']?\))/g
-        );
-
-        if (matchArr) {
-          Promise.all(
-            matchArr.map((img: string) => {
-              return Promise.resolve(props.transformImgUrl(img));
-            })
-          )
-            .then((newUrls: string[]) => {
-              imgInsert(
-                newUrls.reduce((prev, curr, index) => {
-                  return prev.replace(matchArr[index], curr);
-                }, targetValue)
-              );
-            })
-            .catch((err) => {
-              console.error(err);
-            });
-        } else {
-          imgInsert(targetValue);
-        }
-
-        e.preventDefault();
+      const editor = codeMirrorUt.current;
+      if (
+        editor &&
+        handleImagePaste(e, editor, editorId, targetValue, props.transformImgUrl)
+      ) {
         return;
       }
 
@@ -146,7 +77,7 @@ const usePasteUpload = (
         });
       }
     },
-    [codeMirrorUt, editorId, imgInsert, props]
+    [codeMirrorUt, editorId, props]
   );
 
   return pasteHandler;
