@@ -1,39 +1,31 @@
-import mediumZoom from 'medium-zoom';
-import { useContext, useEffect } from 'react';
-import { EditorContext } from '~/context';
-
+import { useContext, useEffect, useRef } from 'react';
 import { ContentPreviewProps } from '../props';
+import { EditorContext } from '~/context';
+import { createImageZoom } from '~/utils/image-zoom';
 
 /**
  * 放大图片
  *
  * @param props 基础属性
  * @param html 编译后的html
+ * @param key 预览节点的 key，变化时节点会重建
  */
-const useZoom = (props: ContentPreviewProps, html: string) => {
+const useZoom = (props: ContentPreviewProps, html: string, key: string) => {
   const { editorId, setting } = useContext(EditorContext);
+  const syncZoom = useRef(createImageZoom()).current;
 
+  // DOM 更新后按实际节点同步；单独处理卸载，避免每次渲染都关闭仍有效的图片。
   useEffect(() => {
-    if (props.noImgZoomIn) {
-      return;
-    }
+    const preview = document.getElementById(`${editorId}-preview`);
+    const imgs =
+      !props.noImgZoomIn && setting.preview
+        ? Array.from(preview?.querySelectorAll<HTMLElement>('img:not(.not-zoom)') || [])
+        : [];
 
-    const zoomHander = () => {
-      const imgs = document.querySelectorAll(
-        `#${editorId}-preview img:not(.not-zoom):not(.medium-zoom-image)`
-      );
+    syncZoom(imgs);
+  }, [editorId, html, key, props.noImgZoomIn, setting.preview, syncZoom]);
 
-      const zoom = mediumZoom(imgs, {
-        background: '#00000073'
-      });
-
-      return () => {
-        zoom.detach();
-      };
-    };
-
-    return zoomHander();
-  }, [editorId, html, props.noImgZoomIn, setting]);
+  useEffect(() => () => syncZoom([]), [syncZoom]);
 };
 
 export default useZoom;

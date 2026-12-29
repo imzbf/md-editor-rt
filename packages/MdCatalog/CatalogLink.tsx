@@ -1,13 +1,14 @@
 import { memo, MouseEvent, useContext, useEffect, useRef } from 'react';
+import { CatalogContext } from './context';
+import { getHeadingElement } from './heading';
+import { TocItem } from './index';
 import { prefix } from '~/config';
 import { MdHeadingId } from '~/type';
 import { classnames } from '~/utils';
 import { getComputedStyleNum } from '~/utils/scroll-auto';
 
-import { CatalogContext } from './context';
-import { TocItem } from './index';
-
 export interface CatalogLinkProps {
+  editorId: string;
   tocItem: TocItem;
   mdHeadingId: MdHeadingId;
   onActive: (tocItem: TocItem, ele: HTMLDivElement) => void;
@@ -16,6 +17,7 @@ export interface CatalogLinkProps {
 }
 
 const CatalogLink = ({
+  editorId,
   tocItem,
   mdHeadingId,
   onActive,
@@ -47,14 +49,13 @@ const CatalogLink = ({
           return;
         }
 
-        const id = mdHeadingId({
-          text: tocItem.text,
-          level: tocItem.level,
-          index: tocItem.index,
-          currentToken: tocItem.currentToken,
-          nextToken: tocItem.nextToken
-        });
-        const targetHeadEle = rootNodeRef?.current!.getElementById(id);
+        const targetHeadEle = getHeadingElement(
+          rootNodeRef?.current,
+          editorId,
+          tocItem,
+          tocItem.index,
+          mdHeadingId
+        );
         const scrollContainer = scrollElementRef?.current;
 
         if (targetHeadEle && scrollContainer) {
@@ -72,7 +73,8 @@ const CatalogLink = ({
 
           const pel = targetHeadEle.previousElementSibling;
           let currMarginTop = 0;
-          if (!pel) {
+          // 首个预览标题保留外边距；嵌套标题的外边距已包含在滚动位置中。
+          if (!pel && targetHeadEle.parentElement?.id === `${editorId}-preview`) {
             currMarginTop = getComputedStyleNum(targetHeadEle, 'margin-block-start');
           }
 
@@ -89,7 +91,8 @@ const CatalogLink = ({
           {tocItem.children.map((item) => (
             <CatalogLink
               mdHeadingId={mdHeadingId}
-              key={`${tocItem.text}-link-${item.level}-${item.text}`}
+              editorId={editorId}
+              key={`${tocItem.text}-link-${item.index}-${item.level}-${item.text}`}
               tocItem={item}
               onActive={onActive}
               onClick={onClick}

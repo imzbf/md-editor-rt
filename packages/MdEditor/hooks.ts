@@ -6,6 +6,7 @@ import {
   useEffect,
   useId,
   useImperativeHandle,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState
@@ -22,9 +23,8 @@ import {
   PREVIEW_CHANGED,
   HTML_PREVIEW_CHANGED,
   CATALOG_VISIBLE_CHANGED,
-  BUILD_FINISHED,
+  GET_SAVE_RENDERER,
   ERROR_CATCHER,
-  UPLOAD_IMAGE,
   RERENDER,
   EVENT_LISTENER,
   PREVIEW_ONLY_CHANGED
@@ -38,13 +38,16 @@ import {
   ExposeParam,
   UpdateSetting,
   FocusOption,
-  UploadImgCallBack,
   MdPreviewProps,
   StaticTextDefaultValue
 } from './type';
 import { appendHandler } from './utils/dom';
 import bus from './utils/event-bus';
 import { emitReplace } from './utils/replace';
+
+// 客户端在组件提交时注册保存监听，服务端无需订阅。
+const useClientLayoutEffect =
+  typeof document === 'undefined' ? useEffect : useLayoutEffect;
 
 /**
  * 键盘监听
@@ -56,60 +59,30 @@ export const useOnSave = (props: EditorProps, staticProps: StaticProps) => {
   const { value, modelValue, onSave } = props;
   const { editorId } = staticProps;
 
-  const [state, setState] = useState({
-    // 是否已编译成html
-    buildFinished: false,
-    // 存储当前最新的html
-    html: ''
-  });
-
-  useEffect(() => {
-    const buildFinishedCb = (html: string) => {
-      setState(() => {
-        return {
-          buildFinished: true,
-          html
-        };
-      });
-    };
-
-    bus.on(editorId, {
-      name: BUILD_FINISHED,
-      callback: buildFinishedCb
-    });
-
-    // 编辑器卸载时移除相应的监听事件
-    return () => {
-      bus.remove(editorId, BUILD_FINISHED, buildFinishedCb);
-    };
-  }, [editorId]);
-
-  useEffect(() => {
+  useClientLayoutEffect(() => {
     const callback = () => {
-      if (onSave) {
-        const htmlPromise = new Promise<string>((rev) => {
-          if (state.buildFinished) {
-            rev(state.html);
-          } else {
-            // 构建完成出发方法
-            const buildFinishedCallback = (html: string) => {
-              rev(html);
+      if (!onSave) return;
 
-              bus.remove(editorId, BUILD_FINISHED, buildFinishedCallback);
-            };
-
-            bus.on(editorId, {
-              name: BUILD_FINISHED,
-              callback: buildFinishedCallback
-            });
-          }
+      // 与 Editor 的 value 默认值保持一致，显式传入的空字符串也是有效快照。
+      // 不等待防抖后的预览事件，否则连续保存可能拿到后一份 Markdown 的 HTML。
+      const markdown = value ?? modelValue ?? '';
+      const htmlPromise = new Promise<string>((resolve, reject) => {
+        const request: { render?: (source: string) => string } = {};
+        bus.emit(editorId, GET_SAVE_RENDERER, (render: (source: string) => string) => {
+          request.render = render;
         });
 
-        onSave(value || modelValue || '', htmlPromise);
-      }
+        if (!request.render) {
+          reject(new Error('Save renderer is unavailable.'));
+          return;
+        }
+
+        resolve(request.render(markdown));
+      });
+
+      onSave(markdown, htmlPromise);
     };
 
-    // 注册保存事件
     bus.on(editorId, {
       name: ON_SAVE,
       callback
@@ -118,17 +91,7 @@ export const useOnSave = (props: EditorProps, staticProps: StaticProps) => {
     return () => {
       bus.remove(editorId, ON_SAVE, callback);
     };
-  }, [editorId, modelValue, onSave, state.buildFinished, state.html, value]);
-
-  useEffect(() => {
-    // 编辑后添加未编译完成标识
-    setState((_state) => {
-      return {
-        ..._state,
-        buildFinished: false
-      };
-    });
-  }, [value, modelValue]);
+  }, [editorId, modelValue, onSave, value]);
 };
 
 /**
@@ -211,44 +174,6 @@ export const useErrorCatcher = (editorId: string, onError: (err: InnerError) => 
       bus.remove(editorId, ERROR_CATCHER, onError);
     };
   }, [editorId, onError]);
-};
-
-/**
- * 上传图片事件
- * @param props
- * @param staticProps
- */
-export const useUploadImg = (props: EditorProps, staticProps: StaticProps) => {
-  const { editorId } = staticProps;
-  const { onUploadImg } = props;
-
-  useEffect(() => {
-    const uploadImageCallBack = (files: Array<File>, cb: () => void) => {
-      const insertHanlder: UploadImgCallBack = (urls) => {
-        emitReplace(editorId, {
-          direct: 'image',
-          params: {
-            desc: '',
-            urls
-          }
-        });
-
-        cb?.();
-      };
-
-      onUploadImg?.(files, insertHanlder);
-    };
-
-    // 监听上传图片
-    bus.on(editorId, {
-      name: UPLOAD_IMAGE,
-      callback: uploadImageCallBack
-    });
-
-    return () => {
-      bus.remove(editorId, UPLOAD_IMAGE, uploadImageCallBack);
-    };
-  }, [editorId, onUploadImg]);
 };
 
 /**

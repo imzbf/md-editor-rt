@@ -1,12 +1,12 @@
 import { memo, useContext, useMemo } from 'react';
+import { useCopyCode, useMarkdownIt, useZoom, useTaskState, useRemount } from './hooks';
+import { ContentPreviewProps } from './props';
+import UpdateOnDemand from './UpdateOnDemand';
 import { prefix } from '~/config';
 import { EditorContext } from '~/context';
 
 import { SettingType } from '~/type';
 import { classnames } from '~/utils';
-import { useCopyCode, useMarkdownIt, useZoom, useTaskState, useRemount } from './hooks';
-import { ContentPreviewProps } from './props';
-import UpdateOnDemand from './UpdateOnDemand';
 
 const ContentPreview = (props: ContentPreviewProps) => {
   const {
@@ -17,13 +17,13 @@ const ContentPreview = (props: ContentPreviewProps) => {
   const { editorId, previewTheme, showCodeRowNumber } = useContext(EditorContext);
 
   // markdown => html
-  const { html, key } = useMarkdownIt(props, !!previewOnly);
+  const { html, key, renderedSource } = useMarkdownIt(props, !!previewOnly);
   // 复制代码
   useCopyCode(props, html, key);
   // 图片点击放大
-  useZoom(props, html);
+  useZoom(props, html, key);
   // 任务状态
-  useTaskState(props, html);
+  useTaskState(props, html, renderedSource);
   // 标准的重新渲染事件，能够正确获取到html
   useRemount(props, html, key);
 

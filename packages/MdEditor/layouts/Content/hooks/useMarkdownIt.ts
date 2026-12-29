@@ -3,7 +3,15 @@ import mdit from 'markdown-it';
 import ImageFiguresPlugin from 'markdown-it-image-figures';
 import SubPlugin from 'markdown-it-sub';
 import SupPlugin from 'markdown-it-sup';
-import { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  useCallback,
+  useContext,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState
+} from 'react';
 
 import useEcharts from './useEcharts';
 import useHighlight from './useHighlight';
@@ -21,7 +29,7 @@ import { ContentPreviewProps } from '../props';
 import { globalConfig, prefix } from '~/config';
 import { EditorContext } from '~/context';
 import {
-  BUILD_FINISHED,
+  GET_SAVE_RENDERER,
   CATALOG_CHANGED,
   PUSH_CATALOG,
   RERENDER
@@ -31,6 +39,10 @@ import { generateCodeBlock, prepareCustomCodeHighlight } from '~/utils';
 import { zoomMermaid, copyMermaid } from '~/utils/dom';
 import bus from '~/utils/event-bus';
 import { parseCodeBlockInfo } from '~/utils/md-it';
+
+// 组件提交后即可处理保存，服务端无需订阅或执行保存事件。
+const useClientLayoutEffect =
+  typeof document === 'undefined' ? useEffect : useLayoutEffect;
 
 const initLineNumber = (md: mdit) => {
   md.core.ruler.push('init-line-number', (state) => {
@@ -74,17 +86,17 @@ const useMarkdownIt = (props: ContentPreviewProps, previewOnly: boolean) => {
   const headsRef = useRef<HeadList[]>([]);
 
   const themeRef = useRef<Themes>(theme);
-  useEffect(() => {
+  useClientLayoutEffect(() => {
     themeRef.current = theme;
   }, [theme]);
 
   const usedLanguageTextRef = useRef(usedLanguageText);
-  useEffect(() => {
+  useClientLayoutEffect(() => {
     usedLanguageTextRef.current = usedLanguageText;
   }, [usedLanguageText]);
 
   const customIconRef = useRef(customIcon);
-  useEffect(() => {
+  useClientLayoutEffect(() => {
     customIconRef.current = customIcon;
   }, [customIcon]);
 
@@ -253,15 +265,42 @@ const useMarkdownIt = (props: ContentPreviewProps, previewOnly: boolean) => {
   // 文章节点的key
   const [key, setKey] = useState(`_article-key_${randomId()}`);
 
-  const [html, setHtml] = useState(() => {
-    // 严格模式下 useState 也会执行两次
-    headsRef.current = [];
-    return sanitize(
-      md.render(modelValue, {
-        srcLines: modelValue.split('\n')
-      })
-    );
-  });
+  const renderMarkdown = useCallback(
+    (source: string) => {
+      // 严格模式下 useState 也会执行两次，每次编译都要重新生成标题。
+      headsRef.current = [];
+      return sanitize(md.render(source, { srcLines: source.split('\n') }));
+    },
+    [md, sanitize]
+  );
+
+  const [{ html, renderedSource }, setPreview] = useState(() => ({
+    html: renderMarkdown(modelValue),
+    renderedSource: modelValue
+  }));
+
+  // 保存独立编译快照，不修改当前展示的 HTML 或目录。
+  const renderForSave = useCallback(
+    (source: string) => {
+      const previewHeads = headsRef.current;
+      try {
+        return renderMarkdown(source);
+      } finally {
+        headsRef.current = previewHeads;
+      }
+    },
+    [renderMarkdown]
+  );
+
+  useClientLayoutEffect(() => {
+    const callback = (receive: (render: typeof renderForSave) => void) => {
+      receive(renderForSave);
+    };
+    bus.on(editorId, { name: GET_SAVE_RENDERER, callback });
+    return () => {
+      bus.remove(editorId, GET_SAVE_RENDERER, callback);
+    };
+  }, [editorId, renderForSave]);
 
   const needReRender = useMemo(() => {
     return (noHighlight || hljsInited) && (noKatex || katexInited);
@@ -275,15 +314,8 @@ const useMarkdownIt = (props: ContentPreviewProps, previewOnly: boolean) => {
   const ignoreFirstRender = useRef(true);
 
   const markHtml = useCallback(() => {
-    // 清理历史标题
-    headsRef.current = [];
-    const html_ = sanitize(
-      md.render(modelValue, {
-        srcLines: modelValue.split('\n')
-      })
-    );
-    setHtml(html_);
-  }, [md, modelValue, sanitize]);
+    setPreview({ html: renderMarkdown(modelValue), renderedSource: modelValue });
+  }, [modelValue, renderMarkdown]);
 
   // mermaid相关操作统一处理
   const handleMermaidActions = useCallback(() => {
@@ -306,8 +338,6 @@ const useMarkdownIt = (props: ContentPreviewProps, previewOnly: boolean) => {
   }, [editorExtensions.mermaid?.enableZoom, editorId, rootRef]);
 
   useEffect(() => {
-    // 触发异步的保存事件（html总是会比text后更新）
-    bus.emit(editorId, BUILD_FINISHED, html);
     onHtmlChanged?.(html);
     // 传递标题
     onGetCatalog?.(headsRef.current);
@@ -411,7 +441,7 @@ const useMarkdownIt = (props: ContentPreviewProps, previewOnly: boolean) => {
     };
   }, [editorId, invalidateMermaid, markHtml]);
 
-  return { html, key };
+  return { html, key, renderedSource };
 };
 
 export default useMarkdownIt;

@@ -11,6 +11,7 @@ import {
 } from 'react';
 import CatalogLink from './CatalogLink';
 import { CatalogContext, CatalogContextValue } from './context';
+import { getHeadingElement } from './heading';
 import { defaultProps, prefix } from '~/config';
 import {
   CATALOG_CHANGED,
@@ -128,11 +129,8 @@ const MdCatalog = (props: CatalogProps) => {
         return;
       }
 
-      const { text, level, line } = listItem;
       const item = {
-        level,
-        text,
-        line,
+        ...listItem,
         index: index + 1,
         active: activeItem === listItem
       };
@@ -219,14 +217,12 @@ const MdCatalog = (props: CatalogProps) => {
           let relativeTop = 0;
 
           if (syncWith === 'preview') {
-            const linkEle = rootNodeRef.current?.getElementById(
-              mdHeadingId({
-                text: link.text,
-                level: link.level,
-                index: index + 1,
-                currentToken: link.currentToken,
-                nextToken: link.nextToken
-              })
+            const linkEle = getHeadingElement(
+              rootNodeRef.current,
+              editorId,
+              link,
+              index + 1,
+              mdHeadingId
             );
 
             if (linkEle instanceof HTMLElement) {
@@ -235,6 +231,8 @@ const MdCatalog = (props: CatalogProps) => {
             }
           } else {
             if (editorView) {
+              // 文本已删减但目录还没有更新，旧行号不能用于查询当前文档。
+              if (link.line >= editorView.state.doc.lines) return activeData;
               const top = editorView.lineBlockAt(
                 editorView.state.doc.line(link.line + 1).from
               ).top;
@@ -370,8 +368,9 @@ const MdCatalog = (props: CatalogProps) => {
                 return (
                   <CatalogLink
                     mdHeadingId={mdHeadingId}
+                    editorId={editorId}
                     tocItem={item}
-                    key={`link-${item.level}-${item.text}`}
+                    key={`link-${item.index}-${item.level}-${item.text}`}
                     onActive={onActive}
                     onClick={props.onClick}
                     scrollElementOffsetTop={props.scrollElementOffsetTop}

@@ -1,5 +1,11 @@
 import { CompletionSource } from '@codemirror/autocomplete';
-import { HeadList, MdHeadingId, PreviewRendererComponent, SettingType } from '~/type';
+import {
+  HeadList,
+  MdHeadingId,
+  PreviewRendererComponent,
+  SettingType,
+  UploadImgEvent
+} from '~/type';
 
 export interface ContentPreviewProps {
   modelValue: string;
@@ -30,6 +36,7 @@ export type ContentProps = Readonly<
     autoFocus?: boolean;
     readOnly?: boolean;
     maxLength?: number;
+    onUploadImg?: UploadImgEvent;
     autoDetectCode?: boolean;
     /**
      * 输入框失去焦点时触发事件

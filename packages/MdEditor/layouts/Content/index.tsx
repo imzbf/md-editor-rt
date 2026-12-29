@@ -11,15 +11,15 @@ import {
   MouseEvent,
   useMemo
 } from 'react';
+import ContentPreview from './ContentPreview';
+import { useAutoScroll, useCodeMirror, useFollowCatalog, useResize } from './hooks';
+import { ContentProps } from './props';
+import { ContentExposeParam } from './type';
 import CustomScrollbar from '~/components/CustomScrollbar';
 import { prefix } from '~/config';
 import { EditorContext } from '~/context';
 import { FocusOption } from '~/type';
 import MdCatalog, { TocItem } from '~~/MdCatalog';
-import ContentPreview from './ContentPreview';
-import { useAutoScroll, useCodeMirror, useFollowCatalog, useResize } from './hooks';
-import { ContentProps } from './props';
-import { ContentExposeParam } from './type';
 
 const smoothScroll = createSmoothScroll();
 const PREVIEW_SCROLLBAR_STYLE = { flex: 1 };
@@ -74,7 +74,7 @@ const Content = forwardRef((props: ContentProps, ref: ForwardedRef<unknown>) => 
         e.preventDefault();
         const view = codeMirrorUt.current?.view;
 
-        if (view) {
+        if (view && toc.line < view.state.doc.lines) {
           const line = view.state.doc.line(toc.line + 1);
 
           const top = view.lineBlockAt(line.from)?.top;

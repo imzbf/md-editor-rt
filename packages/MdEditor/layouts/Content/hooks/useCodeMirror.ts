@@ -10,28 +10,35 @@ import { markdown } from '@codemirror/lang-markdown';
 import { languages } from '@codemirror/language-data';
 import { Compartment, Extension } from '@codemirror/state';
 import { EditorView, keymap, drawSelection } from '@codemirror/view';
-import { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  useCallback,
+  useContext,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState
+} from 'react';
 
 import CodeMirrorUt from '../codemirror';
-
 import usePasteUpload from './usePasteUpload';
+import { useToolbarEffect } from './useToolbarEffect';
 import { createAutocompletion } from '../codemirror/autocompletion';
 import { createCommands } from '../codemirror/commands';
 import { createFloatingToolbar } from '../codemirror/floatingToolbar';
+import { createEditorInput, resetInputHistory } from '../codemirror/input';
+import { createTaskTracker } from '../codemirror/task';
 import { TextShortenerOptions, createTextShortener } from '../codemirror/textShortener';
 import { oneLight } from '../codemirror/themeLight';
 import { oneDark } from '../codemirror/themeOneDark';
 import { ContentProps } from '../props';
-import { useToolbarEffect } from './useToolbarEffect';
 import { globalConfig } from '~/config';
 import { EditorContext } from '~/context';
 import {
   CTRL_SHIFT_Z,
   CTRL_Z,
-  ERROR_CATCHER,
   REPLACE,
   EVENT_LISTENER,
-  TASK_STATE_CHANGED,
   SEND_EDITOR_VIEW,
   GET_EDITOR_VIEW
 } from '~/static/event-name';
@@ -43,6 +50,9 @@ import type { ReplacePayload } from '~/utils/replace';
 // import useAttach from './useAttach';
 // 禁用掉>=6.28.0的实验性功能
 (EditorView as any).EDIT_CONTEXT = false;
+
+const useClientLayoutEffect =
+  typeof document === 'undefined' ? useEffect : useLayoutEffect;
 
 const getSourceExtension = (item: CodeMirrorExtension) => {
   return item.extension instanceof Function
@@ -67,6 +77,12 @@ const useCodeMirror = (props: ContentProps) => {
 
   const inputWrapperRef = useRef<HTMLDivElement>(null);
   const codeMirrorUt = useRef<CodeMirrorUt>(null);
+  // 限制与内容可能在同一次渲染更新，事件监听始终使用新的配置。
+  const inputProps = useRef(props);
+  useClientLayoutEffect(() => {
+    inputProps.current = props;
+  }, [props]);
+  const getMaxLength = useCallback(() => inputProps.current.maxLength, []);
   // 第一次延迟设置codemirror属性
   const noSet = useRef(true);
 
@@ -74,7 +90,6 @@ const useCodeMirror = (props: ContentProps) => {
     return {
       theme: new Compartment(),
       autocompletion: new Compartment(),
-      update: new Compartment(),
       domEvent: new Compartment(),
       history: new Compartment(),
       floatingToolbar: new Compartment()
@@ -103,15 +118,6 @@ const useCodeMirror = (props: ContentProps) => {
       input: (e) => {
         if (props.onInput) {
           props.onInput(e);
-        }
-
-        const { data } = e as any;
-        if (props.maxLength && props.modelValue.length + data.length > props.maxLength) {
-          bus.emit(editorId, ERROR_CATCHER, {
-            name: 'overlength',
-            message: 'The input text is too long',
-            data
-          });
         }
       }
     };
@@ -142,7 +148,7 @@ const useCodeMirror = (props: ContentProps) => {
     }
 
     return nextDomEventHandlers;
-  }, [domEventHandlersUserDefined, editorId, pasteHandler, props]);
+  }, [domEventHandlersUserDefined, pasteHandler, props]);
 
   const listeners = useRef(new Set<() => void>());
   const contextValueRef = useRef(contextValue);
@@ -182,10 +188,16 @@ const useCodeMirror = (props: ContentProps) => {
       },
       {
         type: 'updateListener',
-        extension: EditorView.updateListener.of((update) => {
-          if (update.docChanged) props.onChange(update.state.doc.toString());
-        }),
-        compartment: comp.update
+        extension: createEditorInput(editorId, comp.history, getMaxLength, (value) =>
+          inputProps.current.onChange(value)
+        )
+      },
+      {
+        type: 'taskTracker',
+        extension: createTaskTracker(
+          editorId,
+          () => contextValueRef.current.contentDisabled
+        )
       },
       {
         type: 'imagePasteTracker',
@@ -253,13 +265,7 @@ const useCodeMirror = (props: ContentProps) => {
     return [...defaultExtensions, ...userDefindeExtension].map(produceExtension);
   });
   const resetHistory = useCallback(() => {
-    codeMirrorUt.current?.view.dispatch({
-      effects: comp.history.reconfigure([])
-    });
-
-    codeMirrorUt.current?.view.dispatch({
-      effects: comp.history.reconfigure(history())
-    });
+    if (codeMirrorUt.current) resetInputHistory(codeMirrorUt.current.view, comp.history);
   }, [comp.history]);
 
   useEffect(() => {
@@ -269,15 +275,15 @@ const useCodeMirror = (props: ContentProps) => {
       extensions
     });
 
-    const nc = new CodeMirrorUt(view);
+    const nc = new CodeMirrorUt(view, getMaxLength);
     codeMirrorUt.current = nc;
 
     setTimeout(() => {
+      if (codeMirrorUt.current !== nc) return;
       nc.setTabSize(tabWidth);
       nc.setDisabled(!!disabled);
       nc.setReadOnly(props.readOnly!);
       if (props.placeholder) nc.setPlaceholder(props.placeholder);
-      if (typeof props.maxLength === 'number') nc.setMaxLength(props.maxLength);
       if (props.autoFocus) view.focus();
 
       noSet.current = false;
@@ -287,18 +293,6 @@ const useCodeMirror = (props: ContentProps) => {
     const ctrlShiftZ = () => redo(view);
     const eventListener = (handlers: DOMEventHandlers) => {
       setDEHUD(handlers);
-    };
-
-    const taskStateChanged = (lineNumber: number, value: string) => {
-      if (contextValueRef.current.contentDisabled) return;
-
-      const line = view.state.doc.line(lineNumber);
-      // 应用交易到编辑器视图
-      view.dispatch(
-        view.state.update({
-          changes: { from: line.from, to: line.to, insert: value }
-        })
-      );
     };
 
     const sendEditorView = () => {
@@ -321,12 +315,6 @@ const useCodeMirror = (props: ContentProps) => {
       callback: eventListener
     });
 
-    // 点击任务修改事件
-    bus.on(editorId, {
-      name: TASK_STATE_CHANGED,
-      callback: taskStateChanged
-    });
-
     bus.on(editorId, {
       name: SEND_EDITOR_VIEW,
       callback: sendEditorView
@@ -338,10 +326,10 @@ const useCodeMirror = (props: ContentProps) => {
     return () => {
       // react18的严格模式会强制在开发环境让useEffect执行两次
       view.destroy();
+      codeMirrorUt.current = null;
       bus.remove(editorId, CTRL_Z, ctrlZ);
       bus.remove(editorId, CTRL_SHIFT_Z, ctrlShiftZ);
       bus.remove(editorId, EVENT_LISTENER, eventListener);
-      bus.remove(editorId, TASK_STATE_CHANGED, taskStateChanged);
       bus.remove(editorId, SEND_EDITOR_VIEW, sendEditorView);
 
       noSet.current = true;
@@ -358,7 +346,8 @@ const useCodeMirror = (props: ContentProps) => {
       // 公开 API 与直接设置 modelValue 一样属于程序化更新，不受原生 disabled/readOnly 约束；
       // 工具栏、快捷键和异步上传等用户交互则在真正写入前再次校验当前状态。
       const replaceDisabled = () =>
-        contextValueRef.current.contentDisabled && source !== 'programmatic';
+        !codeMirrorUt.current ||
+        (contextValueRef.current.contentDisabled && source !== 'programmatic');
 
       if (replaceDisabled()) return;
 
@@ -416,28 +405,24 @@ const useCodeMirror = (props: ContentProps) => {
     setTimeout(() => {
       codeMirrorUt.current?.view.dispatch({
         effects: [
-          comp.update.reconfigure(
-            EditorView.updateListener.of((update) => {
-              if (update.docChanged) props.onChange(update.state.doc.toString());
-            })
-          ),
           comp.domEvent.reconfigure(EditorView.domEventHandlers(domEventHandlers)),
           comp.autocompletion.reconfigure(createAutocompletion(props.completions))
         ]
       });
     }, 0);
-  }, [comp.autocompletion, comp.domEvent, comp.update, domEventHandlers, props]);
+  }, [comp.autocompletion, comp.domEvent, domEventHandlers, props.completions]);
 
   // =================end
 
-  useEffect(() => {
-    // 只有不是输入的时候才手动设置编辑区的内容
-    if (codeMirrorUt.current?.getValue() !== props.modelValue) {
+  useClientLayoutEffect(() => {
+    // 在新 props 提交后立即同步，避免下一次用户输入仍基于旧文档。
+    const editor = codeMirrorUt.current;
+    if (editor && editor.getValue() !== props.modelValue.replace(/\r\n?/g, '\n')) {
       // 外部整体替换文档时，旧文档的粘贴结果不应写入新文档。
-      codeMirrorUt.current?.view.plugin(imagePasteTracker)?.pending.clear();
-      codeMirrorUt.current?.setValue(props.modelValue);
+      editor.view.plugin(imagePasteTracker)?.pending.clear();
+      editor.setValue(props.modelValue, comp.history);
     }
-  }, [props.modelValue]);
+  }, [props.modelValue, comp.history]);
 
   useEffect(() => {
     if (noSet.current) {
@@ -469,16 +454,6 @@ const useCodeMirror = (props: ContentProps) => {
 
     codeMirrorUt.current?.setReadOnly(props.readOnly!);
   }, [props.readOnly]);
-
-  useEffect(() => {
-    if (noSet.current) {
-      return;
-    }
-
-    if (typeof props.maxLength === 'number') {
-      codeMirrorUt.current?.setMaxLength(props.maxLength);
-    }
-  }, [props.maxLength]);
 
   /** 如果用户直接在组件上给floatingToolbars属性赋动态的值，会导致reconfigure抛错 */
   useToolbarEffect(() => {

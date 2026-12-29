@@ -15,7 +15,6 @@ import {
   useConfig,
   useErrorCatcher,
   useExpansion,
-  useUploadImg,
   useExpose,
   useEditorId
 } from './hooks';
@@ -110,8 +109,6 @@ const Editor = forwardRef((props: EditorProps, ref: ForwardedRef<unknown>) => {
   useOnSave(props, staticProps);
   // 扩展库引用
   useExpansion(staticProps);
-  // 上传图片监控
-  useUploadImg(props, staticProps);
   // 错误捕获
   useErrorCatcher(staticProps.editorId, onError);
   // 目录状态
@@ -199,6 +196,7 @@ const Editor = forwardRef((props: EditorProps, ref: ForwardedRef<unknown>) => {
           ref={codeRef}
           modelValue={value}
           onChange={onChange}
+          onUploadImg={props.onUploadImg}
           setting={setting}
           mdHeadingId={mdHeadingId}
           onHtmlChanged={onHtmlChanged}
