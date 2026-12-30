@@ -37,6 +37,7 @@ import { EditorContext } from '~/context';
 import {
   CTRL_SHIFT_Z,
   CTRL_Z,
+  ERROR_CATCHER,
   REPLACE,
   EVENT_LISTENER,
   SEND_EDITOR_VIEW,
@@ -345,21 +346,28 @@ const useCodeMirror = (props: ContentProps) => {
     }: ReplacePayload) => {
       // 公开 API 与直接设置 modelValue 一样属于程序化更新，不受原生 disabled/readOnly 约束；
       // 工具栏、快捷键和异步上传等用户交互则在真正写入前再次校验当前状态。
+      const editor = codeMirrorUt.current;
+      if (!editor) return;
+
       const replaceDisabled = () =>
-        !codeMirrorUt.current ||
+        editor !== codeMirrorUt.current ||
         (contextValueRef.current.contentDisabled && source !== 'programmatic');
 
       if (replaceDisabled()) return;
 
       const applyReplace = async (nextParams: Record<string, unknown>) => {
-        const { text, options } = await directive2flag(direct, codeMirrorUt.current!, {
-          ...nextParams,
-          editorId
-        });
+        // CodeMirror 的文档不可变。选区移动不影响格式化，输入或换稿后丢弃旧结果和错误。
+        const doc = editor.view.state.doc;
+        const result = await directive2flag(direct, editor, nextParams);
 
         if (replaceDisabled()) return;
+        if (direct === 'prettier' && editor.view.state.doc !== doc) return;
+        if ('error' in result) {
+          bus.emit(editorId, ERROR_CATCHER, result.error);
+          return;
+        }
 
-        codeMirrorUt.current?.replaceSelectedText(text as string, options, editorId);
+        editor.replaceSelectedText(result.text, result.options, editorId);
       };
 
       // 弹窗插入图片时，将链接使用transformImgUrl转换后再插入
