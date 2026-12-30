@@ -211,74 +211,46 @@ const MdCatalog = (props: CatalogProps) => {
         return false;
       }
 
-      // 获取标记当前位置的目录
-      const { activeHead, activeIndex } = list_.reduce(
-        (activeData, link, index) => {
-          let relativeTop = 0;
+      const view = editorView;
+      const container = scrollElementRef.current;
+      let highlightHead: HeadList | undefined;
+      let closestTop = -Infinity;
 
-          if (syncWith === 'preview') {
-            const linkEle = getHeadingElement(
-              rootNodeRef.current,
-              editorId,
-              link,
-              index + 1,
-              mdHeadingId
-            );
+      // 只在可展示的目录层级中选取最近标题，尚未滚到首项时也只回退到有效标题。
+      list_.forEach((link, index) => {
+        if (catalogMaxDepth && link.level > catalogMaxDepth) return;
 
-            if (linkEle instanceof HTMLElement) {
-              // 获得当前标题相对滚动容器视窗的高度
-              relativeTop = getRelativeTop(linkEle, scrollElementRef.current!);
-            }
-          } else {
-            if (editorView) {
-              // 文本已删减但目录还没有更新，旧行号不能用于查询当前文档。
-              if (link.line >= editorView.state.doc.lines) return activeData;
-              const top = editorView.lineBlockAt(
-                editorView.state.doc.line(link.line + 1).from
-              ).top;
-              const scrollTop = editorView.scrollDOM.scrollTop;
-
-              relativeTop = top - scrollTop;
-            }
+        let relativeTop: number;
+        if (syncWith === 'preview') {
+          if (!container) return;
+          const heading = getHeadingElement(
+            rootNodeRef.current,
+            editorId,
+            link,
+            index + 1,
+            mdHeadingId
+          );
+          // display: none 和折叠区域内的标题没有布局框，测得的 top = 0 会抢占高亮。
+          if (
+            !heading?.getClientRects().length ||
+            getComputedStyle(heading).visibility !== 'visible'
+          ) {
+            return;
           }
-
-          // 当前标题滚动到超出容器的顶部且相比其他的标题最近
-          if (relativeTop < offsetTop && relativeTop > activeData.minTop) {
-            return {
-              activeHead: link,
-              activeIndex: index,
-              minTop: relativeTop
-            };
-          }
-
-          return activeData;
-        },
-        {
-          activeHead: list_[0],
-          activeIndex: 0,
-          minTop: Number.MIN_SAFE_INTEGER
-        }
-      );
-
-      let highlightHead = activeHead;
-
-      if (catalogMaxDepth && highlightHead.level > catalogMaxDepth) {
-        for (let i = activeIndex; i >= 0; i--) {
-          const candidate = list_[i];
-
-          if (candidate.level <= catalogMaxDepth) {
-            highlightHead = candidate;
-            break;
-          }
+          relativeTop = getRelativeTop(heading, container);
+        } else {
+          // 文本已删减但目录还没有更新，旧行号不能用于查询当前文档。
+          if (!view || link.line >= view.state.doc.lines) return;
+          const line = view.state.doc.line(link.line + 1);
+          relativeTop = view.lineBlockAt(line.from).top - view.scrollDOM.scrollTop;
         }
 
-        if (highlightHead.level > catalogMaxDepth) {
-          const fallback = list_.find((item) => item.level <= catalogMaxDepth);
-          if (fallback) {
-            highlightHead = fallback;
-          }
+        highlightHead ??= link;
+        if (relativeTop < offsetTop && relativeTop > closestTop) {
+          highlightHead = link;
+          closestTop = relativeTop;
         }
-      }
+      });
 
       setActiveItem(highlightHead);
       setList(list_);
@@ -362,7 +334,12 @@ const MdCatalog = (props: CatalogProps) => {
       >
         {catalogs.length > 0 && (
           <>
-            <div className={`${prefix}-catalog-indicator`} style={indicatorStyles}></div>
+            {activeItem && (
+              <div
+                className={`${prefix}-catalog-indicator`}
+                style={indicatorStyles}
+              ></div>
+            )}
             <div className={`${prefix}-catalog-container`}>
               {catalogs.map((item) => {
                 return (
