@@ -34,9 +34,8 @@ import {
   LucideProps
 } from 'lucide-react';
 import { createElement, ForwardRefExoticComponent, memo } from 'react';
-import { prefix } from '~/config';
-
 import Github from './Github';
+import { prefix } from '~/config';
 
 export type IconName =
   | 'bold'

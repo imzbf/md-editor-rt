@@ -7,10 +7,10 @@ import {
   useRef,
   useState
 } from 'react';
+import { ContentProps } from '../props';
 import { MinInputBoxWidth } from '~/config';
 
 import { EditorContext } from '~/context';
-import { ContentProps } from '../props';
 
 const useResize = (
   props: ContentProps,

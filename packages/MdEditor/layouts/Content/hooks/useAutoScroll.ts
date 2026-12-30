@@ -1,8 +1,8 @@
 import { RefObject, useContext, useEffect, useState } from 'react';
-import { EditorContext } from '~/context';
-import scrollAuto, { scrollAutoWithScale } from '~/utils/scroll-auto';
 import CodeMirrorUt from '../codemirror';
 import { ContentProps } from '../props';
+import { EditorContext } from '~/context';
+import scrollAuto, { scrollAutoWithScale } from '~/utils/scroll-auto';
 
 /**
  * 自动滚动

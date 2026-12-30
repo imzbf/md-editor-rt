@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
+import { ContentPreviewProps } from '../props';
 import { globalConfig } from '~/config';
 import { appendHandler } from '~/utils/dom';
 import { CDN_IDS } from '~~/MdEditor/static';
-
-import { ContentPreviewProps } from '../props';
 
 /**
  * 注册katex扩展到marked

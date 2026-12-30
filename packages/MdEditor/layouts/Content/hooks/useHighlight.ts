@@ -1,9 +1,9 @@
 import { useContext, useEffect, useRef, useState } from 'react';
+import { ContentPreviewProps } from '../props';
 import { globalConfig } from '~/config';
 import { EditorContext } from '~/context';
 import { CDN_IDS } from '~/static';
 import { appendHandler, updateHandler } from '~/utils/dom';
-import { ContentPreviewProps } from '../props';
 
 /**
  * 注册代码高亮扩展到页面

@@ -1,11 +1,10 @@
 import { draggingScroll } from '@vavt/util';
 import { useContext, useMemo, useRef, useState, useEffect, memo } from 'react';
+import { useBarRender } from './hooks';
 import { prefix } from '~/config';
 import { EditorContext } from '~/context';
 import { ToolbarNames } from '~/type';
 import { classnames } from '~/utils';
-
-import { useBarRender } from './hooks';
 
 export interface ToolbarProps {
   // 工具栏选择显示

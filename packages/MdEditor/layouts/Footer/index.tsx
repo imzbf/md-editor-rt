@@ -6,12 +6,11 @@ import {
   useContext,
   useMemo
 } from 'react';
+import MarkdownTotal from './MarkdownTotal';
+import ScrollAuto from './ScrollAuto';
 import { allFooter, prefix } from '~/config';
 import { EditorContext } from '~/context';
 import { Footers } from '~/type';
-
-import MarkdownTotal from './MarkdownTotal';
-import ScrollAuto from './ScrollAuto';
 
 interface FooterProps {
   modelValue: string;

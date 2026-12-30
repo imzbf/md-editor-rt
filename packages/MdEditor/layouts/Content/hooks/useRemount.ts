@@ -1,6 +1,6 @@
 import { useContext, useEffect } from 'react';
-import { EditorContext } from '~/context';
 import { ContentPreviewProps } from '../props';
+import { EditorContext } from '~/context';
 
 /**
  * @description 不考虑 onRemount 的变化，默认开发者已经维护好该方法

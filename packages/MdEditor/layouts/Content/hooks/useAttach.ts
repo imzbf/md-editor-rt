@@ -1,9 +1,9 @@
 import { RefObject, useContext } from 'react';
+import CodeMirrorUt from '../codemirror';
 import { EditorContext } from '~/context';
 import { TEXTAREA_FOCUS } from '~/static/event-name';
 import { FocusOption } from '~/type';
 import eventBus from '~/utils/event-bus';
-import CodeMirrorUt from '../codemirror';
 /**
  * 一些附带的设置
  *
