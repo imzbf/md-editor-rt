@@ -16,7 +16,8 @@ import {
   useErrorCatcher,
   useExpansion,
   useExpose,
-  useEditorId
+  useEditorId,
+  useFullscreen
 } from './hooks';
 import { ContentExposeParam } from './layouts/Content/type';
 import { prefix, defaultProps } from '~/config';
@@ -115,6 +116,8 @@ const Editor = forwardRef((props: EditorProps, ref: ForwardedRef<unknown>) => {
   const catalogVisible = useCatalog(props, staticProps);
   // 部分配置重构
   const [highlight, usedLanguageText, setting, updateSetting] = useConfig(props);
+  // 原生全屏生命周期与按需加载
+  useFullscreen(props, staticProps.editorId, updateSetting);
 
   useExpose(ref, staticProps, catalogVisible, setting, updateSetting, codeRef);
 

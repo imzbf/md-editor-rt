@@ -42,6 +42,7 @@ import {
 } from './type';
 import { appendHandler, lockBodyScroll } from './utils/dom';
 import bus from './utils/event-bus';
+import { preloadFullscreen, registerFullscreen } from './utils/fullscreen';
 import { emitReplace } from './utils/replace';
 
 // 客户端在组件提交时注册保存监听，服务端无需订阅。
@@ -357,6 +358,29 @@ export const useConfig = (props: EditorProps): [any, any, SettingType, UpdateSet
   }, [fullscreen]);
 
   return [highlight, usedLanguageText, setting, updateSetting];
+};
+
+export const useFullscreen = (
+  props: EditorProps,
+  editorId: string,
+  updateSetting: UpdateSetting
+) => {
+  useClientLayoutEffect(
+    () => registerFullscreen(editorId, updateSetting),
+    [editorId, updateSetting]
+  );
+
+  const {
+    toolbars = defaultProps.toolbars,
+    toolbarsExclude = defaultProps.toolbarsExclude,
+    floatingToolbars = defaultProps.floatingToolbars
+  } = props;
+  const hasTool =
+    (toolbars.includes('fullscreen') && !toolbarsExclude.includes('fullscreen')) ||
+    floatingToolbars.includes('fullscreen');
+  useEffect(() => {
+    if (hasTool) preloadFullscreen();
+  }, [hasTool]);
 };
 
 /**

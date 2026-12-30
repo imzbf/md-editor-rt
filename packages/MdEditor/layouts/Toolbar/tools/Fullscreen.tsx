@@ -2,19 +2,18 @@ import { memo, useContext } from 'react';
 import Icon from '~/components/Icon';
 import { prefix } from '~/config';
 import { EditorContext } from '~/context';
+import { CHANGE_FULL_SCREEN } from '~/static/event-name';
 import { classnames } from '~/utils';
-import { useSreenfull } from '../hooks';
+import bus from '~/utils/event-bus';
 
 const ToolbarFullscreen = () => {
   const {
+    editorId,
     setting,
     usedLanguageText: ult,
     showToolbarName,
     disabled
   } = useContext(EditorContext);
-
-  // 全屏功能
-  const { fullscreenHandler } = useSreenfull();
 
   return (
     <button
@@ -27,7 +26,7 @@ const ToolbarFullscreen = () => {
       aria-label={ult.toolbarTips?.fullscreen}
       disabled={disabled}
       onClick={() => {
-        fullscreenHandler();
+        bus.emit(editorId, CHANGE_FULL_SCREEN);
       }}
       type="button"
     >

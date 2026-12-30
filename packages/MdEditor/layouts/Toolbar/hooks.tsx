@@ -1,11 +1,4 @@
-import {
-  cloneElement,
-  ReactElement,
-  useCallback,
-  useContext,
-  useEffect,
-  useRef
-} from 'react';
+import { cloneElement, ReactElement, useCallback, useContext } from 'react';
 
 import ToolbarBold from './tools/Bold';
 import ToolbarCatalog from './tools/Catalog';
@@ -38,136 +31,10 @@ import ToolbarTitle from './tools/Title';
 import ToolbarUnderline from './tools/Underline';
 import ToolbarUnorderedList from './tools/UnorderedList';
 import Divider from '~/components/Divider';
-import { allToolbar, globalConfig } from '~/config';
+import { allToolbar } from '~/config';
 import { EditorContext } from '~/context';
-import { CDN_IDS } from '~/static';
-import { CHANGE_FULL_SCREEN, ERROR_CATCHER } from '~/static/event-name';
 import { ToolbarNames, InsertContentGenerator } from '~/type';
-import { appendHandler } from '~/utils/dom';
-import bus from '~/utils/event-bus';
 import { emitReplace } from '~/utils/replace';
-
-export const useSreenfull = () => {
-  const { editorId, updateSetting } = useContext(EditorContext);
-  const screenfull = useRef(globalConfig.editorExtensions.screenfull!.instance);
-  // 是否组件内部全屏标识
-  const screenfullMe = useRef(false);
-
-  // 该处使用useCallback并不是为了减少子组件渲染次数
-  // 而是screenfull获取到实例后要正确的初始化该方法
-  const fullscreenHandler = useCallback(
-    (status?: boolean) => {
-      if (!screenfull.current) {
-        bus.emit(editorId, ERROR_CATCHER, {
-          name: 'fullscreen',
-          message: 'fullscreen is undefined'
-        });
-        return;
-      }
-
-      if (screenfull.current.isEnabled) {
-        const instance = screenfull.current;
-        const targetStatus = status === undefined ? !instance.isFullscreen : status;
-
-        if (targetStatus === instance.isFullscreen) return;
-
-        if (targetStatus) {
-          // 只由发起原生全屏的实例持有该状态；退出由实际 fullscreenchange 确认。
-          if (screenfullMe.current) return;
-          screenfullMe.current = true;
-          Promise.resolve(instance.request()).catch((error) => {
-            if (!instance.isFullscreen) screenfullMe.current = false;
-            bus.emit(editorId, ERROR_CATCHER, {
-              name: 'fullscreen',
-              message: String(error)
-            });
-          });
-        } else {
-          Promise.resolve(instance.exit()).catch((error) => {
-            bus.emit(editorId, ERROR_CATCHER, {
-              name: 'fullscreen',
-              message: String(error)
-            });
-          });
-        }
-      } else {
-        console.error('browser does not support screenfull!');
-      }
-    },
-    [editorId]
-  );
-
-  useEffect(() => {
-    let active = true;
-    const changedEvent = () => {
-      if (!screenfullMe.current) return;
-      const isFullscreen = Boolean(screenfull.current?.isFullscreen);
-      updateSetting('fullscreen', isFullscreen);
-      if (!isFullscreen) screenfullMe.current = false;
-    };
-
-    // 延后插入标签
-    let timer = -1;
-
-    // 非预览模式且未提供screenfull时请求cdn
-    if (!screenfull.current) {
-      const { editorExtensions, editorExtensionsAttrs } = globalConfig;
-
-      timer = requestAnimationFrame(() => {
-        appendHandler(
-          'script',
-          {
-            ...editorExtensionsAttrs.screenfull?.js,
-            src: editorExtensions.screenfull!.js,
-            id: CDN_IDS.screenfull,
-            onload() {
-              // 组件可能在 CDN 加载完成前已经卸载。
-              if (!active) return;
-              // 复制实例
-              screenfull.current = window.screenfull;
-              // 注册事件
-              if (screenfull.current && screenfull.current.isEnabled) {
-                screenfull.current.on('change', changedEvent);
-              }
-            }
-          },
-          'screenfull'
-        );
-      });
-    }
-
-    // 提供了对象直接监听事件，未提供通过screenfullLoad触发
-    if (screenfull.current && screenfull.current.isEnabled) {
-      screenfull.current.on('change', changedEvent);
-    }
-
-    return () => {
-      active = false;
-      // 严格模式下，需要取消一次嵌入标签
-      if (!screenfull.current) {
-        cancelAnimationFrame(timer);
-      }
-
-      if (screenfull.current && screenfull.current.isEnabled) {
-        screenfull.current.off('change', changedEvent);
-      }
-    };
-  }, [updateSetting]);
-
-  useEffect(() => {
-    // 注册切换全屏监听
-    bus.on(editorId, {
-      name: CHANGE_FULL_SCREEN,
-      callback: fullscreenHandler
-    });
-
-    return () => {
-      bus.remove(editorId, CHANGE_FULL_SCREEN, fullscreenHandler);
-    };
-  }, [editorId, fullscreenHandler]);
-
-  return { fullscreenHandler };
-};
 
 export const useBarRender = () => {
   const {
