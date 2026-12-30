@@ -8,7 +8,6 @@ import {
   useImperativeHandle,
   useLayoutEffect,
   useMemo,
-  useRef,
   useState
 } from 'react';
 import { prefix, codeCss, staticTextDefault, globalConfig, defaultProps } from './config';
@@ -41,7 +40,7 @@ import {
   MdPreviewProps,
   StaticTextDefaultValue
 } from './type';
-import { appendHandler } from './utils/dom';
+import { appendHandler, lockBodyScroll } from './utils/dom';
 import bus from './utils/event-bus';
 import { emitReplace } from './utils/replace';
 
@@ -209,9 +208,6 @@ export const useCatalog = (_props: EditorProps, staticProps: StaticProps) => {
   return catalogShow;
 };
 
-// 初始为空，渲染到页面后获取页面属性
-let bodyOverflowHistory = '';
-
 export const useMdPreviewConfig = (props: MdPreviewProps) => {
   const {
     theme = defaultProps.theme,
@@ -294,78 +290,71 @@ export const useConfig = (props: EditorProps): [any, any, SettingType, UpdateSet
 
   const [highlight, usedLanguageText] = useMdPreviewConfig(props);
 
-  const [setting, setSetting] = useState<SettingType>({
+  const [setting, setSetting] = useState<SettingType & { previewOnlyFallback: boolean }>({
     pageFullscreen,
     fullscreen: false,
     preview: preview,
     htmlPreview: preview ? false : htmlPreview,
-    previewOnly: false
+    previewOnly: false,
+    previewOnlyFallback: false
   });
-
-  const cacheSetting = useRef(setting);
 
   const updateSetting = useCallback<UpdateSetting>((k, v) => {
     setSetting((_setting) => {
       const realValue = v === undefined ? !_setting[k] : v;
 
-      const nextSetting: SettingType = {
+      const nextSetting = {
         ..._setting
       };
 
       switch (k) {
         case 'preview': {
-          nextSetting.htmlPreview = false;
-          nextSetting.previewOnly = false;
+          // 关闭未展示的预览时，不影响另一个预览
+          if (realValue || _setting.preview) {
+            nextSetting.htmlPreview = false;
+            nextSetting.previewOnly = false;
+          }
 
           break;
         }
 
         case 'htmlPreview': {
-          nextSetting.preview = false;
-          nextSetting.previewOnly = false;
+          if (realValue || _setting.htmlPreview) {
+            nextSetting.preview = false;
+            nextSetting.previewOnly = false;
+          }
 
           break;
         }
 
         case 'previewOnly': {
+          if (realValue === _setting.previewOnly) return _setting;
+
           if (realValue) {
-            if (!nextSetting.preview && !nextSetting.htmlPreview) {
-              // 如果没有显示预览模块，则需要手动展示
+            // 仅预览模式临时开启的预览，在退出时才需要还原。
+            nextSetting.previewOnlyFallback =
+              !nextSetting.preview && !nextSetting.htmlPreview;
+            if (nextSetting.previewOnlyFallback) {
               nextSetting.preview = true;
             }
-          } else {
-            if (!cacheSetting.current.preview) {
-              nextSetting.preview = false;
-            }
-
-            if (!cacheSetting.current.htmlPreview) {
-              nextSetting.htmlPreview = false;
-            }
+          } else if (nextSetting.previewOnlyFallback) {
+            nextSetting.preview = false;
           }
 
           break;
         }
       }
 
-      cacheSetting.current[k] = realValue;
       nextSetting[k] = realValue;
 
       return nextSetting;
     });
   }, []);
 
-  useEffect(() => {
-    // 保存body部分样式
-    bodyOverflowHistory = document.body.style.overflow;
-  }, []);
-
-  useEffect(() => {
-    if (setting.pageFullscreen || setting.fullscreen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = bodyOverflowHistory;
-    }
-  }, [setting.pageFullscreen, setting.fullscreen]);
+  const fullscreen = setting.pageFullscreen || setting.fullscreen;
+  useClientLayoutEffect(() => {
+    if (fullscreen) return lockBodyScroll();
+  }, [fullscreen]);
 
   return [highlight, usedLanguageText, setting, updateSetting];
 };
