@@ -43,9 +43,12 @@ Use production version in html directly:
 
       import { MdEditor } from 'md-editor-rt';
 
-      ReactDOMClient.createRoot(document.getElementById('root')).render(
-        _jsx(MdEditor, { value: 'Hello Editor!!', floatingToolbars: ['bold'] })
-      );
+      function App() {
+        const [text, setText] = React.useState('Hello Editor!!');
+        return _jsx(MdEditor, { value: text, onChange: setText, floatingToolbars: ['bold'] });
+      }
+
+      ReactDOMClient.createRoot(document.getElementById('root')).render(_jsx(App, {}));
     </script>
   </body>
 </html>
@@ -89,8 +92,8 @@ import 'md-editor-rt/lib/preview.css';
 
 export default () => {
   const [id] = useState('preview-only');
-  const [scrollElement] = useState(document.documentElement);
-  const [text] = useState('hello md-editor-rt!');
+  const scrollElement = 'html';
+  const [text] = useState('# Hello md-editor-rt!');
 
   return (
     <>
@@ -109,12 +112,11 @@ When using server-side rendering, `scrollElement` should be of string type, eg: 
 
 ## 🎛 Used in Web Component
 
-Complete example reference [the sample project](https://github.com/imzbf/md-editor-rt/tree/main/example/web-component) provided in the source code.
+Complete example reference [the sample project](https://github.com/imzbf/md-editor-rt/tree/main/examples/web-component) provided in the source code.
 
-Here are the precautions:
+Since 7.2.1, built-in image zoom works in Shadow DOM. Click a preview image to zoom in and press Esc to close it. Set `noImgZoomIn` to disable zoom.
 
-1. The image zoom-in view feature is ineffective; implementation needs to be done manually!!!
-2. Do not use CDN to reference dependency libraries by default; refer to [[Import All Library]](https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%99%8D%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F%20Import%20All%20Library)!!!
+Load the editor and extension styles inside the component’s shadow root. See [Import All Library](https://imzbf.github.io/md-editor-rt/en-US/demo#%F0%9F%99%8D%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F%20Import%20All%20Library).
 
 ## 🥂 Api usage
 
@@ -247,8 +249,8 @@ import type { ExposeParam } from 'md-editor-rt';
 import bus from '@/utils/event-bus';
 
 const App = () => {
-  const [text] = useState('## md-editor-rt\n\n');
-  const mdEditorRef = useRef<ExposeParam>();
+  const [text, setText] = useState('## md-editor-rt\n\n');
+  const mdEditorRef = useRef<ExposeParam>(null);
 
   useEffect(() => {
     bus.on('insertMarkBlock', () => {
@@ -263,7 +265,7 @@ const App = () => {
     });
   }, []);
 
-  return <MdEditor value={text} ref={mdEditorRef} />;
+  return <MdEditor value={text} onChange={setText} ref={mdEditorRef} />;
 };
 ```
 
@@ -413,9 +415,9 @@ There are 8 kinds of themes: `atom`, `a11y`, `github`, `gradient`, `kimbie`, `pa
 
 ### 🛠 Config Extensions
 
-Extensions highlight, prettier, cropper, screenfull are import from `cdn`. When your project is running offline, replace urls of these extensions. Some Extensions support be injected in development environment.
+The editor loads extensions such as Highlight.js, Prettier and Cropper from a CDN by default. For offline use, inject installed instances or configure self-hosted URLs.
 
-Example for `screenfull`:
+Since 7.2.1, the editor bundles `screenfull`. The default fullscreen feature needs no separate installation or script. Use one of the following options if you need a specific version of `screenfull`.
 
 #### ⚰️ Inject Directly
 
@@ -441,7 +443,7 @@ export default () => {
 
 #### 📡 Intranet Link
 
-Get files from [unpkg.com](https://unpkg.com).
+Serve a browser script that exposes `window.screenfull` at `/vendor/screenfull.js`. The bundled version handles requests until the self-hosted script is ready.
 
 ```jsx
 import { useState } from 'react';
@@ -451,7 +453,7 @@ import 'md-editor-rt/lib/style.css';
 config({
   editorExtensions: {
     screenfull: {
-      js: 'https://localhost:8090/screenfull@5.2.0/index.js'
+      js: '/vendor/screenfull.js'
     }
   }
 });
@@ -464,35 +466,27 @@ export default () => {
 
 ### 📷 Upload Pictures
 
-By default, you can select multiple pictures. You can paste and upload screenshots and copy web page pictures.
+Select multiple images or paste a screenshot. When the clipboard contains image files, `onUploadImg` receives only the images. For other files, the editor pastes any accompanying text and leaves the selection intact if there is no text. Use `transformImgUrl` to convert image URLs in pasted Markdown.
 
-> Tips: When pasting pictures, if they are GIF graphs, it does not work! Please upload it by file system.
+This example expects the upload endpoint to return `{ url: string }`. `Promise.all` preserves file order, and the original file name serves as the image title. Upload the original file to preserve an animated GIF.
 
 ```jsx
 import { useState } from 'react';
+import axios from 'axios';
 import { MdEditor } from 'md-editor-rt';
 import 'md-editor-rt/lib/style.css';
 
 const onUploadImg = async (files, callback) => {
-  const res = await Promise.all(
-    files.map((file) => {
-      return new Promise((rev, rej) => {
-        const form = new FormData();
-        form.append('file', file);
-
-        axios
-          .post('/api/img/upload', form, {
-            headers: {
-              'Content-Type': 'multipart/form-data'
-            }
-          })
-          .then((res) => rev(res))
-          .catch((error) => rej(error));
-      });
+  const images = await Promise.all(
+    files.map(async (file) => {
+      const form = new FormData();
+      form.append('file', file);
+      const { data } = await axios.post('/api/img/upload', form);
+      return { url: data.url, alt: '', title: file.name };
     })
   );
 
-  callback(res.map((item) => item.data.url));
+  callback(images);
 };
 
 export default () => {
@@ -628,22 +622,18 @@ You can install the existing language also: [md-editor-extension](https://github
   Use `MdCatalog`
 
   ```jsx
-  import { useState } from 'react';
   import { MdPreview, MdCatalog } from 'md-editor-rt';
   import 'md-editor-rt/lib/preview.css';
 
   const editorId = 'my-editor';
 
   export default () => {
-    const [state] = useState({
-      text: '# heading',
-      scrollElement: document.documentElement
-    });
+    const text = '## Heading\n\n> ## Heading';
 
     return (
       <>
-        <MdPreview value={state.text} id={editorId} />
-        <MdCatalog editorId={editorId} scrollElement={state.scrollElement} />
+        <MdPreview value={text} id={editorId} />
+        <MdCatalog editorId={editorId} scrollElement="html" />
       </>
     );
   };
@@ -717,7 +707,7 @@ Change background color in dark mode:
 1. Install Dependencies
 
 ```shell
-yarn add screenfull katex cropperjs@1 mermaid highlight.js prettier
+yarn add echarts katex cropperjs@1 mermaid highlight.js prettier
 ```
 
 !!! info
@@ -740,7 +730,7 @@ main.js
 import { config } from 'md-editor-rt';
 import 'md-editor-rt/lib/style.css';
 
-import screenfull from 'screenfull';
+import * as echarts from 'echarts';
 
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
@@ -753,11 +743,7 @@ import mermaid from 'mermaid';
 import highlight from 'highlight.js';
 import 'highlight.js/styles/atom-one-dark.css';
 
-// <3.0
-import prettier from 'prettier';
-import parserMarkdown from 'prettier/parser-markdown';
-// >=3.0
-import * as prettier from 'prettier';
+import * as prettier from 'prettier/standalone';
 import parserMarkdown from 'prettier/plugins/markdown';
 
 config({
@@ -769,8 +755,8 @@ config({
     highlight: {
       instance: highlight
     },
-    screenfull: {
-      instance: screenfull
+    echarts: {
+      instance: echarts
     },
     katex: {
       instance: katex
@@ -786,11 +772,13 @@ config({
 ```
 
 ```jsx
+import { useState } from 'react';
 import { MdEditor } from 'md-editor-rt';
 import 'md-editor-rt/lib/style.css';
 
 export default () => {
-  return <MdEditor value="" />;
+  const [text, setText] = useState('');
+  return <MdEditor value={text} onChange={setText} />;
 };
 ```
 
@@ -998,6 +986,8 @@ config({
 
 ### ☑️ Toggleable status task list
 
+Task checkboxes are read-only by default. Set `enabled` to `true` on `taskList` to update Markdown when a checkbox is clicked. Checkboxes keep working after reopening the preview or calling `rerender()`. The editor tracks task positions, skips tasks that were deleted or rewritten and avoids extra blank lines in CRLF documents.
+
 ```js
 import { config } from 'md-editor-rt';
 config({
@@ -1022,6 +1012,12 @@ config({
 
 ```jsx
 <MdEditor id="myId" value={text} onChange={setText} />
+```
+
+With a standalone `MdPreview`, use `value` and `onChange` to keep the updated Markdown.
+
+```jsx
+<MdPreview value={text} onChange={setText} />
 ```
 
 ### 🎳 co-working
@@ -1255,7 +1251,7 @@ Built-in renderers treat document content as untrusted by default. Configure eac
 | KaTeX | `trust: false` | Return `{ ...base, trust: true }` or a trust predicate from `katexConfig(base)` |
 | ECharts | JSON5 objects, `richText` tooltips, escaped DataView labels, checks on button colors and link protocols | Configure `parseOption` and `sanitizeOption` independently |
 
-By default, ECharts tooltips display HTML formatter output as text, and the editor rejects `reg` conditions in the built-in `dataset` filter. These rules also apply to `baseOption`, timeline, and `media` options. Replacing `parseOption` keeps rendering protection enabled. Override `editorExtensions.echarts.sanitizeOption` only for fully trusted documents. See [ECharts configuration and rendering protection](https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%A5%A0%20editorExtensions).
+By default, ECharts tooltips display HTML formatter output as text, and the editor rejects `reg` conditions in the built-in `dataset` filter. Since 7.2.1, use arrays for timeline `options` and for `data`, `levels` and `children` in treemap and sunburst charts. The checks also cover series in `baseOption`, timeline frames and `media[].option`. Replacing `parseOption` keeps rendering protection enabled. Override `editorExtensions.echarts.sanitizeOption` only for fully trusted documents. See [ECharts configuration and rendering protection](https://imzbf.github.io/md-editor-rt/en-US/api#%F0%9F%A5%A0%20editorExtensions).
 
 ## 🧻 Edit This Page
 

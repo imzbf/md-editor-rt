@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">示例 - MdEditorRT 使用文档</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown 编辑器, React Markdown, React TSX, Markdown 组件, Markdown preview, React 编辑器" data-next-head=""/><meta name="description" content="md-editor-rt 是一个基于 React 和 TSX 开发的 Markdown 编辑器组件，支持实时预览和丰富的 Markdown 功能。查阅详细的开发文档与使用示例。" data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-af81c0610f91873c.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-72700127205618c8.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/zh-CN/demo-3895c3f20255eb1b.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/pWhk_QV4BuV-uKxCNtpCd/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.2.0</sup></h1><p class="project-desc">Markdown编辑器React版本，使用jsx和typescript语法开发，支持切换主题、prettier美化文本等。</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/zh-CN"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>首页</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>示例</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>源码</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>语法</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>对比</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>关于</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/en-US">English</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-en"></use></svg>English</li></ul><p class="header-actions"><button class="btn btn-header">默认模式</button><button class="btn btn-header">暗黑模式</button><button class="btn btn-header">预览主题</button><button class="btn btn-header">代码主题</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-demo-zh" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-demo-zh-preview" class="md-editor-preview default-theme md-editor-scrn"><h2 id="😁 基本使用示例" tabindex="-1" data-line="0"><a class="header-anchor" href="#😁 基本使用示例">😁 基本使用示例</a></h2>
+<!DOCTYPE html><html lang="en-US" data-scroll-behavior="smooth"><head><meta charSet="utf-8" data-next-head=""/><meta name="viewport" content="width=device-width, initial-scale=1" data-next-head=""/><title data-next-head="">示例 - MdEditorRT 使用文档</title><meta name="keywords" content="MD Editor, md-editor-rt, Markdown 编辑器, React Markdown, React TSX, Markdown 组件, Markdown preview, React 编辑器" data-next-head=""/><meta name="description" content="md-editor-rt 是一个基于 React 和 TSX 开发的 Markdown 编辑器组件，支持实时预览和丰富的 Markdown 功能。查阅详细的开发文档与使用示例。" data-next-head=""/><link rel="preload" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" as="style"/><link rel="stylesheet" href="/md-editor-rt/_next/static/css/8ab13e497ace8dde.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" noModule="" src="/md-editor-rt/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="/md-editor-rt/_next/static/chunks/webpack-f4424e020172bff2.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/framework-4a99af1472046e21.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/main-53cc964ab46430d5.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/_app-41b704f94047183a.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/6791-46852193fb7d06d9.js" defer=""></script><script src="/md-editor-rt/_next/static/chunks/pages/zh-CN/demo-3b202cf66303caf6.js" defer=""></script><script src="/md-editor-rt/_next/static/cpk8GOznRC_CD53HgMpNZ/_buildManifest.js" defer=""></script><script src="/md-editor-rt/_next/static/cpk8GOznRC_CD53HgMpNZ/_ssgManifest.js" defer=""></script></head><body><div id="__next"><header class="page-header"><section class="container"><h1 class="project-name">md-editor-rt<sup>@<!-- -->7.2.1</sup></h1><p class="project-desc">Markdown编辑器React版本，使用jsx和typescript语法开发，支持切换主题、prettier美化文本等。</p><div class="pc"><ul class="nav-list"><li class="nav-item"><a href="/md-editor-rt/zh-CN"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-homepage"></use></svg>首页</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/api"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-api"></use></svg>API</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/demo"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-example"></use></svg>示例</a></li><li class="nav-item"><a target="_blank" href="https://github.com/imzbf/md-editor-rt"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-github"></use></svg>源码</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/syntax"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-syntax"></use></svg>语法</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/contrast"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-question"></use></svg>对比</a></li><li class="nav-item"><a href="/md-editor-rt/zh-CN/about"><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-about"></use></svg>关于</a></li><li class="nav-item"><a style="display:none" href="/md-editor-rt/md-editor-rt/en-US">English</a><svg class="icon" aria-hidden="true"><use xlink:href="#med-icon-en"></use></svg>English</li></ul><p class="header-actions"><button class="btn btn-header">默认模式</button><button class="btn btn-header">暗黑模式</button><button class="btn btn-header">预览主题</button><button class="btn btn-header">代码主题</button></p></div><div class="mb"><svg class="icon m-menu-trigger" aria-hidden="true"><use xlink:href="#med-icon-drawer"></use></svg></div></section></header><div class="container"><div class="doc"><div class="content"><div id="md-demo-zh" class="md-editor md-editor-previewOnly" data-theme="light"><div id="md-demo-zh-preview" class="md-editor-preview default-theme md-editor-scrn"><h2 id="😁 基本使用示例" tabindex="-1" data-line="0"><a class="header-anchor" href="#😁 基本使用示例">😁 基本使用示例</a></h2>
 <p data-line="2">目前一直在迭代开发，所以尽量安装最新版本。发布日志请前往：<a href="https://github.com/imzbf/md-editor-rt/releases" target="_blank">releases</a></p>
 <h3 id="🤓 CDN 链接" tabindex="-1" data-line="4"><a class="header-anchor" href="#🤓 CDN 链接">🤓 CDN 链接</a></h3>
 <p data-line="6">通过直接链接生产版本来使用，下面是一个小例子：</p>
@@ -16,7 +16,7 @@
           <pre><code class="language-html" language="html"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;!doctype html&gt;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">&lt;html lang=&quot;zh-CN&quot;&gt;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">  &lt;head&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">    &lt;link href=&quot;https://cdn.jsdelivr.net/npm/md-editor-rt@7.2.0/lib/style.css&quot; rel=&quot;stylesheet&quot; /&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">    &lt;link href=&quot;https://cdn.jsdelivr.net/npm/md-editor-rt@7.2.1/lib/style.css&quot; rel=&quot;stylesheet&quot; /&gt;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">    &lt;script type=&quot;importmap&quot;&gt;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">      {</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">        &quot;imports&quot;: {</span></span>
@@ -35,7 +35,7 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="20"></span><span class="md-editor-code-line-content">          &quot;markdown-it-image-figures&quot;: &quot;https://esm.sh/markdown-it-image-figures&quot;,</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">          &quot;markdown-it-sub&quot;: &quot;https://esm.sh/markdown-it-sub&quot;,</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">          &quot;markdown-it-sup&quot;: &quot;https://esm.sh/markdown-it-sup&quot;,</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">          &quot;md-editor-rt&quot;: &quot;https://esm.sh/md-editor-rt@7.2.0&quot;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">          &quot;md-editor-rt&quot;: &quot;https://esm.sh/md-editor-rt@7.2.1&quot;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="24"></span><span class="md-editor-code-line-content">        }</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content">      }</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content">    &lt;/script&gt;</span></span>
@@ -49,17 +49,20 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="34"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="35"></span><span class="md-editor-code-line-content">      import { MdEditor } from 'md-editor-rt';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="36"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="37"></span><span class="md-editor-code-line-content">      ReactDOMClient.createRoot(document.getElementById('root')).render(</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="38"></span><span class="md-editor-code-line-content">        _jsx(MdEditor, { value: 'Hello Editor!!', floatingToolbars: ['bold'] })</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="39"></span><span class="md-editor-code-line-content">      );</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="40"></span><span class="md-editor-code-line-content">    &lt;/script&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="41"></span><span class="md-editor-code-line-content">  &lt;/body&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="42"></span><span class="md-editor-code-line-content">&lt;/html&gt;</span></span></span></code></pre>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="37"></span><span class="md-editor-code-line-content">      function App() {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="38"></span><span class="md-editor-code-line-content">        const [text, setText] = React.useState('Hello Editor!!');</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="39"></span><span class="md-editor-code-line-content">        return _jsx(MdEditor, { value: text, onChange: setText, floatingToolbars: ['bold'] });</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="40"></span><span class="md-editor-code-line-content">      }</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="41"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="42"></span><span class="md-editor-code-line-content">      ReactDOMClient.createRoot(document.getElementById('root')).render(_jsx(App, {}));</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="43"></span><span class="md-editor-code-line-content">    &lt;/script&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="44"></span><span class="md-editor-code-line-content">  &lt;/body&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="45"></span><span class="md-editor-code-line-content">&lt;/html&gt;</span></span></span></code></pre>
 
         </details>
-      <h3 id="🤖 NPM 安装" tabindex="-1" data-line="53"><a class="header-anchor" href="#🤖 NPM 安装">🤖 NPM 安装</a></h3>
+      <h3 id="🤖 NPM 安装" tabindex="-1" data-line="56"><a class="header-anchor" href="#🤖 NPM 安装">🤖 NPM 安装</a></h3>
 
-      <details  data-line="55" class="md-editor-code" open="">
+      <details  data-line="58" class="md-editor-code" open="">
         <summary class="md-editor-code-head">
           <div class="md-editor-code-flag">
             <ul class="md-editor-codetab-label" role="tablist">
@@ -138,13 +141,13 @@
         </div>
       </details>
     
-<div data-line="63" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="65"><s>当使用服务端渲染时，请务必设置<code>editorId</code>为固定值。</s></p>
-<p data-line="67">5.0 开始，没有该限制了。</p>
+<div data-line="66" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="68"><s>当使用服务端渲染时，请务必设置<code>editorId</code>为固定值。</s></p>
+<p data-line="70">5.0 开始，没有该限制了。</p>
 </div>
-<h4 id="🤓 基本使用" tabindex="-1" data-line="71"><a class="header-anchor" href="#🤓 基本使用">🤓 基本使用</a></h4>
+<h4 id="🤓 基本使用" tabindex="-1" data-line="74"><a class="header-anchor" href="#🤓 基本使用">🤓 基本使用</a></h4>
 
-        <details  data-line="73" class="md-editor-code" open="">
+        <details  data-line="76" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -164,9 +167,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h4 id="📖 仅预览" tabindex="-1" data-line="84"><a class="header-anchor" href="#📖 仅预览">📖 仅预览</a></h4>
+      <h4 id="📖 仅预览" tabindex="-1" data-line="87"><a class="header-anchor" href="#📖 仅预览">📖 仅预览</a></h4>
 
-        <details  data-line="86" class="md-editor-code" open="">
+        <details  data-line="89" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -182,8 +185,8 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">  const [id] = useState('preview-only');</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">  const [scrollElement] = useState(document.documentElement);</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">  const [text] = useState('hello md-editor-rt！');</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">  const scrollElement = 'html';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">  const [text] = useState('# Hello md-editor-rt！');</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">  return (</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">    &lt;&gt;</span></span>
@@ -194,34 +197,31 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <div data-line="105" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="107">当使用服务端渲染时，<code>scrollElement</code>应该是字符类型，例：<code>html</code>、<code>body</code>、<code>#id</code>、<code>.class</code>。</p>
+      <div data-line="108" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="110">当使用服务端渲染时，<code>scrollElement</code>应该是字符类型，例：<code>html</code>、<code>body</code>、<code>#id</code>、<code>.class</code>。</p>
 </div>
-<h2 id="🎛 Web Component 中使用" tabindex="-1" data-line="111"><a class="header-anchor" href="#🎛 Web Component 中使用">🎛 Web Component 中使用</a></h2>
-<p data-line="113">完整的示例参考源码中提供的<a href="https://github.com/imzbf/md-editor-rt/tree/main/example/web-component" target="_blank">示例项目</a></p>
-<p data-line="115">下面是注意事项：</p>
-<ol data-line="117">
-<li data-line="117">图片放大查看功能无效，需要自行实现！！！</li>
-<li data-line="118">不能默认的使用 CDN 引用依赖库，参考<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%99%8D%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F%20%E8%87%AA%E8%A1%8C%E5%BC%95%E5%85%A5%E6%89%A9%E5%B1%95%E5%BA%93" target="_blank">[自行引入扩展库]</a>！！！</li>
-</ol>
-<h2 id="🥂 扩展功能" tabindex="-1" data-line="120"><a class="header-anchor" href="#🥂 扩展功能">🥂 扩展功能</a></h2>
-<p data-line="122">这里包含了一些编辑器<code>api</code>的使用示范</p>
-<h3 id="🥶 自定义快捷键" tabindex="-1" data-line="124"><a class="header-anchor" href="#🥶 自定义快捷键">🥶 自定义快捷键</a></h3>
-<ul data-line="126">
-<li data-line="126">
-<p data-line="126">内置的快捷键配置的源码：<a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/codemirror/commands.ts" target="_blank">commands.ts</a>，它们作为扩展项被添加到了<code>codemirror</code>。</p>
-</li>
+<h2 id="🎛 Web Component 中使用" tabindex="-1" data-line="114"><a class="header-anchor" href="#🎛 Web Component 中使用">🎛 Web Component 中使用</a></h2>
+<p data-line="116">完整的示例参考源码中提供的<a href="https://github.com/imzbf/md-editor-rt/tree/main/examples/web-component" target="_blank">示例项目</a></p>
+<p data-line="118">从 7.2.1 开始，内置图片放大支持 Shadow DOM。点击预览中的图片即可放大，按 Esc 关闭。可通过 <code>noImgZoomIn</code> 禁用。</p>
+<p data-line="120">请将编辑器和扩展库的样式引入组件的 Shadow Root，参见<a href="https://imzbf.github.io/md-editor-rt/zh-CN/demo#%F0%9F%99%8D%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F%20%E8%87%AA%E8%A1%8C%E5%BC%95%E5%85%A5%E6%89%A9%E5%B1%95%E5%BA%93" target="_blank">自行引入扩展库</a>。</p>
+<h2 id="🥂 扩展功能" tabindex="-1" data-line="122"><a class="header-anchor" href="#🥂 扩展功能">🥂 扩展功能</a></h2>
+<p data-line="124">这里包含了一些编辑器<code>api</code>的使用示范</p>
+<h3 id="🥶 自定义快捷键" tabindex="-1" data-line="126"><a class="header-anchor" href="#🥶 自定义快捷键">🥶 自定义快捷键</a></h3>
+<ul data-line="128">
 <li data-line="128">
-<p data-line="128">想要替换、删除快捷键的基本原理是找到对应的扩展，然后遍历这个快捷键配置的数组，找到并处理它。</p>
+<p data-line="128">内置的快捷键配置的源码：<a href="https://github.com/imzbf/md-editor-rt/blob/develop/packages/MdEditor/layouts/Content/codemirror/commands.ts" target="_blank">commands.ts</a>，它们作为扩展项被添加到了<code>codemirror</code>。</p>
 </li>
 <li data-line="130">
-<p data-line="130"><code>config</code>中<code>codeMirrorExtensions</code>的第一入参<code>extensions</code>是一个数组，可以用<code>extensions[i].type</code>区分类型。</p>
+<p data-line="130">想要替换、删除快捷键的基本原理是找到对应的扩展，然后遍历这个快捷键配置的数组，找到并处理它。</p>
+</li>
+<li data-line="132">
+<p data-line="132"><code>config</code>中<code>codeMirrorExtensions</code>的第一入参<code>extensions</code>是一个数组，可以用<code>extensions[i].type</code>区分类型。</p>
 </li>
 </ul>
-<h4 id="💅 修改快捷键" tabindex="-1" data-line="132"><a class="header-anchor" href="#💅 修改快捷键">💅 修改快捷键</a></h4>
-<p data-line="134">将<code>Ctrl-b</code>修改为<code>Ctrl-m</code></p>
+<h4 id="💅 修改快捷键" tabindex="-1" data-line="134"><a class="header-anchor" href="#💅 修改快捷键">💅 修改快捷键</a></h4>
+<p data-line="136">将<code>Ctrl-b</code>修改为<code>Ctrl-m</code></p>
 
-        <details  data-line="136" class="md-editor-code">
+        <details  data-line="138" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -266,10 +266,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="33"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h4 id="✂️ 删除快捷键" tabindex="-1" data-line="172"><a class="header-anchor" href="#✂️ 删除快捷键">✂️ 删除快捷键</a></h4>
-<p data-line="174">禁用所有快捷键</p>
+      <h4 id="✂️ 删除快捷键" tabindex="-1" data-line="174"><a class="header-anchor" href="#✂️ 删除快捷键">✂️ 删除快捷键</a></h4>
+<p data-line="176">禁用所有快捷键</p>
 
-        <details  data-line="176" class="md-editor-code" open="">
+        <details  data-line="178" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -294,13 +294,13 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h4 id="💉 新增快捷键" tabindex="-1" data-line="192"><a class="header-anchor" href="#💉 新增快捷键">💉 新增快捷键</a></h4>
-<p data-line="194">如果涉及到向编辑框插入内容，这是需要借助组件实例上绑定的<code>insert</code>方法，参考<a href="/md-editor-rt/zh-CN/docs#%F0%9F%92%89%20insert" target="_blank">手动向文本框插入内容</a>。</p>
-<p data-line="196">如果不是在编辑器所在的组件中使用<code>config</code>，这是无法拿到编辑器组件实例，这时，你可能需要借助<code>event-bus</code>。</p>
-<p data-line="198">示例实现<code>Ctrl+m</code>向编辑框插入标记模块(<code>==mark==</code>)</p>
-<p data-line="200"><code>index.ts</code></p>
+      <h4 id="💉 新增快捷键" tabindex="-1" data-line="194"><a class="header-anchor" href="#💉 新增快捷键">💉 新增快捷键</a></h4>
+<p data-line="196">如果涉及到向编辑框插入内容，这是需要借助组件实例上绑定的<code>insert</code>方法，参考<a href="/md-editor-rt/zh-CN/docs#%F0%9F%92%89%20insert" target="_blank">手动向文本框插入内容</a>。</p>
+<p data-line="198">如果不是在编辑器所在的组件中使用<code>config</code>，这是无法拿到编辑器组件实例，这时，你可能需要借助<code>event-bus</code>。</p>
+<p data-line="200">示例实现<code>Ctrl+m</code>向编辑框插入标记模块(<code>==mark==</code>)</p>
+<p data-line="202"><code>index.ts</code></p>
 
-        <details  data-line="202" class="md-editor-code">
+        <details  data-line="204" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -345,10 +345,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="33"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="238">接下来在编辑器所在组件监听<code>insertMarkBlock</code>这个事件</p>
-<p data-line="240"><code>App.tsx</code></p>
+      <p data-line="240">接下来在编辑器所在组件监听<code>insertMarkBlock</code>这个事件</p>
+<p data-line="242"><code>App.tsx</code></p>
 
-        <details  data-line="242" class="md-editor-code" open="">
+        <details  data-line="244" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -367,8 +367,8 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">const App = () =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">  const [text] = useState('## md-editor-rt\n\n');</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">  const mdEditorRef = useRef&lt;ExposeParam&gt;();</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">  const [text, setText] = useState('## md-editor-rt\n\n');</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">  const mdEditorRef = useRef&lt;ExposeParam&gt;(null);</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">  useEffect(() =&gt; {</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">    bus.on('insertMarkBlock', () =&gt; {</span></span>
@@ -383,13 +383,13 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">    });</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="24"></span><span class="md-editor-code-line-content">  }, []);</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value={text} ref={mdEditorRef} /&gt;;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value={text} onChange={setText} ref={mdEditorRef} /&gt;;</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="27"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="272">附：<code>EventBus</code>最简单实现</p>
+      <p data-line="274">附：<code>EventBus</code>最简单实现</p>
 
-        <details  data-line="274" class="md-editor-code">
+        <details  data-line="276" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -433,12 +433,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="32"></span><span class="md-editor-code-line-content">export default new EventBus();</span></span></span></code></pre>
 
         </details>
-      <h3 id="🍦 主题切换" tabindex="-1" data-line="309"><a class="header-anchor" href="#🍦 主题切换">🍦 主题切换</a></h3>
-<p data-line="311">主题分为了编辑器主题（<code>theme</code>，称为全局主题）、预览内容主题（<code>previewTheme</code>）和块级代码主题（<code>codeTheme</code>）。</p>
-<h4 id="🍧 编辑器主题" tabindex="-1" data-line="313"><a class="header-anchor" href="#🍧 编辑器主题">🍧 编辑器主题</a></h4>
-<p data-line="315">支持默认和暗夜模式两种</p>
+      <h3 id="🍦 主题切换" tabindex="-1" data-line="311"><a class="header-anchor" href="#🍦 主题切换">🍦 主题切换</a></h3>
+<p data-line="313">主题分为了编辑器主题（<code>theme</code>，称为全局主题）、预览内容主题（<code>previewTheme</code>）和块级代码主题（<code>codeTheme</code>）。</p>
+<h4 id="🍧 编辑器主题" tabindex="-1" data-line="315"><a class="header-anchor" href="#🍧 编辑器主题">🍧 编辑器主题</a></h4>
+<p data-line="317">支持默认和暗夜模式两种</p>
 
-        <details  data-line="317" class="md-editor-code" open="">
+        <details  data-line="319" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -459,10 +459,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h4 id="🍡 预览主题" tabindex="-1" data-line="329"><a class="header-anchor" href="#🍡 预览主题">🍡 预览主题</a></h4>
-<p data-line="331">内置了<code>default</code>、<code>github</code>、<code>vuepress</code>、<code>mk-cute</code>、<code>smart-blue</code>、<code>cyanosis</code>6 种主题，在一些直接预览文档内容时使用。并且支持在线切换（修改<code>previewTheme</code>即可）和自行扩展。</p>
+      <h4 id="🍡 预览主题" tabindex="-1" data-line="331"><a class="header-anchor" href="#🍡 预览主题">🍡 预览主题</a></h4>
+<p data-line="333">内置了<code>default</code>、<code>github</code>、<code>vuepress</code>、<code>mk-cute</code>、<code>smart-blue</code>、<code>cyanosis</code>6 种主题，在一些直接预览文档内容时使用。并且支持在线切换（修改<code>previewTheme</code>即可）和自行扩展。</p>
 
-        <details  data-line="333" class="md-editor-code" open="">
+        <details  data-line="335" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -483,15 +483,15 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <ul data-line="345">
-<li data-line="345">
-<p data-line="345">自定义</p>
-<ol data-line="346">
-<li data-line="346">先以<code>xxx-theme</code>为类名，定义你的主题<code>css</code>，xxx 是主题名称，具体的内容参考<a href="https://github.com/imzbf/markdown-theme" target="_blank">markdown-theme</a></li>
+      <ul data-line="347">
+<li data-line="347">
+<p data-line="347">自定义</p>
+<ol data-line="348">
+<li data-line="348">先以<code>xxx-theme</code>为类名，定义你的主题<code>css</code>，xxx 是主题名称，具体的内容参考<a href="https://github.com/imzbf/markdown-theme" target="_blank">markdown-theme</a></li>
 </ol>
-<p data-line="348"><em>xxx.css</em></p>
+<p data-line="350"><em>xxx.css</em></p>
 
-        <details  data-line="350" class="md-editor-code" open="">
+        <details  data-line="352" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -506,11 +506,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <ol start="2" data-line="356">
-<li data-line="356">全局引入</li>
+      <ol start="2" data-line="358">
+<li data-line="358">全局引入</li>
 </ol>
 
-        <details  data-line="358" class="md-editor-code" open="">
+        <details  data-line="360" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -523,11 +523,11 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import 'xxx.css';</span></span></span></code></pre>
 
         </details>
-      <ol start="3" data-line="362">
-<li data-line="362">设置<code>previewTheme</code>为 xxx</li>
+      <ol start="3" data-line="364">
+<li data-line="364">设置<code>previewTheme</code>为 xxx</li>
 </ol>
 
-        <details  data-line="364" class="md-editor-code" open="">
+        <details  data-line="366" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -542,13 +542,13 @@
         </details>
       </li>
 </ul>
-<h4 id="🎄 代码主题" tabindex="-1" data-line="368"><a class="header-anchor" href="#🎄 代码主题">🎄 代码主题</a></h4>
-<p data-line="370">内置了<code>atom</code>、<code>a11y</code>、<code>github</code>、<code>gradient</code>、<code>kimbie</code>、<code>paraiso</code>、<code>qtcreator</code>、<code>stackoverflow</code>代码主题，均来至<a href="https://highlightjs.org/" target="_blank">highlight.js</a></p>
-<ul data-line="372">
-<li data-line="372">
-<p data-line="372">使用</p>
+<h4 id="🎄 代码主题" tabindex="-1" data-line="370"><a class="header-anchor" href="#🎄 代码主题">🎄 代码主题</a></h4>
+<p data-line="372">内置了<code>atom</code>、<code>a11y</code>、<code>github</code>、<code>gradient</code>、<code>kimbie</code>、<code>paraiso</code>、<code>qtcreator</code>、<code>stackoverflow</code>代码主题，均来至<a href="https://highlightjs.org/" target="_blank">highlight.js</a></p>
+<ul data-line="374">
+<li data-line="374">
+<p data-line="374">使用</p>
 
-        <details  data-line="374" class="md-editor-code" open="">
+        <details  data-line="376" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -570,13 +570,13 @@
 
         </details>
       </li>
-<li data-line="386">
-<p data-line="386">自定义</p>
-<ol data-line="387">
-<li data-line="387">找到你喜欢的代码主题，最好支持暗夜模式</li>
+<li data-line="388">
+<p data-line="388">自定义</p>
+<ol data-line="389">
+<li data-line="389">找到你喜欢的代码主题，最好支持暗夜模式</li>
 </ol>
 
-        <details  data-line="389" class="md-editor-code" open="">
+        <details  data-line="391" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -606,9 +606,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="410">你可以通过将<code>css</code>的<code>key</code>设置为内置名称来覆盖内置的链接。2. 设置<code>codeTheme</code></p>
+      <p data-line="412">你可以通过将<code>css</code>的<code>key</code>设置为内置名称来覆盖内置的链接。2. 设置<code>codeTheme</code></p>
 
-        <details  data-line="412" class="md-editor-code" open="">
+        <details  data-line="414" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -623,12 +623,12 @@
         </details>
       </li>
 </ul>
-<h3 id="🛠 扩展库替换" tabindex="-1" data-line="416"><a class="header-anchor" href="#🛠 扩展库替换">🛠 扩展库替换</a></h3>
-<p data-line="418">highlight、prettier、cropper、screenfull 均使用外链引入，在无外网的时候，部分可将项目中已安装的依赖传入，也可以使用下载好的引用。</p>
-<p data-line="420"><code>screenfull</code> 的例子：</p>
-<h4 id="⚰️ 内置实例" tabindex="-1" data-line="422"><a class="header-anchor" href="#⚰️ 内置实例">⚰️ 内置实例</a></h4>
+<h3 id="🛠 扩展库替换" tabindex="-1" data-line="418"><a class="header-anchor" href="#🛠 扩展库替换">🛠 扩展库替换</a></h3>
+<p data-line="420">默认通过 CDN 加载 Highlight.js、Prettier 和 Cropper 等扩展。在内网环境中，可以注入已安装的实例或配置自托管地址。</p>
+<p data-line="422">从 7.2.1 开始，编辑器已内置 <code>screenfull</code>。默认全屏无需单独安装或加载脚本。下面两种方式适用于需要指定 <code>screenfull</code> 版本的项目。</p>
+<h4 id="⚰️ 内置实例" tabindex="-1" data-line="424"><a class="header-anchor" href="#⚰️ 内置实例">⚰️ 内置实例</a></h4>
 
-        <details  data-line="424" class="md-editor-code" open="">
+        <details  data-line="426" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -658,10 +658,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h4 id="📡 内网链接" tabindex="-1" data-line="445"><a class="header-anchor" href="#📡 内网链接">📡 内网链接</a></h4>
-<p data-line="447">对应的 js 文件可以去<a href="https://unpkg.com" target="_blank">unpkg.com</a>，直接找到对应的文件下载即可。</p>
+      <h4 id="📡 内网链接" tabindex="-1" data-line="447"><a class="header-anchor" href="#📡 内网链接">📡 内网链接</a></h4>
+<p data-line="449">将能在浏览器中注册 <code>window.screenfull</code> 的脚本部署到应用的 <code>/vendor/screenfull.js</code>。默认内置版本会在自托管脚本就绪前处理全屏请求。</p>
 
-        <details  data-line="449" class="md-editor-code" open="">
+        <details  data-line="451" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -678,7 +678,7 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">config({</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">  editorExtensions: {</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">    screenfull: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">      js: 'https://localhost:8090/screenfull@5.2.0/index.js'</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">      js: '/vendor/screenfull.js'</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">    }</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">  }</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">});</span></span>
@@ -689,13 +689,11 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h3 id="📷 图片上传" tabindex="-1" data-line="468"><a class="header-anchor" href="#📷 图片上传">📷 图片上传</a></h3>
-<p data-line="470">默认可以选择多张图片，支持截图粘贴板上传图片，支持复制网页图片粘贴上传。</p>
-<blockquote data-line="472">
-<p data-line="472">注意：粘贴板上传时，如果是网页上的 gif 图，无法正确上传为 gif 格式！请保存本地后再手动上传。</p>
-</blockquote>
+      <h3 id="📷 图片上传" tabindex="-1" data-line="470"><a class="header-anchor" href="#📷 图片上传">📷 图片上传</a></h3>
+<p data-line="472">可以多选图片，也可以粘贴截图。剪贴板中有图片文件时，<code>onUploadImg</code> 只接收图片。只有非图片文件时，编辑器会粘贴随附的文本，没有文本则保留选区。粘贴 Markdown 图片链接时，用 <code>transformImgUrl</code> 转换地址。</p>
+<p data-line="474">下面的示例假设上传接口返回 <code>{ url: string }</code>。<code>Promise.all</code> 保持原始文件顺序，文件名可直接用作图片标题。若要保留 GIF 动画，请上传原文件。</p>
 
-        <details  data-line="474" class="md-editor-code">
+        <details  data-line="476" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -706,40 +704,32 @@
             </div>
           </summary>
           <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { useState } from 'react';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import { MdEditor } from 'md-editor-rt';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">const onUploadImg = async (files, callback) =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">  const res = await Promise.all(</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">    files.map((file) =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">      return new Promise((rev, rej) =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">        const form = new FormData();</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">        form.append('file', file);</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content">        axios</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">          .post('/api/img/upload', form, {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">            headers: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">              'Content-Type': 'multipart/form-data'</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">            }</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">          })</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">          .then((res) =&gt; rev(res))</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">          .catch((error) =&gt; rej(error));</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="20"></span><span class="md-editor-code-line-content">      });</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">    })</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">  );</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="24"></span><span class="md-editor-code-line-content">  callback(res.map((item) =&gt; item.data.url));</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content">};</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="27"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="28"></span><span class="md-editor-code-line-content">  const [text, setText] = useState('hello md-editor-rt！');</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="29"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value={text} onChange={setText} onUploadImg={onUploadImg} /&gt;;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="30"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import axios from 'axios';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">import { MdEditor } from 'md-editor-rt';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">const onUploadImg = async (files, callback) =&gt; {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">  const images = await Promise.all(</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">    files.map(async (file) =&gt; {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">      const form = new FormData();</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">      form.append('file', file);</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">      const { data } = await axios.post('/api/img/upload', form);</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content">      return { url: data.url, alt: '', title: file.name };</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">    })</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">  );</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">  callback(images);</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">};</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="20"></span><span class="md-editor-code-line-content">  const [text, setText] = useState('hello md-editor-rt！');</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value={text} onChange={setText} onUploadImg={onUploadImg} /&gt;;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h3 id="🏳️‍🌈 语言扩展与替换" tabindex="-1" data-line="507"><a class="header-anchor" href="#🏳️‍🌈 语言扩展与替换">🏳️‍🌈 语言扩展与替换</a></h3>
+      <h3 id="🏳️‍🌈 语言扩展与替换" tabindex="-1" data-line="501"><a class="header-anchor" href="#🏳️‍🌈 语言扩展与替换">🏳️‍🌈 语言扩展与替换</a></h3>
 
-        <details  data-line="509" class="md-editor-code">
+        <details  data-line="503" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -849,13 +839,13 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="98"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="610">你也可以使用现成的扩展语言：<a href="https://github.com/imzbf/md-editor-extension" target="_blank">md-editor-extension</a>。使用及贡献方式见扩展库文档~</p>
-<h3 id="📄 目录获取与展示" tabindex="-1" data-line="612"><a class="header-anchor" href="#📄 目录获取与展示">📄 目录获取与展示</a></h3>
-<ul data-line="614">
-<li data-line="614">
-<p data-line="614">获取</p>
+      <p data-line="604">你也可以使用现成的扩展语言：<a href="https://github.com/imzbf/md-editor-extension" target="_blank">md-editor-extension</a>。使用及贡献方式见扩展库文档~</p>
+<h3 id="📄 目录获取与展示" tabindex="-1" data-line="606"><a class="header-anchor" href="#📄 目录获取与展示">📄 目录获取与展示</a></h3>
+<ul data-line="608">
+<li data-line="608">
+<p data-line="608">获取</p>
 
-        <details  data-line="616" class="md-editor-code" open="">
+        <details  data-line="610" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -878,11 +868,11 @@
 
         </details>
       </li>
-<li data-line="629">
-<p data-line="629">展示</p>
-<p data-line="631">使用内置<code>MdCatalog</code>组件</p>
+<li data-line="623">
+<p data-line="623">展示</p>
+<p data-line="625">使用内置<code>MdCatalog</code>组件</p>
 
-        <details  data-line="633" class="md-editor-code" open="">
+        <details  data-line="627" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -892,33 +882,29 @@
               <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
             </div>
           </summary>
-          <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { useState } from 'react';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import { MdPreview, MdCatalog } from 'md-editor-rt';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/preview.css';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">const editorId = 'my-editor';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">  const [state] = useState({</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">    text: '# 标题',</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">    scrollElement: document.documentElement</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">  });</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">  return (</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">    &lt;&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">      &lt;MdPreview id={editorId} value={state.text} /&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">      &lt;MdCatalog editorId={editorId} scrollElement={state.scrollElement} /&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">    &lt;/&gt;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">  );</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
+          <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { MdPreview, MdCatalog } from 'md-editor-rt';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/preview.css';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">const editorId = 'my-editor';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">  const text = '## 标题\n\n&gt; ## 标题';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">  return (</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">    &lt;&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="11"></span><span class="md-editor-code-line-content">      &lt;MdPreview id={editorId} value={text} /&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="12"></span><span class="md-editor-code-line-content">      &lt;MdCatalog editorId={editorId} scrollElement=&quot;html&quot; /&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">    &lt;/&gt;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">  );</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
       </li>
 </ul>
-<h3 id="🪚 调整工具栏" tabindex="-1" data-line="655"><a class="header-anchor" href="#🪚 调整工具栏">🪚 调整工具栏</a></h3>
-<p data-line="657">从<code>v1.2.0</code>开始，支持调整工具栏内容顺序和分割符了 🤔。</p>
+<h3 id="🪚 调整工具栏" tabindex="-1" data-line="645"><a class="header-anchor" href="#🪚 调整工具栏">🪚 调整工具栏</a></h3>
+<p data-line="647">从<code>v1.2.0</code>开始，支持调整工具栏内容顺序和分割符了 🤔。</p>
 
-        <details  data-line="659" class="md-editor-code" open="">
+        <details  data-line="649" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -940,17 +926,17 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="10"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <h3 id="💪 自定义工具栏" tabindex="-1" data-line="672"><a class="header-anchor" href="#💪 自定义工具栏">💪 自定义工具栏</a></h3>
-<p data-line="674">这里包含了<code>mark</code>标记扩展普通工具栏和<code>emoji</code>扩展下拉工具栏的类型</p>
-<p data-line="676">可运行源码参考本文档<a href="https://github.com/imzbf/md-editor-rt/blob/docs/src/pages/Preview/index.tsx" target="_blank">docs</a>。</p>
-<figure data-line="678"><img src="https://imzbf.github.io/md-editor-rt/imgs/mark_emoji.gif" alt="标记及Emoji预览" class="md-zoom"></figure>
-<blockquote data-line="680">
-<p data-line="680">更多 emoji，<a href="https://getemoji.com/" target="_blank">https://getemoji.com/</a>。</p>
+      <h3 id="💪 自定义工具栏" tabindex="-1" data-line="662"><a class="header-anchor" href="#💪 自定义工具栏">💪 自定义工具栏</a></h3>
+<p data-line="664">这里包含了<code>mark</code>标记扩展普通工具栏和<code>emoji</code>扩展下拉工具栏的类型</p>
+<p data-line="666">可运行源码参考本文档<a href="https://github.com/imzbf/md-editor-rt/blob/docs/src/pages/Preview/index.tsx" target="_blank">docs</a>。</p>
+<figure data-line="668"><img src="https://imzbf.github.io/md-editor-rt/imgs/mark_emoji.gif" alt="标记及Emoji预览" class="md-zoom"></figure>
+<blockquote data-line="670">
+<p data-line="670">更多 emoji，<a href="https://getemoji.com/" target="_blank">https://getemoji.com/</a>。</p>
 </blockquote>
-<h3 id="🧙‍♂️ 调整编辑器样式" tabindex="-1" data-line="682"><a class="header-anchor" href="#🧙‍♂️ 调整编辑器样式">🧙‍♂️ 调整编辑器样式</a></h3>
-<p data-line="684">2.x 使用 css 变量定义了大部分内容：</p>
+<h3 id="🧙‍♂️ 调整编辑器样式" tabindex="-1" data-line="672"><a class="header-anchor" href="#🧙‍♂️ 调整编辑器样式">🧙‍♂️ 调整编辑器样式</a></h3>
+<p data-line="674">2.x 使用 css 变量定义了大部分内容：</p>
 
-        <details  data-line="686" class="md-editor-code" open="">
+        <details  data-line="676" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -985,9 +971,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <p data-line="712">只需要调整对应的 css 变量，比如调整暗夜模式下的背景：</p>
+      <p data-line="702">只需要调整对应的 css 变量，比如调整暗夜模式下的背景：</p>
 
-        <details  data-line="714" class="md-editor-code" open="">
+        <details  data-line="704" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1002,13 +988,13 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <h3 id="🙍🏻‍♂️ 自行引入扩展库" tabindex="-1" data-line="720"><a class="header-anchor" href="#🙍🏻‍♂️ 自行引入扩展库">🙍🏻‍♂️ 自行引入扩展库</a></h3>
-<p data-line="722">这里给出一个完全不使用外部链接，全部自行引入的示例：</p>
-<ol data-line="724">
-<li data-line="724">安装依赖</li>
+      <h3 id="🙍🏻‍♂️ 自行引入扩展库" tabindex="-1" data-line="710"><a class="header-anchor" href="#🙍🏻‍♂️ 自行引入扩展库">🙍🏻‍♂️ 自行引入扩展库</a></h3>
+<p data-line="712">这里给出一个完全不使用外部链接，全部自行引入的示例：</p>
+<ol data-line="714">
+<li data-line="714">安装依赖</li>
 </ol>
 
-        <details  data-line="726" class="md-editor-code" open="">
+        <details  data-line="716" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1018,22 +1004,22 @@
               <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
             </div>
           </summary>
-          <pre><code class="language-shell" language="shell"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">yarn add screenfull katex cropperjs@1 mermaid highlight.js prettier</span></span></span></code></pre>
+          <pre><code class="language-shell" language="shell"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">yarn add echarts katex cropperjs@1 mermaid highlight.js prettier</span></span></span></code></pre>
 
         </details>
-      <div data-line="730" class="md-editor-admonition md-editor-admonition-info">
-<p data-line="731">目前<code>cropperjs@2</code>正在优化中，暂未计划切换到 2.0 版本。</p>
+      <div data-line="720" class="md-editor-admonition md-editor-admonition-info">
+<p data-line="721">目前<code>cropperjs@2</code>正在优化中，暂未计划切换到 2.0 版本。</p>
 </div>
-<ol start="2" data-line="734">
-<li data-line="734">配置到编辑器</li>
+<ol start="2" data-line="724">
+<li data-line="724">配置到编辑器</li>
 </ol>
-<div data-line="736" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="738">我们建议你在项目入口配置，例如 vite 创建的项目中的 main.js。不要在组件中去调用 <code>config</code> ！</p>
+<div data-line="726" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="728">我们建议你在项目入口配置，例如 vite 创建的项目中的 main.js。不要在组件中去调用 <code>config</code> ！</p>
 </div>
-<p data-line="742">Prettier 主库和 Markdown 插件可独立配置，各自优先使用注入的实例。使用本地 Cropper 实例时，无需手动设置 <code>window.Cropper</code>。</p>
-<p data-line="744">main.js</p>
+<p data-line="732">Prettier 主库和 Markdown 插件可独立配置，各自优先使用注入的实例。使用本地 Cropper 实例时，无需手动设置 <code>window.Cropper</code>。</p>
+<p data-line="734">main.js</p>
 
-        <details  data-line="746" class="md-editor-code">
+        <details  data-line="736" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1046,7 +1032,7 @@
           <pre><code class="language-js" language="js"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { config } from 'md-editor-rt';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">import screenfull from 'screenfull';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">import * as echarts from 'echarts';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content"></span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">import katex from 'katex';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">import 'katex/dist/katex.min.css';</span></span>
@@ -1059,50 +1045,37 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">import highlight from 'highlight.js';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="15"></span><span class="md-editor-code-line-content">import 'highlight.js/styles/atom-one-dark.css';</span></span>
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">// &lt;3.0</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">// import prettier from 'prettier';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">// import parserMarkdown from 'prettier/parser-markdown';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="20"></span><span class="md-editor-code-line-content">// &gt;=3.0</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">import * as prettier from 'prettier';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">import parserMarkdown from 'prettier/plugins/markdown';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="24"></span><span class="md-editor-code-line-content">// 1. symbol引用</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content">// ${iconfontSvgUrl}</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content">import './assets/iconfont.js';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="27"></span><span class="md-editor-code-line-content">// 2. font-class引用</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="28"></span><span class="md-editor-code-line-content">// ${iconfontClassUrl}</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="29"></span><span class="md-editor-code-line-content">import './assets/iconfont.css';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="30"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="31"></span><span class="md-editor-code-line-content">config({</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="32"></span><span class="md-editor-code-line-content">  // font-class引用</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="33"></span><span class="md-editor-code-line-content">  // iconfontType: 'class',</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="34"></span><span class="md-editor-code-line-content">  editorExtensions: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="35"></span><span class="md-editor-code-line-content">    prettier: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="36"></span><span class="md-editor-code-line-content">      prettierInstance: prettier,</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="37"></span><span class="md-editor-code-line-content">      parserMarkdownInstance: parserMarkdown</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="38"></span><span class="md-editor-code-line-content">    },</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="39"></span><span class="md-editor-code-line-content">    highlight: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="40"></span><span class="md-editor-code-line-content">      instance: highlight</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="41"></span><span class="md-editor-code-line-content">    },</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="42"></span><span class="md-editor-code-line-content">    screenfull: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="43"></span><span class="md-editor-code-line-content">      instance: screenfull</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="44"></span><span class="md-editor-code-line-content">    },</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="45"></span><span class="md-editor-code-line-content">    katex: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="46"></span><span class="md-editor-code-line-content">      instance: katex</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="47"></span><span class="md-editor-code-line-content">    },</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="48"></span><span class="md-editor-code-line-content">    cropper: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="49"></span><span class="md-editor-code-line-content">      instance: Cropper</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="50"></span><span class="md-editor-code-line-content">    },</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="51"></span><span class="md-editor-code-line-content">    mermaid: {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="52"></span><span class="md-editor-code-line-content">      instance: mermaid</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="53"></span><span class="md-editor-code-line-content">    }</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="54"></span><span class="md-editor-code-line-content">  }</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="55"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="17"></span><span class="md-editor-code-line-content">import * as prettier from 'prettier/standalone';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">import parserMarkdown from 'prettier/plugins/markdown';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="20"></span><span class="md-editor-code-line-content">config({</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="21"></span><span class="md-editor-code-line-content">  editorExtensions: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">    prettier: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">      prettierInstance: prettier,</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="24"></span><span class="md-editor-code-line-content">      parserMarkdownInstance: parserMarkdown</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="25"></span><span class="md-editor-code-line-content">    },</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="26"></span><span class="md-editor-code-line-content">    highlight: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="27"></span><span class="md-editor-code-line-content">      instance: highlight</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="28"></span><span class="md-editor-code-line-content">    },</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="29"></span><span class="md-editor-code-line-content">    echarts: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="30"></span><span class="md-editor-code-line-content">      instance: echarts</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="31"></span><span class="md-editor-code-line-content">    },</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="32"></span><span class="md-editor-code-line-content">    katex: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="33"></span><span class="md-editor-code-line-content">      instance: katex</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="34"></span><span class="md-editor-code-line-content">    },</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="35"></span><span class="md-editor-code-line-content">    cropper: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="36"></span><span class="md-editor-code-line-content">      instance: Cropper</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="37"></span><span class="md-editor-code-line-content">    },</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="38"></span><span class="md-editor-code-line-content">    mermaid: {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="39"></span><span class="md-editor-code-line-content">      instance: mermaid</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="40"></span><span class="md-editor-code-line-content">    }</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="41"></span><span class="md-editor-code-line-content">  }</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="42"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="804">App.jsx</p>
+      <p data-line="781">App.jsx</p>
 
-        <details  data-line="806" class="md-editor-code" open="">
+        <details  data-line="783" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1112,23 +1085,25 @@
               <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
             </div>
           </summary>
-          <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { MdEditor } from 'md-editor-rt';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content"></span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value=&quot;&quot; /&gt;;</span></span>
-<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
+          <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">import { useState } from 'react';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="2"></span><span class="md-editor-code-line-content">import { MdEditor } from 'md-editor-rt';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="3"></span><span class="md-editor-code-line-content">import 'md-editor-rt/lib/style.css';</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content"></span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="5"></span><span class="md-editor-code-line-content">export default () =&gt; {</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="6"></span><span class="md-editor-code-line-content">  const [text, setText] = useState('');</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="7"></span><span class="md-editor-code-line-content">  return &lt;MdEditor value={text} onChange={setText} /&gt;;</span></span>
+<span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="8"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <blockquote data-line="815">
-<p data-line="815">注意：highlight 的样式自行引入后，将不支持切换代码样式。</p>
+      <blockquote data-line="794">
+<p data-line="794">注意：highlight 的样式自行引入后，将不支持切换代码样式。</p>
 </blockquote>
-<h3 id="🔒 编译时处理 XSS" tabindex="-1" data-line="817"><a class="header-anchor" href="#🔒 编译时处理 XSS">🔒 编译时处理 XSS</a></h3>
-<p data-line="819">原生 HTML 解析（<code>html: false</code>）和 <code>XSSPlugin</code> 默认都关闭。启用插件不会开启 HTML 解析。如需渲染原生 HTML，请通过 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> 单独开启。</p>
-<p data-line="821"><code>XSSPlugin</code> 逐个过滤原生 HTML token（<code>html_block</code> 和 <code>html_inline</code>）。从 7.2.0 开始，默认白名单不再包含 <code>&lt;iframe&gt;</code>，插件会将其转义为文本。</p>
-<p data-line="823">插件在 js-xss 默认白名单的基础上，仅为 <code>img</code> 和 <code>input</code> 补充以下属性。</p>
+<h3 id="🔒 编译时处理 XSS" tabindex="-1" data-line="796"><a class="header-anchor" href="#🔒 编译时处理 XSS">🔒 编译时处理 XSS</a></h3>
+<p data-line="798">原生 HTML 解析（<code>html: false</code>）和 <code>XSSPlugin</code> 默认都关闭。启用插件不会开启 HTML 解析。如需渲染原生 HTML，请通过 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%8D%A4%20markdownItConfig" target="_blank">markdownItConfig</a> 单独开启。</p>
+<p data-line="800"><code>XSSPlugin</code> 逐个过滤原生 HTML token（<code>html_block</code> 和 <code>html_inline</code>）。从 7.2.0 开始，默认白名单不再包含 <code>&lt;iframe&gt;</code>，插件会将其转义为文本。</p>
+<p data-line="802">插件在 js-xss 默认白名单的基础上，仅为 <code>img</code> 和 <code>input</code> 补充以下属性。</p>
 
-        <details  data-line="825" class="md-editor-code">
+        <details  data-line="804" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1144,10 +1119,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="4"></span><span class="md-editor-code-line-content">}</span></span></span></code></pre>
 
         </details>
-      <h4 id="🔒 添加 xss 扩展" tabindex="-1" data-line="832"><a class="header-anchor" href="#🔒 添加 xss 扩展">🔒 添加 xss 扩展</a></h4>
-<p data-line="834"><code>markdownItPlugins</code> 的类型定义要求每个插件都提供 <code>options</code> 字段。使用默认配置时传入 <code>options: {}</code>。从 7.2.0 开始，如果改用 <code>md.use</code> 直接注册，可以省略配置对象，写成 <code>md.use(XSSPlugin)</code>。</p>
+      <h4 id="🔒 添加 xss 扩展" tabindex="-1" data-line="811"><a class="header-anchor" href="#🔒 添加 xss 扩展">🔒 添加 xss 扩展</a></h4>
+<p data-line="813"><code>markdownItPlugins</code> 的类型定义要求每个插件都提供 <code>options</code> 字段。使用默认配置时传入 <code>options: {}</code>。从 7.2.0 开始，如果改用 <code>md.use</code> 直接注册，可以省略配置对象，写成 <code>md.use(XSSPlugin)</code>。</p>
 
-        <details  data-line="836" class="md-editor-code" open="">
+        <details  data-line="815" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1173,10 +1148,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="14"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h4 id="🔏 修改 xss 配置" tabindex="-1" data-line="853"><a class="header-anchor" href="#🔏 修改 xss 配置">🔏 修改 xss 配置</a></h4>
-<p data-line="855"><code>extendedWhiteList</code> 在 js-xss 和插件的默认白名单上追加标签和属性名。下例为 <code>img</code> 增加 <code>decoding</code> 属性。</p>
+      <h4 id="🔏 修改 xss 配置" tabindex="-1" data-line="832"><a class="header-anchor" href="#🔏 修改 xss 配置">🔏 修改 xss 配置</a></h4>
+<p data-line="834"><code>extendedWhiteList</code> 在 js-xss 和插件的默认白名单上追加标签和属性名。下例为 <code>img</code> 增加 <code>decoding</code> 属性。</p>
 
-        <details  data-line="857" class="md-editor-code" open="">
+        <details  data-line="836" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1206,17 +1181,17 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="18"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="878">如果提供 <code>xss</code> 回调，插件会直接使用回调返回的 <a href="https://github.com/leizongmin/js-xss/blob/master/README.zh.md" target="_blank">js-xss</a> 配置，跳过白名单合并，<code>extendedWhiteList</code> 也不会生效。</p>
-<h4 id="🎬 重新开启视频嵌入" tabindex="-1" data-line="880"><a class="header-anchor" href="#🎬 重新开启视频嵌入">🎬 重新开启视频嵌入</a></h4>
-<div data-line="882" class="md-editor-admonition md-editor-admonition-warning">
-<p data-line="882" class="md-editor-admonition-title">仅适用于完全可信的 Markdown</p>
-<p data-line="884"><code>extendedWhiteList</code> 只指定允许的标签和属性名，不校验 <code>src</code> 的来源，也不限制 <code>allow</code> 授予的权限。将 <code>sandbox</code> 列入白名单可以保留已有的 <code>sandbox</code> 属性，但不会自动启用沙箱。</p>
-<p data-line="886">对于不可信内容，建议改用 Markdown 链接。若必须嵌入视频，应用须将 <code>src</code> 限定为可信来源，强制设置受限的 <code>sandbox</code>，限制 <code>allow</code> 授予的权限，并通过 <code>sanitize</code> 清洗完整的 HTML 输出。</p>
+      <p data-line="857">如果提供 <code>xss</code> 回调，插件会直接使用回调返回的 <a href="https://github.com/leizongmin/js-xss/blob/master/README.zh.md" target="_blank">js-xss</a> 配置，跳过白名单合并，<code>extendedWhiteList</code> 也不会生效。</p>
+<h4 id="🎬 重新开启视频嵌入" tabindex="-1" data-line="859"><a class="header-anchor" href="#🎬 重新开启视频嵌入">🎬 重新开启视频嵌入</a></h4>
+<div data-line="861" class="md-editor-admonition md-editor-admonition-warning">
+<p data-line="861" class="md-editor-admonition-title">仅适用于完全可信的 Markdown</p>
+<p data-line="863"><code>extendedWhiteList</code> 只指定允许的标签和属性名，不校验 <code>src</code> 的来源，也不限制 <code>allow</code> 授予的权限。将 <code>sandbox</code> 列入白名单可以保留已有的 <code>sandbox</code> 属性，但不会自动启用沙箱。</p>
+<p data-line="865">对于不可信内容，建议改用 Markdown 链接。若必须嵌入视频，应用须将 <code>src</code> 限定为可信来源，强制设置受限的 <code>sandbox</code>，限制 <code>allow</code> 授予的权限，并通过 <code>sanitize</code> 清洗完整的 HTML 输出。</p>
 </div>
-<p data-line="890">以下是独立示例，请在创建 <code>MdEditor</code> 或 <code>MdPreview</code> 前配置一次。</p>
-<p data-line="892">若已通过 <code>markdownItPlugins</code> 注册 <code>XSSPlugin</code>，请将下例的属性名合并到该插件的 <code>options.extendedWhiteList.iframe</code> 中，并在 <code>markdownItConfig</code> 中开启 <code>html: true</code>。<strong>不要再调用 <code>md.use(XSSPlugin)</code> 重复注册</strong>，否则嵌入代码仍可能被转义为文本。</p>
+<p data-line="869">以下是独立示例，请在创建 <code>MdEditor</code> 或 <code>MdPreview</code> 前配置一次。</p>
+<p data-line="871">若已通过 <code>markdownItPlugins</code> 注册 <code>XSSPlugin</code>，请将下例的属性名合并到该插件的 <code>options.extendedWhiteList.iframe</code> 中，并在 <code>markdownItConfig</code> 中开启 <code>html: true</code>。<strong>不要再调用 <code>md.use(XSSPlugin)</code> 重复注册</strong>，否则嵌入代码仍可能被转义为文本。</p>
 
-        <details  data-line="894" class="md-editor-code" open="">
+        <details  data-line="873" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1250,9 +1225,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="22"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="919">将视频平台提供的完整嵌入代码直接粘贴到 Markdown 的空行中，不要用代码块包裹。</p>
+      <p data-line="898">将视频平台提供的完整嵌入代码直接粘贴到 Markdown 的空行中，不要用代码块包裹。</p>
 
-        <details  data-line="921" class="md-editor-code" open="">
+        <details  data-line="900" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1265,10 +1240,10 @@
           <pre><code class="language-html" language="html"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/d1QurfIzO2E?si=TDr9jCQo5U9FG5KK&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;</span></span></span></code></pre>
 
         </details>
-      <h3 id="🔒 编译后处理 XSS" tabindex="-1" data-line="925"><a class="header-anchor" href="#🔒 编译后处理 XSS">🔒 编译后处理 XSS</a></h3>
-<p data-line="927">处理不可信 HTML 时，即使已启用 <code>XSSPlugin</code>，也应通过 <code>sanitize</code> 接入 DOMPurify 等工具，清洗完整的 HTML 输出。下例使用 <code>sanitize-html</code>。</p>
+      <h3 id="🔒 编译后处理 XSS" tabindex="-1" data-line="904"><a class="header-anchor" href="#🔒 编译后处理 XSS">🔒 编译后处理 XSS</a></h3>
+<p data-line="906">处理不可信 HTML 时，即使已启用 <code>XSSPlugin</code>，也应通过 <code>sanitize</code> 接入 DOMPurify 等工具，清洗完整的 HTML 输出。下例使用 <code>sanitize-html</code>。</p>
 
-        <details  data-line="929" class="md-editor-code" open="">
+        <details  data-line="908" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1282,7 +1257,7 @@
 
         </details>
       
-        <details  data-line="933" class="md-editor-code" open="">
+        <details  data-line="912" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1303,10 +1278,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="9"></span><span class="md-editor-code-line-content">};</span></span></span></code></pre>
 
         </details>
-      <p data-line="945">更详细的实现可以参考本文档的源码！</p>
-<h3 id="🗂 折叠文档内容" tabindex="-1" data-line="947"><a class="header-anchor" href="#🗂 折叠文档内容">🗂 折叠文档内容</a></h3>
+      <p data-line="924">更详细的实现可以参考本文档的源码！</p>
+<h3 id="🗂 折叠文档内容" tabindex="-1" data-line="926"><a class="header-anchor" href="#🗂 折叠文档内容">🗂 折叠文档内容</a></h3>
 
-        <details  data-line="949" class="md-editor-code" open="">
+        <details  data-line="928" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1337,12 +1312,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h3 id="🏄🏻‍♂️ 新窗口打开链接" tabindex="-1" data-line="971"><a class="header-anchor" href="#🏄🏻‍♂️ 新窗口打开链接">🏄🏻‍♂️ 新窗口打开链接</a></h3>
-<ol data-line="973">
-<li data-line="973">安装额外的扩展</li>
+      <h3 id="🏄🏻‍♂️ 新窗口打开链接" tabindex="-1" data-line="950"><a class="header-anchor" href="#🏄🏻‍♂️ 新窗口打开链接">🏄🏻‍♂️ 新窗口打开链接</a></h3>
+<ol data-line="952">
+<li data-line="952">安装额外的扩展</li>
 </ol>
 
-        <details  data-line="975" class="md-editor-code" open="">
+        <details  data-line="954" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1355,11 +1330,11 @@
           <pre><code class="language-shell" language="shell"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">yarn add markdown-it-link-attributes</span></span></span></code></pre>
 
         </details>
-      <ol start="2" data-line="979">
-<li data-line="979">将扩展添加到编译器中</li>
+      <ol start="2" data-line="958">
+<li data-line="958">将扩展添加到编译器中</li>
 </ol>
 
-        <details  data-line="981" class="md-editor-code">
+        <details  data-line="960" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1406,9 +1381,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="35"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h3 id="☑️ 可切换状态的任务列表" tabindex="-1" data-line="1019"><a class="header-anchor" href="#☑️ 可切换状态的任务列表">☑️ 可切换状态的任务列表</a></h3>
+      <h3 id="☑️ 可切换状态的任务列表" tabindex="-1" data-line="998"><a class="header-anchor" href="#☑️ 可切换状态的任务列表">☑️ 可切换状态的任务列表</a></h3>
+<p data-line="1000">任务复选框默认只读。将 <code>taskList</code> 的 <code>enabled</code> 设为 <code>true</code> 后，点击复选框即可更新 Markdown。重新打开预览或调用 <code>rerender()</code> 后仍可切换。编辑器会跟踪任务的位置，跳过已删除或已改写的任务。处理 CRLF 文档时不会额外插入空行。</p>
 
-        <details  data-line="1021" class="md-editor-code" open="">
+        <details  data-line="1002" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1440,7 +1416,7 @@
 
         </details>
       
-        <details  data-line="1043" class="md-editor-code" open="">
+        <details  data-line="1024" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1453,10 +1429,25 @@
           <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdEditor id=&quot;myId&quot; value={text} onChange={setText} /&gt;</span></span></span></code></pre>
 
         </details>
-      <h3 id="🎳 协同办公" tabindex="-1" data-line="1047"><a class="header-anchor" href="#🎳 协同办公">🎳 协同办公</a></h3>
-<p data-line="1049">安装<a href="https://github.com/yjs/yjs" target="_blank">yjs</a>及相关库</p>
+      <p data-line="1028">单独使用 <code>MdPreview</code> 时，通过 <code>value</code> 和 <code>onChange</code> 接收并保存变更。</p>
 
-        <details  data-line="1051" class="md-editor-code" open="">
+        <details  data-line="1030" class="md-editor-code" open="">
+          <summary class="md-editor-code-head">
+            <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
+            <div class="md-editor-code-action">
+              <span class="md-editor-code-lang">jsx</span>
+              <span class="md-editor-copy-button" data-tips="复制代码">复制代码</span>
+              
+              <span class="md-editor-collapse-tips"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-chevron-left md-editor-icon"><circle cx="12" cy="12" r="10"/><path d="m14 16-4-4 4-4"/></svg></span>
+            </div>
+          </summary>
+          <pre><code class="language-jsx" language="jsx"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">&lt;MdPreview value={text} onChange={setText} /&gt;</span></span></span></code></pre>
+
+        </details>
+      <h3 id="🎳 协同办公" tabindex="-1" data-line="1034"><a class="header-anchor" href="#🎳 协同办公">🎳 协同办公</a></h3>
+<p data-line="1036">安装<a href="https://github.com/yjs/yjs" target="_blank">yjs</a>及相关库</p>
+
+        <details  data-line="1038" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1469,9 +1460,9 @@
           <pre><code class="language-shell" language="shell"><span class="md-editor-code-block-lines" style="--md-code-line-number-width: 2.5ch;"><span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="1"></span><span class="md-editor-code-line-content">npm i yjs y-codemirror.next y-websocket</span></span></span></code></pre>
 
         </details>
-      <p data-line="1055">在 <code>editorConfig.ts</code> 中添加 <code>yjs</code> 扩展：</p>
+      <p data-line="1042">在 <code>editorConfig.ts</code> 中添加 <code>yjs</code> 扩展：</p>
 
-        <details  data-line="1057" class="md-editor-code">
+        <details  data-line="1044" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1547,9 +1538,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="64"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1124">如果只想在某一个编辑器中使用，尝试通过<code>editorId</code>进行区别(<code>^4.20.0</code>)：</p>
+      <p data-line="1111">如果只想在某一个编辑器中使用，尝试通过<code>editorId</code>进行区别(<code>^4.20.0</code>)：</p>
 
-        <details  data-line="1126" class="md-editor-code" open="">
+        <details  data-line="1113" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1574,9 +1565,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="13"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1142">MyEditor.tsx</p>
+      <p data-line="1129">MyEditor.tsx</p>
 
-        <details  data-line="1144" class="md-editor-code">
+        <details  data-line="1131" class="md-editor-code">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1627,12 +1618,12 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="39"></span><span class="md-editor-code-line-content">export default MyEditor;</span></span></span></code></pre>
 
         </details>
-      <div data-line="1186" class="md-editor-admonition md-editor-admonition-tip">
-<p data-line="1188">上面的代码只展示了单个编辑器切换房间的方式，如果单页面存在多个编辑器并且需要切换房间，请自行探索。</p>
+      <div data-line="1173" class="md-editor-admonition md-editor-admonition-tip">
+<p data-line="1175">上面的代码只展示了单个编辑器切换房间的方式，如果单页面存在多个编辑器并且需要切换房间，请自行探索。</p>
 </div>
-<h3 id="📝 扩展代码块工具" tabindex="-1" data-line="1192"><a class="header-anchor" href="#📝 扩展代码块工具">📝 扩展代码块工具</a></h3>
+<h3 id="📝 扩展代码块工具" tabindex="-1" data-line="1179"><a class="header-anchor" href="#📝 扩展代码块工具">📝 扩展代码块工具</a></h3>
 
-        <details  data-line="1194" class="md-editor-code" open="">
+        <details  data-line="1181" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1667,10 +1658,10 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="23"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <p data-line="1220">它会被显示在复制代码按钮后面，配合<code>onRemount</code>事件，你能够正确的通过<code>querySelectorAll</code>获取到它们并绑定监听事件。</p>
-<p data-line="1222">下面是一个打印代码的示例：</p>
+      <p data-line="1207">它会被显示在复制代码按钮后面，配合<code>onRemount</code>事件，你能够正确的通过<code>querySelectorAll</code>获取到它们并绑定监听事件。</p>
+<p data-line="1209">下面是一个打印代码的示例：</p>
 
-        <details  data-line="1224" class="md-editor-code" open="">
+        <details  data-line="1211" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1698,9 +1689,9 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="16"></span><span class="md-editor-code-line-content">}, []);</span></span></span></code></pre>
 
         </details>
-      <h3 id="🛞 缩短链接配置" tabindex="-1" data-line="1243"><a class="header-anchor" href="#🛞 缩短链接配置">🛞 缩短链接配置</a></h3>
+      <h3 id="🛞 缩短链接配置" tabindex="-1" data-line="1230"><a class="header-anchor" href="#🛞 缩短链接配置">🛞 缩短链接配置</a></h3>
 
-        <details  data-line="1245" class="md-editor-code" open="">
+        <details  data-line="1232" class="md-editor-code" open="">
           <summary class="md-editor-code-head">
             <div class="md-editor-code-flag"><span></span><span></span><span></span></div>
             <div class="md-editor-code-action">
@@ -1731,40 +1722,40 @@
 <span class="md-editor-code-line md-editor-code-line-numbered"><span rn-wrapper aria-hidden="true" data-line-number="19"></span><span class="md-editor-code-line-content">});</span></span></span></code></pre>
 
         </details>
-      <h2 id="🛡 安全默认值与受信任内容" tabindex="-1" data-line="1267"><a class="header-anchor" href="#🛡 安全默认值与受信任内容">🛡 安全默认值与受信任内容</a></h2>
-<p data-line="1269">内置渲染默认按不可信文档处理，各模块可在应用挂载前通过 <code>config()</code> 独立开放能力。</p>
-<table data-line="1271">
-<thead data-line="1271">
-<tr data-line="1271">
+      <h2 id="🛡 安全默认值与受信任内容" tabindex="-1" data-line="1254"><a class="header-anchor" href="#🛡 安全默认值与受信任内容">🛡 安全默认值与受信任内容</a></h2>
+<p data-line="1256">内置渲染默认按不可信文档处理，各模块可在应用挂载前通过 <code>config()</code> 独立开放能力。</p>
+<table data-line="1258">
+<thead data-line="1258">
+<tr data-line="1258">
 <th>模块</th>
 <th>默认行为</th>
 <th>受信任配置入口</th>
 </tr>
 </thead>
-<tbody data-line="1273">
-<tr data-line="1273">
+<tbody data-line="1260">
+<tr data-line="1260">
 <td>原生 HTML</td>
 <td><code>html: false</code>，标签作为文本显示</td>
 <td><code>markdownItConfig(md)</code> 中调用 <code>md.set({ html: true })</code></td>
 </tr>
-<tr data-line="1274">
+<tr data-line="1261">
 <td>Mermaid</td>
 <td><code>securityLevel: 'strict'</code>，文档不能覆盖受保护配置</td>
 <td><code>mermaidConfig(base)</code> 返回 <code>{ ...base, securityLevel: 'loose' }</code></td>
 </tr>
-<tr data-line="1275">
+<tr data-line="1262">
 <td>KaTeX</td>
 <td><code>trust: false</code></td>
 <td><code>katexConfig(base)</code> 返回 <code>{ ...base, trust: true }</code> 或提供信任判断函数</td>
 </tr>
-<tr data-line="1276">
+<tr data-line="1263">
 <td>ECharts</td>
 <td>解析 JSON5 对象，使用 <code>richText</code> 提示框，转义数据视图文案，校验按钮颜色和链接协议</td>
 <td>分别配置 <code>parseOption</code> 和 <code>sanitizeOption</code></td>
 </tr>
 </tbody>
 </table>
-<p data-line="1278">ECharts 默认将 HTML formatter 的内容显示为文本，并拒绝 <code>dataset</code> 内置 <code>filter</code> 中的 <code>reg</code> 条件。<code>baseOption</code>、时间轴和 <code>media</code> 配置也遵循这些规则。更换 <code>parseOption</code> 不会关闭渲染防护。仅对完全可信的文档才可覆盖 <code>editorExtensions.echarts.sanitizeOption</code>。详见 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%A5%A0%20editorExtensions" target="_blank">ECharts 配置与渲染防护</a>。</p>
-<h2 id="🧻 编辑此页面" tabindex="-1" data-line="1280"><a class="header-anchor" href="#🧻 编辑此页面">🧻 编辑此页面</a></h2>
-<p data-line="1282"><a href="https://github.com/imzbf/md-editor-rt/blob/dev-docs/public/demo-zh-CN.md" target="_blank">demo-zh-CN</a></p>
-</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/zh-CN/demo","query":{},"buildId":"pWhk_QV4BuV-uKxCNtpCd","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>
+<p data-line="1265">ECharts 默认将 HTML formatter 的内容显示为文本，并拒绝 <code>dataset</code> 内置 <code>filter</code> 中的 <code>reg</code> 条件。从 7.2.1 开始，时间轴 <code>options</code> 和树图的 <code>data</code>、<code>levels</code>、<code>children</code> 需要使用数组。这些检查也覆盖 <code>baseOption</code>、时间轴帧和 <code>media[].option</code> 中的系列。更换 <code>parseOption</code> 不会关闭渲染防护。仅对完全可信的文档才可覆盖 <code>editorExtensions.echarts.sanitizeOption</code>。详见 <a href="https://imzbf.github.io/md-editor-rt/zh-CN/api#%F0%9F%A5%A0%20editorExtensions" target="_blank">ECharts 配置与渲染防护</a>。</p>
+<h2 id="🧻 编辑此页面" tabindex="-1" data-line="1267"><a class="header-anchor" href="#🧻 编辑此页面">🧻 编辑此页面</a></h2>
+<p data-line="1269"><a href="https://github.com/imzbf/md-editor-rt/blob/dev-docs/public/demo-zh-CN.md" target="_blank">demo-zh-CN</a></p>
+</div></div></div><div class="catalog"><div class="affix"><div class="md-editor-catalog" data-theme="light"></div></div></div></div></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{}},"page":"/zh-CN/demo","query":{},"buildId":"cpk8GOznRC_CD53HgMpNZ","assetPrefix":"/md-editor-rt","nextExport":true,"autoExport":true,"isFallback":false,"scriptLoader":[{"src":"//at.alicdn.com/t/c/font_2818624_gbt6qvt9lob.js","strategy":"afterInteractive"},{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-3R6P1XE0H0","strategy":"afterInteractive"},{"id":"gg","children":"window.dataLayer = window.dataLayer || [];\n                function gtag() {\n                  dataLayer.push(arguments);\n                }\n                gtag('js', new Date());\n                gtag('config', 'G-3R6P1XE0H0');","strategy":"afterInteractive"},{"src":"https://hm.baidu.com/hm.js?1563bc52cb27ffbc7b5b46cdfc327ce0","strategy":"afterInteractive"}]}</script></body></html>
