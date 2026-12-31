@@ -36,6 +36,7 @@ const HomePage = ({ mdText, tips }: { mdText: string; tips: string }) => {
   const [inputBoxWidth, setInputBoxWidth] = useState('50%');
 
   const editorRef = useRef<ExposeParam>(null);
+  const mobileLayout = useRef<boolean | undefined>(undefined);
 
   const { SITE_NAME, KEYWORDS, DESCRIPTION } = useMemo(() => {
     return {
@@ -46,8 +47,11 @@ const HomePage = ({ mdText, tips }: { mdText: string; tips: string }) => {
   }, [lang]);
 
   const changeLayout = useCallback(() => {
-    if (isMobile()) {
-      // 在移动端不现实分屏预览，要么编辑，要么仅预览
+    const mobile = isMobile();
+    if (mobileLayout.current === mobile) return;
+    mobileLayout.current = mobile;
+
+    if (mobile) {
       setToolbars(() => {
         const t = toolbars.filter((item) => !(['preview', 'previewOnly'] as Array<string | number>).includes(item));
 
@@ -125,17 +129,10 @@ const HomePage = ({ mdText, tips }: { mdText: string; tips: string }) => {
       // window.editorInstance = editorRef.current;
     }
 
-    editorRef.current?.on('previewOnly', (v) => {
-      if (isMobile()) {
-        if (!v) {
-          editorRef.current?.togglePreview(false);
-        }
-      }
-    });
-
     changeLayout();
 
     window.addEventListener('resize', changeLayout);
+    return () => window.removeEventListener('resize', changeLayout);
   }, [changeLayout, isDebug]);
 
   useEffect(() => {
