@@ -1,5 +1,56 @@
 <!-- next-release -->
 
+## 7.2.1 (2026-12-31)
+
+### Fixed Bugs
+
+- validate timeline and tree arrays before rendering ([commit 884d5cf](https://github.com/imzbf/md-editor-rt/commit/884d5cf151b1908d34e08504f99b778c73c766ea))
+  - Reject non-array timeline frames and tree node lists before chart
+  - initialization. Cover both editor and standalone preview rendering.
+  - Refs GHSA-m435-3g3x-79j5
+
+- skip image URL conversion for empty clipboard text ([commit b456731](https://github.com/imzbf/md-editor-rt/commit/b456731d81b6240dc9b1cae5a39bc533d3738a1e))
+
+- reuse validated preview anchors for scroll sync ([commit 094ea16](https://github.com/imzbf/md-editor-rt/commit/094ea160f7e4f8b8048ace22a635d58b0a7a6214))
+
+- skip hidden and unavailable headings ([commit eda30b1](https://github.com/imzbf/md-editor-rt/commit/eda30b15ca02224b071287560d63778c8b393de7))
+
+- support image zoom in detached and shadow roots ([commit 45d9b34](https://github.com/imzbf/md-editor-rt/commit/45d9b3439ac11eed439aeafc4d548273071f3fac))
+
+- discard stale and unchanged Prettier results ([commit cb36cc8](https://github.com/imzbf/md-editor-rt/commit/cb36cc8055ec7fcbd2fafa2b516938d6905c7a56))
+
+- coordinate native fullscreen requests across editors ([commit e7e4fe2](https://github.com/imzbf/md-editor-rt/commit/e7e4fe2e742c3e5d743b59efeb52a1ab404ea2f2))
+
+- preserve fullscreen, preview and editor command state ([commit 05e3f45](https://github.com/imzbf/md-editor-rt/commit/05e3f45802411df8d62cd15fc5df028a895fa626))
+  - Synchronize scroll lock ownership, native fullscreen lifecycle and preview-only restoration. Preserve zero selection endpoints and route missing Prettier errors to the initiating editor.
+
+- preserve edits across input, paste and preview updates ([commit b764f41](https://github.com/imzbf/md-editor-rt/commit/b764f41ffac21b47db539cc3b40001a53c2af1c8))
+  - Keep controlled values, composition limits and save snapshots in sync.
+  - Track pending image inserts and task positions across document changes.
+  - Fix heading navigation, synchronized scrolling and image zoom recovery.
+
+- preserve image pastes and correct Mermaid and KaTeX parsing ([commit 71b3a77](https://github.com/imzbf/md-editor-rt/commit/71b3a772a4e1aa0e0659b0f302ed191d45abc738))
+  - Track the original paste selection and fall back to the clipboard text
+  - when URL conversion fails. Ignore code examples and stale paste results.
+  - Check nested diagram fences and respect escaped math delimiters.
+
+- respect selection boundaries and maxLength when formatting lines ([commit a9ad34e](https://github.com/imzbf/md-editor-rt/commit/a9ad34eca0e8f99f11d02044bd437433cc2cb0c6))
+  - Refs imzbf/md-editor-v3#1040
+
+### Others
+
+- chore(release): 7.2.1 ([commit 768e7c3](https://github.com/imzbf/md-editor-rt/commit/768e7c38a2ca798847ff5a13435a75a22da66c8e))
+
+- test(editor): cover fullscreen, preview and formatting regressions ([commit 62b4349](https://github.com/imzbf/md-editor-rt/commit/62b43491ca23fe03a358fa7303235840f7f83a67))
+
+- style(editor): clean up import order and lint warnings ([commit de00e19](https://github.com/imzbf/md-editor-rt/commit/de00e1947ad45d3b7c4eae28d91a8d28cd7c8035))
+
+- docs(readme): acknowledge OpenAI and JetBrains support ([commit 5cc7c07](https://github.com/imzbf/md-editor-rt/commit/5cc7c07b21a6d7645acd29d36b77ac872ecec65a))
+
+**Full Changelog**: [v7.2.0...v7.2.1](https://github.com/imzbf/md-editor-rt/compare/v7.2.0...v7.2.1)
+
+---
+
 ## 7.2.0 (2026-12-19)
 
 ### Fixed Bugs
